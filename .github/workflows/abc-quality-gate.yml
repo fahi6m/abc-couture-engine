@@ -33,6 +33,10 @@ jobs:
       - name: Verify official Canva OAuth export adapter without real credentials
         run: |
           python -m pytest -q tests/test_canva_export_adapter.py
+      - name: Audit ABC readiness for a new Codex cloud chat
+        run: |
+          python -m pytest -q tests/test_abc_readiness.py
+          python -m bridge.readiness --output quality_gate_results/ABC_ENGINE_READINESS.json
       - name: Audit existing AP-01 v004 trial (fail closed)
         run: |
           python - <<'PY'
