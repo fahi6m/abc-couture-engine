@@ -38,6 +38,36 @@ jobs:
         run: python -m pytest -q tests/test_ap01_v005_review.py
       - name: Independently render supplementary pages and package review ZIP
         run: python -m engine.ap01_v005_visual_qc --output-dir review_outputs
+      - name: Generate immutable AP-01 v005 18-section review trial
+        run: python -m engine.ap01_review_trial_v005 --output-dir trial_delivery
+      - name: Verify trial report and PDF completeness
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          import fitz
+          base = Path("trial_delivery")
+          report = json.loads((base / "AP01_v005_18_SECTION_QC_REPORT.json").read_text())
+          assert report["pages"] == 14
+          assert len(report["sections"]) == 18
+          assert sum(report["status_counts"].values()) == 18
+          assert not report["production_readiness"]
+          assert report["release_decision"].startswith("BLOCKED")
+          assert report["status"] == "PARTIAL"
+          assert report["original_source_photographs_verified"] == 5
+          assert (base / "AP01_v005_ALL_PAGES_CONTACT_SHEET.png").is_file()
+          with fitz.open(base / "ABC_AP01_Claramae_v005_REVIEW_NOT_APPROVED.pdf") as doc:
+              assert len(doc) == 14
+              assert all(abs(p.rect.width-1190.55)<3 and abs(p.rect.height-841.89)<3 for p in doc)
+              assert all(p.get_text().strip() or p.get_images(full=True) or p.get_drawings() for p in doc)
+          print(json.dumps({"pages":report["pages"],"sections":report["status_counts"],
+                            "release_decision":report["release_decision"]},indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: abc-ap01-v005-review-trial
+          path: trial_delivery/
       - uses: actions/upload-artifact@v4
         if: always()
         with:
