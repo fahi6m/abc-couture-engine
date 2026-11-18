@@ -1,0 +1,21 @@
+{
+  "status": "STRUCTURAL_REVIEW_PASS / COUTURE_NOT_APPROVED",
+  "pdf": "ABC_AP01_v008_CONSISTENT_16_PAGE_REVIEW_NOT_APPROVED.pdf",
+  "pdf_sha256": "31bdf148beeeaa15eef01ec90b3e6b38d5ef51cf3b19a7e598513469ac1a7396",
+  "source_version": "v007",
+  "source_sha256": "ba2ffa3925e3143416ac1ea699f859984e5f8a6a83b5d932b8f6dd670c2a1a32",
+  "pages": 16,
+  "page_numbers_verified": 16,
+  "cover_page_count_matches_pdf": true,
+  "index_pages_11_to_16_linked": true,
+  "embedded_source_images_sha256_unchanged": true,
+  "side_angle_photo_correctly_labeled": true,
+  "four_view_couture_illustration_verified": false,
+  "factory_pattern_ready": false,
+  "protocol_status_counts": {
+    "PASS": 6,
+    "PARTIAL": 9,
+    "BLOCKED": 3
+  },
+  "final_release": "BLOCKED / NOT APPROVED / USER REVIEW PENDING"
+}
