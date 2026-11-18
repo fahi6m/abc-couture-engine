@@ -1,0 +1,19 @@
+{
+  "status": "PARTIAL / NOT APPROVED",
+  "source_version": "v006",
+  "input_sha256": "5660557f2004523df5a36e49eae210b2b2bd13f0f5bc3b8d957d20b1eb725e58",
+  "output_sha256": "0dc7cd6a9c1373de787d00b1f26cc4f02ff91cae08fa7108b40e0e1e790a0ca6",
+  "total_pages": 16,
+  "page_numbering_consistent": true,
+  "page_counters_updated": 15,
+  "embedded_images_preserved_sha256": true,
+  "corrected_source_view": "SIDE ANGLE / WORN",
+  "true_orthographic_illustration_verified": false,
+  "production_ready": false,
+  "protocol_section_counts": {
+    "PASS": 6,
+    "PARTIAL": 9,
+    "BLOCKED": 3
+  },
+  "decision": "BLOCKED / USER VISUAL APPROVAL AND ATELIER DATA PENDING"
+}
