@@ -10,6 +10,7 @@ import hashlib
 import json
 import os
 import re
+from PIL import Image, UnidentifiedImageError
 from copy import deepcopy
 from pathlib import Path
 
@@ -192,6 +193,15 @@ def verify_original_media(queue: dict, selection_key: str, *, root: Path) -> dic
         payload = source.read_bytes()
         if len(payload) < 100:
             raise BridgeError("Image file too small or empty")
+        try:
+            with Image.open(source) as photograph:
+                photograph.load()
+                if photograph.format not in {"PNG", "JPEG", "WEBP", "TIFF"}:
+                    raise BridgeError("Unsupported original image format")
+                if photograph.size != (asset["native_width_px"], asset["native_height_px"]):
+                    raise BridgeError("Canva native image dimensions differ from the imported file")
+        except (UnidentifiedImageError, OSError) as exc:
+            raise BridgeError("Original reference image is corrupt or unreadable") from exc
         digest = hashlib.sha256(payload).hexdigest()
         if digest != asset.get("original_sha256"):
             raise BridgeError("Original image checksum mismatch")
