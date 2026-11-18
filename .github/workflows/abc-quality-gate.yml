@@ -38,6 +38,15 @@ jobs:
         run: python -m pytest -q tests/test_ap01_v005_review.py
       - name: Independently render supplementary pages and package review ZIP
         run: python -m engine.ap01_v005_visual_qc --output-dir review_outputs
+      - name: Independent 15-page render and couture release audit
+        run: python -m engine.ap01_independent_visual_audit --output-dir review_outputs
+      - name: Regression test independent release gate
+        run: python -m pytest -q tests/test_ap01_independent_audit.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: abc-ap01-v005-independent-audit
+          path: review_outputs/independent_qa/
       - name: Generate immutable AP-01 v005 18-section review trial
         run: python -m engine.ap01_review_trial_v005 --output-dir trial_delivery
       - name: Verify trial report and PDF completeness
