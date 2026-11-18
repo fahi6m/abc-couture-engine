@@ -11,9 +11,63 @@
       "page_id": "PBGjzg3BXX3n0SqH",
       "page_number": 7,
       "selection_id": "CANVA-DAG3UN1vDCU-P0007",
-      "source_assets": [],
-      "status": "metadata_pending",
-      "visible_text": null
+      "source_assets": [
+        {
+          "asset_id": "MAG3Rn-aESc",
+          "filename": "Screenshot 2025-10-26 052553.jpg",
+          "native_width_px": 253,
+          "native_height_px": 571,
+          "original_file_path": null,
+          "original_sha256": null,
+          "source_state": "CANVA_SINGLE_PAGE_WORKING_COPY_METADATA_ONLY"
+        },
+        {
+          "asset_id": "MAG3Rg9ndXE",
+          "filename": "Screenshot 2025-10-26 052543.jpg",
+          "native_width_px": 330,
+          "native_height_px": 577,
+          "original_file_path": null,
+          "original_sha256": null,
+          "source_state": "CANVA_SINGLE_PAGE_WORKING_COPY_METADATA_ONLY"
+        },
+        {
+          "asset_id": "MAG3RhOpsi8",
+          "filename": "Screenshot 2025-10-26 052530.jpg",
+          "native_width_px": 362,
+          "native_height_px": 572,
+          "original_file_path": null,
+          "original_sha256": null,
+          "source_state": "CANVA_SINGLE_PAGE_WORKING_COPY_METADATA_ONLY"
+        },
+        {
+          "asset_id": "MAG3Rh0rEtg",
+          "filename": "Screenshot 2025-10-26 052523.jpg",
+          "native_width_px": 202,
+          "native_height_px": 560,
+          "original_file_path": null,
+          "original_sha256": null,
+          "source_state": "CANVA_SINGLE_PAGE_WORKING_COPY_METADATA_ONLY"
+        },
+        {
+          "asset_id": "MAG3RvIA3Nw",
+          "filename": "Screenshot 2025-10-26 052515.jpg",
+          "native_width_px": 226,
+          "native_height_px": 567,
+          "original_file_path": null,
+          "original_sha256": null,
+          "source_state": "CANVA_SINGLE_PAGE_WORKING_COPY_METADATA_ONLY"
+        }
+      ],
+      "status": "needs_original_media",
+      "visible_text": null,
+      "source_working_copy": {
+        "design_id": "DAHbSHiLQOU",
+        "page_number": 1,
+        "page_id": "PBZHHkXctGpXLm8S",
+        "derived_from_design_id": "DAG3UN1vDCU",
+        "derived_from_page_number": 7,
+        "original_master_unchanged": true
+      }
     },
     "CANVA-DAG3sTYCwx4-P0005": {
       "archive_title": "BIKINIS - 2025",
