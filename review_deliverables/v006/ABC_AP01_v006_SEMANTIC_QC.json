@@ -1,0 +1,179 @@
+{
+  "status": "BLOCKED / NOT APPROVED",
+  "pdf": "ABC_AP01_v006_CORRECTED_VIEW_SEMANTICS_NOT_APPROVED.pdf",
+  "pdf_sha256": "9482264aeca94999151b20a489734f84002a62cd8d43bd8bc4fee66f419ddc71",
+  "source_v005_sha256": "b698aab9dd67dcce2c5154fff7e3079529a03e5102f08a4dae2c6a8bda9719d1",
+  "page_count": 16,
+  "source_photo_checksums_verified": 5,
+  "corrected_true_side_label": true,
+  "source_views": {
+    "front": {
+      "slot": "front",
+      "kind": "source_photo",
+      "projection": "frontal_photo",
+      "asset": "/home/runner/work/abc-couture-engine/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v004/reference_original/photo_02_product_front.png",
+      "verified_against_source": false,
+      "geometric_orthographic_verified": false
+    },
+    "true_side": {
+      "slot": "true_side",
+      "kind": "source_photo",
+      "projection": "side_angle_photo",
+      "asset": "/home/runner/work/abc-couture-engine/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v004/reference_original/photo_04_model_side.png",
+      "verified_against_source": false,
+      "geometric_orthographic_verified": false
+    },
+    "three_quarter": {
+      "slot": "three_quarter",
+      "kind": "source_photo",
+      "projection": "three_quarter_photo",
+      "asset": "/home/runner/work/abc-couture-engine/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v004/reference_original/photo_03_model_threequarter.png",
+      "verified_against_source": false,
+      "geometric_orthographic_verified": false
+    },
+    "back": {
+      "slot": "back",
+      "kind": "source_photo",
+      "projection": "rear_photo",
+      "asset": "/home/runner/work/abc-couture-engine/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v004/reference_original/photo_05_product_back.png",
+      "verified_against_source": false,
+      "geometric_orthographic_verified": false
+    }
+  },
+  "illustration_gate": {
+    "status": "BLOCKED",
+    "independent_couture_approval": false,
+    "blockers": [
+      "NOT_AN_ILLUSTRATION:front",
+      "FIDELITY_NOT_VERIFIED:front",
+      "NOT_AN_ILLUSTRATION:true_side",
+      "FIDELITY_NOT_VERIFIED:true_side",
+      "TRUE_SIDE_PROJECTION_NOT_VERIFIED",
+      "TRUE_SIDE_IS_NOT_ORTHOGRAPHIC",
+      "NOT_AN_ILLUSTRATION:three_quarter",
+      "FIDELITY_NOT_VERIFIED:three_quarter",
+      "NOT_AN_ILLUSTRATION:back",
+      "FIDELITY_NOT_VERIFIED:back"
+    ]
+  },
+  "protocol_status_counts": {
+    "PASS": 6,
+    "PARTIAL": 9,
+    "BLOCKED": 3
+  },
+  "protocol_18_sections": [
+    {
+      "section_id": 1,
+      "source_title_it": "OBIETTIVO DEL PROTOCOLLO ABC",
+      "status": "PASS",
+      "evidence_note": "Identity AP-01; source verified"
+    },
+    {
+      "section_id": 2,
+      "source_title_it": "QUANTE PAGINE DEVI GENERARE",
+      "status": "PASS",
+      "evidence_note": "15 A3 landscape pages"
+    },
+    {
+      "section_id": 3,
+      "source_title_it": "SEQUENZA DEL PDF",
+      "status": "PASS",
+      "evidence_note": "Original four boards + supplements"
+    },
+    {
+      "section_id": 4,
+      "source_title_it": "COPERTINA VISIVA OBBLIGATORIA",
+      "status": "PASS",
+      "evidence_note": "Original cover preserved"
+    },
+    {
+      "section_id": 5,
+      "source_title_it": "TAVOLA 1 — ILLUSTRAZIONE COUTURE COMPLETA",
+      "status": "BLOCKED",
+      "evidence_note": "New four-view illustrated plate unavailable"
+    },
+    {
+      "section_id": 6,
+      "source_title_it": "TAVOLA 2 — DISEGNI TECNICI, CARTAMODELLO E MATERIALI",
+      "status": "PARTIAL",
+      "evidence_note": "Flats and proposed pattern only"
+    },
+    {
+      "section_id": 7,
+      "source_title_it": "TAVOLA 3 — LAVORAZIONI, COSTRUZIONE E ACCESSORI",
+      "status": "PARTIAL",
+      "evidence_note": "Construction schematic; internal TBC"
+    },
+    {
+      "section_id": 8,
+      "source_title_it": "TAVOLA 4 — IMMAGINI ORIGINALI E CONFRONTO",
+      "status": "PASS",
+      "evidence_note": "Original image atlas + sources"
+    },
+    {
+      "section_id": 9,
+      "source_title_it": "TAVOLE SUPPLEMENTARI",
+      "status": "PASS",
+      "evidence_note": "Additional review and trace sheets"
+    },
+    {
+      "section_id": 10,
+      "source_title_it": "FEDELTÀ AL CAPO ORIGINALE",
+      "status": "PARTIAL",
+      "evidence_note": "Garment fidelity not confirmed"
+    },
+    {
+      "section_id": 11,
+      "source_title_it": "MODELLA E STILE DEL DISEGNO",
+      "status": "PARTIAL",
+      "evidence_note": "Prior plate style reused; no new illustration"
+    },
+    {
+      "section_id": 12,
+      "source_title_it": "TRASPARENZE E STRATI DI COPERTURA",
+      "status": "PARTIAL",
+      "evidence_note": "Sheer layers visually interpreted"
+    },
+    {
+      "section_id": 13,
+      "source_title_it": "TESSUTI, PIZZI, RICAMI E STAMPE",
+      "status": "PARTIAL",
+      "evidence_note": "Textile composition and stitch unknown"
+    },
+    {
+      "section_id": 14,
+      "source_title_it": "SCARPE E ACCESSORI",
+      "status": "PARTIAL",
+      "evidence_note": "Model styling clearly separated"
+    },
+    {
+      "section_id": 15,
+      "source_title_it": "REGISTRO TESSUTI, MATERIALI E COLORI",
+      "status": "PARTIAL",
+      "evidence_note": "Stable material codes; lab fields TBC"
+    },
+    {
+      "section_id": 16,
+      "source_title_it": "COSTRUZIONE, MISURE E DATI DA CONFERMARE",
+      "status": "BLOCKED",
+      "evidence_note": "Dimensions/grading/physical fit unavailable"
+    },
+    {
+      "section_id": 17,
+      "source_title_it": "ALTISSIMA DEFINIZIONE E IMPAGINAZIONE",
+      "status": "PARTIAL",
+      "evidence_note": "A3 geometry yes; image PPI below 300"
+    },
+    {
+      "section_id": 18,
+      "source_title_it": "CONTROLLO FINALE E CONSEGNA",
+      "status": "BLOCKED",
+      "evidence_note": "Not production- or user-approved"
+    }
+  ],
+  "visual_fidelity_verified": false,
+  "original_side_photo_is_orthographic": false,
+  "industrial_pattern_ready": false,
+  "source_image_limitations": "Native source sizes and 300-PPI constraints remain",
+  "decision": "BLOCKED / USER VISUAL REVIEW PENDING"
+}
