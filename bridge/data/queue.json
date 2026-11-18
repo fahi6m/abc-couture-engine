@@ -1,4 +1,35 @@
 {
-  "schema_version": 1,
-  "items": {}
+  "items": {
+    "CANVA-DAG3UN1vDCU-P0007": {
+      "archive_title": "DRESSES - 2025",
+      "design_id": "DAG3UN1vDCU",
+      "factory_pattern_ready": false,
+      "final_approved": false,
+      "four_view_illustration_verified": false,
+      "garment_category": "dresses",
+      "original_media_verified": false,
+      "page_id": null,
+      "page_number": 7,
+      "selection_id": "CANVA-DAG3UN1vDCU-P0007",
+      "source_assets": [],
+      "status": "metadata_pending",
+      "visible_text": null
+    },
+    "CANVA-DAG3sTYCwx4-P0005": {
+      "archive_title": "BIKINIS - 2025",
+      "design_id": "DAG3sTYCwx4",
+      "factory_pattern_ready": false,
+      "final_approved": false,
+      "four_view_illustration_verified": false,
+      "garment_category": "bikinis",
+      "original_media_verified": false,
+      "page_id": null,
+      "page_number": 5,
+      "selection_id": "CANVA-DAG3sTYCwx4-P0005",
+      "source_assets": [],
+      "status": "metadata_pending",
+      "visible_text": null
+    }
+  },
+  "schema_version": 1
 }
