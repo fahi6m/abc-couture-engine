@@ -6,6 +6,7 @@ import hashlib
 import json
 
 import pytest
+from PIL import Image
 
 from bridge.queue import (
     BridgeError, add_selection, capture_slide, create_codex_job,
@@ -95,7 +96,7 @@ def test_real_hash_gate_allows_job_only_if_original_verified(tmp_path, state):
                                   "width": 1476, "height": 736}])
     assert verify_original_media(queue, key, root=tmp_path)["status"] == "needs_original_media"
     original = tmp_path / "original.png"
-    original.write_bytes(b"genuine-source-file-bytes-" * 100)
+    Image.new("RGB", (1476, 736), (240, 240, 240)).save(original, "PNG")
     rec = queue["items"][key]["source_assets"][0]
     rec["original_file_path"] = "original.png"
     rec["original_sha256"] = hashlib.sha256(original.read_bytes()).hexdigest()
