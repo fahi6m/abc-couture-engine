@@ -49,7 +49,7 @@ def digest(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
-def line(c, text, x, y, *, size=10, bold=False, colour=NAVY):
+def line(c, text, x, y, size=10, bold=False, colour=NAVY):
     c.setFillColor(colour)
     c.setFont("Helvetica-Bold" if bold else "Helvetica", size)
     c.drawString(x, y, str(text))
