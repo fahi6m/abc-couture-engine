@@ -91,7 +91,10 @@ def package_review(directory):
             p=folder/name
             if not p.is_file():
                 raise FileNotFoundError(p)
-            archive.write(p,name)
+            info=zipfile.ZipInfo(name,date_time=(1980,1,1,0,0,0))
+            info.compress_type=zipfile.ZIP_DEFLATED
+            info.external_attr=(0o644 << 16)
+            archive.writestr(info,p.read_bytes(),compress_type=zipfile.ZIP_DEFLATED,compresslevel=6)
     return {"file":str(dest),"sha256":hashlib.sha256(dest.read_bytes()).hexdigest(),"items":names}
 
 
