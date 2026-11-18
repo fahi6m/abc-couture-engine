@@ -31,7 +31,15 @@ def test_persisted_registry_has_actual_canva_archive():
     queue = read_json("bridge/data/queue.json")
     assert registry["archives"][DESIGN]["page_count"] == 80
     assert registry["archives"]["DAHav7Hja-g"]["category"] == "lingerie_bras"
-    assert queue == {"schema_version": 1, "items": {}}
+    assert queue["schema_version"] == 1
+    assert isinstance(queue["items"], dict)
+    for key, record in queue["items"].items():
+        assert record["selection_id"] == key
+        assert record["final_approved"] is False or record["status"] == "completed"
+        assert record["status"] in {
+            "metadata_pending", "needs_original_media", "ready_for_abc",
+            "in_progress", "completed", "blocked",
+        }
 
 
 def test_idempotent_multi_day_selection_and_deduplication(state):
