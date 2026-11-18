@@ -8,7 +8,7 @@
       "four_view_illustration_verified": false,
       "garment_category": "dresses",
       "original_media_verified": false,
-      "page_id": null,
+      "page_id": "PBGjzg3BXX3n0SqH",
       "page_number": 7,
       "selection_id": "CANVA-DAG3UN1vDCU-P0007",
       "source_assets": [],
@@ -23,11 +23,39 @@
       "four_view_illustration_verified": false,
       "garment_category": "bikinis",
       "original_media_verified": false,
-      "page_id": null,
+      "page_id": "PBf6hm2xqkKZKV46",
       "page_number": 5,
       "selection_id": "CANVA-DAG3sTYCwx4-P0005",
-      "source_assets": [],
-      "status": "metadata_pending",
+      "source_assets": [
+        {
+          "asset_id": "MAG2eK_b9io",
+          "filename": "Screenshot 2025-10-20 051115.jpg",
+          "native_width_px": 262,
+          "native_height_px": 865,
+          "original_file_path": null,
+          "original_sha256": null,
+          "source_state": "CANVA_METADATA_ONLY"
+        },
+        {
+          "asset_id": "MAG2eEItYz0",
+          "filename": "Screenshot 2025-10-20 051106.jpg",
+          "native_width_px": 341,
+          "native_height_px": 862,
+          "original_file_path": null,
+          "original_sha256": null,
+          "source_state": "CANVA_METADATA_ONLY"
+        },
+        {
+          "asset_id": "MAG2eNDLvcE",
+          "filename": "Screenshot 2025-10-20 051057.jpg",
+          "native_width_px": 573,
+          "native_height_px": 867,
+          "original_file_path": null,
+          "original_sha256": null,
+          "source_state": "CANVA_METADATA_ONLY"
+        }
+      ],
+      "status": "needs_original_media",
       "visible_text": null
     }
   },
