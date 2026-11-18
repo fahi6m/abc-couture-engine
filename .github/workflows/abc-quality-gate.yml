@@ -47,6 +47,17 @@ jobs:
         with:
           name: abc-ap01-v005-independent-audit
           path: review_outputs/independent_qa/
+      - name: Enforce source-view versus illustration semantic rules
+        run: python -m pytest -q tests/test_view_semantics.py
+      - name: Build v006 corrected view-evidence A3 review
+        run: python -m engine.ap01_v006_semantic_review --source-dir review_outputs --output-dir v006_outputs
+      - name: Verify corrected v006 semantics and immutable source art
+        run: python -m pytest -q tests/test_ap01_v006_semantics.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: abc-ap01-v006-semantic-review
+          path: v006_outputs/
       - name: Generate immutable AP-01 v005 18-section review trial
         run: python -m engine.ap01_review_trial_v005 --output-dir trial_delivery
       - name: Verify trial report and PDF completeness
@@ -98,9 +109,14 @@ jobs:
           cp review_outputs/ABC_AP01_v005_Page_Manifest.json "$target/"
           cp review_outputs/ABC_AP01_v005_View_Manifest.json "$target/"
           cp review_outputs/previews/*.png "$target/previews/"
+          target_v006=review_deliverables/v006
+          mkdir -p "$target_v006"
+          cp v006_outputs/*.pdf "$target_v006/"
+          cp v006_outputs/*.json "$target_v006/"
+          cp v006_outputs/*.png "$target_v006/"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add review_deliverables/v005
+          git add review_deliverables/v005 review_deliverables/v006
           if ! git diff --cached --quiet; then
             git commit -m "[skip ci] Publish verified AP-01 v005 review and previews"
             git push origin HEAD:abc-experimental-quality-gate-v1
