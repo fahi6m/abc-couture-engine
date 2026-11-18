@@ -1,0 +1,27 @@
+{
+  "status": "EXPERIMENTAL / REVIEW ONLY",
+  "pdf": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/technical_sheets_v001/output/ABC_AP_01_TECHNICAL_SHEETS_REVIEW_v001.pdf",
+  "pdf_sha256": "64856c0d6ea5bab5047c9e305c98cd12c3db8d3e5039c443fd16001be671dedc",
+  "pages": 4,
+  "all_landscape": true,
+  "text_spans_outside_page": 0,
+  "benchmark_asset_available": false,
+  "benchmark_comparison": "BLOCKED until benchmark image is available locally",
+  "original_photo_count": 5,
+  "placements": [
+    {
+      "asset": "photo_02_product_front.png",
+      "native_px": [
+        408,
+        342
+      ],
+      "placement_pt": [
+        262.46,
+        220.0
+      ],
+      "effective_ppi": 111.9,
+      "sha256": "9b7043ad8d39e4346bc5d55c01fe85d5027a806763233fa75d5e88bfed142347"
+    }
+  ],
+  "production_ready": false
+}

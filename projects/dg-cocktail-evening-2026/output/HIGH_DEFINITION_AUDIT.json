@@ -1,0 +1,417 @@
+{
+  "source": "Native source PDF images and native generated image; no upscaling",
+  "source_pdf_pages": 5,
+  "source_pdf_sha256": "dfe54378913114f7f9a4c93fe073bb86e1b0317f59f79b58aa243b9fdafbc648",
+  "revised_pdf_sha256": "4f9e0d241262aa5fe8d991847f7d6b50689af80facca34cdd6e1abc125218dc4",
+  "pages": 8,
+  "landscape": true,
+  "cover_index_links": 7,
+  "embedded_images_by_page": [
+    1,
+    1,
+    2,
+    1,
+    4,
+    1,
+    1,
+    2
+  ],
+  "fonts": [
+    "Helvetica",
+    "Helvetica-Bold"
+  ],
+  "font_embedding": "Base PDF fonts; no custom font embedded. Embedding gate open.",
+  "text_outside_page": [],
+  "placements": [
+    {
+      "page": 1,
+      "asset": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/product_front.jpeg",
+      "native_px": [
+        588,
+        750
+      ],
+      "placement_pt": [
+        310.0,
+        395.41
+      ],
+      "effective_ppi": [
+        136.6,
+        136.6
+      ]
+    },
+    {
+      "page": 2,
+      "asset": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/generated/four_view_couture_revised.png",
+      "native_px": [
+        1536,
+        1024
+      ],
+      "placement_pt": [
+        724.91,
+        483.28
+      ],
+      "effective_ppi": [
+        152.6,
+        152.6
+      ]
+    },
+    {
+      "page": 3,
+      "asset": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/product_front.jpeg",
+      "native_px": [
+        588,
+        750
+      ],
+      "placement_pt": [
+        53.31,
+        68.0
+      ],
+      "effective_ppi": [
+        794.1,
+        794.1
+      ]
+    },
+    {
+      "page": 3,
+      "asset": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/product_front.jpeg",
+      "native_px": [
+        588,
+        750
+      ],
+      "placement_pt": [
+        170.0,
+        216.84
+      ],
+      "effective_ppi": [
+        249.0,
+        249.0
+      ]
+    },
+    {
+      "page": 3,
+      "asset": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/product_back.jpeg",
+      "native_px": [
+        588,
+        750
+      ],
+      "placement_pt": [
+        170.0,
+        216.84
+      ],
+      "effective_ppi": [
+        249.0,
+        249.0
+      ]
+    },
+    {
+      "page": 4,
+      "asset": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/product_front.jpeg",
+      "native_px": [
+        588,
+        750
+      ],
+      "placement_pt": [
+        53.31,
+        68.0
+      ],
+      "effective_ppi": [
+        794.1,
+        794.1
+      ]
+    },
+    {
+      "page": 5,
+      "asset": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/product_front.jpeg",
+      "native_px": [
+        588,
+        750
+      ],
+      "placement_pt": [
+        170.0,
+        216.84
+      ],
+      "effective_ppi": [
+        249.0,
+        249.0
+      ]
+    },
+    {
+      "page": 5,
+      "asset": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/model_front.jpeg",
+      "native_px": [
+        588,
+        750
+      ],
+      "placement_pt": [
+        170.0,
+        216.84
+      ],
+      "effective_ppi": [
+        249.0,
+        249.0
+      ]
+    },
+    {
+      "page": 5,
+      "asset": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/detail_front.jpeg",
+      "native_px": [
+        588,
+        750
+      ],
+      "placement_pt": [
+        170.0,
+        216.84
+      ],
+      "effective_ppi": [
+        249.0,
+        249.0
+      ]
+    },
+    {
+      "page": 5,
+      "asset": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/model_back.jpeg",
+      "native_px": [
+        588,
+        750
+      ],
+      "placement_pt": [
+        170.0,
+        216.84
+      ],
+      "effective_ppi": [
+        249.0,
+        249.0
+      ]
+    },
+    {
+      "page": 6,
+      "asset": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/product_front.jpeg",
+      "native_px": [
+        588,
+        750
+      ],
+      "placement_pt": [
+        53.31,
+        68.0
+      ],
+      "effective_ppi": [
+        794.1,
+        794.1
+      ]
+    },
+    {
+      "page": 7,
+      "asset": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/product_front.jpeg",
+      "native_px": [
+        588,
+        750
+      ],
+      "placement_pt": [
+        53.31,
+        68.0
+      ],
+      "effective_ppi": [
+        794.1,
+        794.1
+      ]
+    },
+    {
+      "page": 8,
+      "asset": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/product_back.jpeg",
+      "native_px": [
+        588,
+        750
+      ],
+      "placement_pt": [
+        235.0,
+        299.74
+      ],
+      "effective_ppi": [
+        180.2,
+        180.2
+      ]
+    },
+    {
+      "page": 8,
+      "asset": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/sequin_closeup.jpeg",
+      "native_px": [
+        588,
+        750
+      ],
+      "placement_pt": [
+        235.0,
+        299.74
+      ],
+      "effective_ppi": [
+        180.2,
+        180.2
+      ]
+    }
+  ],
+  "minimum_effective_ppi": 136.6,
+  "raster_placements_below_300_ppi": [
+    {
+      "page": 1,
+      "asset": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/product_front.jpeg",
+      "native_px": [
+        588,
+        750
+      ],
+      "placement_pt": [
+        310.0,
+        395.41
+      ],
+      "effective_ppi": [
+        136.6,
+        136.6
+      ]
+    },
+    {
+      "page": 2,
+      "asset": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/generated/four_view_couture_revised.png",
+      "native_px": [
+        1536,
+        1024
+      ],
+      "placement_pt": [
+        724.91,
+        483.28
+      ],
+      "effective_ppi": [
+        152.6,
+        152.6
+      ]
+    },
+    {
+      "page": 3,
+      "asset": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/product_front.jpeg",
+      "native_px": [
+        588,
+        750
+      ],
+      "placement_pt": [
+        170.0,
+        216.84
+      ],
+      "effective_ppi": [
+        249.0,
+        249.0
+      ]
+    },
+    {
+      "page": 3,
+      "asset": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/product_back.jpeg",
+      "native_px": [
+        588,
+        750
+      ],
+      "placement_pt": [
+        170.0,
+        216.84
+      ],
+      "effective_ppi": [
+        249.0,
+        249.0
+      ]
+    },
+    {
+      "page": 5,
+      "asset": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/product_front.jpeg",
+      "native_px": [
+        588,
+        750
+      ],
+      "placement_pt": [
+        170.0,
+        216.84
+      ],
+      "effective_ppi": [
+        249.0,
+        249.0
+      ]
+    },
+    {
+      "page": 5,
+      "asset": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/model_front.jpeg",
+      "native_px": [
+        588,
+        750
+      ],
+      "placement_pt": [
+        170.0,
+        216.84
+      ],
+      "effective_ppi": [
+        249.0,
+        249.0
+      ]
+    },
+    {
+      "page": 5,
+      "asset": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/detail_front.jpeg",
+      "native_px": [
+        588,
+        750
+      ],
+      "placement_pt": [
+        170.0,
+        216.84
+      ],
+      "effective_ppi": [
+        249.0,
+        249.0
+      ]
+    },
+    {
+      "page": 5,
+      "asset": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/model_back.jpeg",
+      "native_px": [
+        588,
+        750
+      ],
+      "placement_pt": [
+        170.0,
+        216.84
+      ],
+      "effective_ppi": [
+        249.0,
+        249.0
+      ]
+    },
+    {
+      "page": 8,
+      "asset": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/product_back.jpeg",
+      "native_px": [
+        588,
+        750
+      ],
+      "placement_pt": [
+        235.0,
+        299.74
+      ],
+      "effective_ppi": [
+        180.2,
+        180.2
+      ]
+    },
+    {
+      "page": 8,
+      "asset": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/sequin_closeup.jpeg",
+      "native_px": [
+        588,
+        750
+      ],
+      "placement_pt": [
+        235.0,
+        299.74
+      ],
+      "effective_ppi": [
+        180.2,
+        180.2
+      ]
+    }
+  ],
+  "ppi_gate": "OPEN",
+  "visual_clipping_review": "Pages 1-8 rendered and inspected; study-box overflow corrected.",
+  "quality_status": "PARTIAL"
+}

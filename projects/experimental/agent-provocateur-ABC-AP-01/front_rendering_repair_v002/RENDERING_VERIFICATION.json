@@ -1,0 +1,58 @@
+{
+  "status": "RENDERING VERIFIED; GARMENT ACCURACY REMAINS PARTIAL",
+  "svg_geometry_byte_identical_to_v001": true,
+  "png_px": [
+    3264,
+    2736
+  ],
+  "pdf_pages": 1,
+  "vector_path_objects": 523,
+  "raster_image_count": 1,
+  "source_pixels_identical_after_pdf_decode": true,
+  "image_filter": "FlateDecode only",
+  "text_outside_page": [],
+  "independent_renderers": {
+    "POPPLER": {
+      "screenshot_px": [
+        2382,
+        1684
+      ],
+      "right_panel_blank": false,
+      "mean_absolute_rgb_difference_vs_direct_svg_png": 2.8491,
+      "nonwhite_fraction_by_feature": {
+        "left_strap": 0.75499,
+        "right_strap": 0.82348,
+        "outer_bows": 0.15527,
+        "cup_seams_and_channels": 0.9906,
+        "gore_and_bow": 0.93703,
+        "lace_and_ruffle": 0.81465,
+        "lower_band": 0.60326
+      }
+    },
+    "GHOSTSCRIPT": {
+      "screenshot_px": [
+        2381,
+        1684
+      ],
+      "right_panel_blank": false,
+      "mean_absolute_rgb_difference_vs_direct_svg_png": 4.1887,
+      "nonwhite_fraction_by_feature": {
+        "left_strap": 0.75336,
+        "right_strap": 0.82305,
+        "outer_bows": 0.15095,
+        "cup_seams_and_channels": 0.6893,
+        "gore_and_bow": 0.91848,
+        "lace_and_ruffle": 0.74561,
+        "lower_band": 0.61173
+      }
+    }
+  },
+  "sha256": {
+    "export_layout.svg": "da738be671945923a1015821d9092174952e60881e603101e01a1bab99eeeccb",
+    "PDF_RENDER_POPPLER.png": "8bb4bb7835ccab7a51418be55dcd704354e298d56cf4e4bdb8a39d9bf1565769",
+    "Claramae_FRONT_SOURCE_COMPARISON_v002.pdf": "b711c237f66c41476f6363248f60d4cedf1db4719ed991ff2f7236acc7c148a3",
+    "Claramae_FRONT_PREVIEW_v002.png": "5237f3ecae4a89d58a2bc3d7983463ee71756f95b89ca9db415be17da865039b",
+    "PDF_RENDER_GHOSTSCRIPT.png": "4ff3dffc00307c47fd5849454cfbdd0fb536edb5a86ca415963685bb7fdb5101",
+    "Claramae_FRONT_RECONSTRUCTION_v002.svg": "511d80b58f17eed60d8f5ed14e4faeca3884a63dac997738a651b08f5ad4436b"
+  }
+}

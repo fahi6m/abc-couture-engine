@@ -1,0 +1,2275 @@
+{
+  "purpose": "Unmodified existing engine backup/transfer only",
+  "parent_commit": "a89d90deb1bf5ffff6159186d91a2134ea35a5e2",
+  "source_branch_preserved": "work",
+  "files": [
+    {
+      "path": ".gitignore",
+      "source": "/workspace/abc-couture-engine/.gitignore",
+      "sha256": "75756fd2cec143a74ae35ad5234b2dfa65d40673ebb149633b919180df53a39a",
+      "size": 4834,
+      "mode": "100644",
+      "git_blob": "d4dc89f76e0afdff5caa4c4e39dd09aa84d1d04a"
+    },
+    {
+      "path": "AGENTS.md",
+      "source": "/workspace/abc-couture-engine/AGENTS.md",
+      "sha256": "f8626bd69db557cdf6941f5568c9585cf2e6e1be49cb92ea0c50c3518d57cbde",
+      "size": 1378,
+      "mode": "100644",
+      "git_blob": "35a975416564006c7d7c7c064abb1d4850fba8dc"
+    },
+    {
+      "path": "README.md",
+      "source": "/workspace/abc-couture-engine/README.md",
+      "sha256": "21931edb5de5c9255e4fbbe72a8becf1d16a861072da2f806e2ebb46ea321cf3",
+      "size": 2284,
+      "mode": "100644",
+      "git_blob": "545528b7c7d12572a82370eaa9f0133f1821a807"
+    },
+    {
+      "path": "pyproject.toml",
+      "source": "/workspace/abc-couture-engine/pyproject.toml",
+      "sha256": "2957b6bf3cb973f8120a7cd4a79f3ce1f2ee9c644955f943340ce262b907be8f",
+      "size": 564,
+      "mode": "100644",
+      "git_blob": "df3585c97397594f6cf3662215c5f85de7915551"
+    },
+    {
+      "path": ".agents/skills/abc-couture/SKILL.md",
+      "source": "/workspace/abc-couture-engine/.agents/skills/abc-couture/SKILL.md",
+      "sha256": "018393c7634f4bc2e81a5c7b59dad497abf0e6daf5a05b44a098c1a9cea55638",
+      "size": 1274,
+      "mode": "100644",
+      "git_blob": "c04615745a15483a9b94dcd41fce62006e46cec0"
+    },
+    {
+      "path": "config/.gitkeep",
+      "source": "/workspace/abc-couture-engine/config/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "mode": "100644",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "config/artwork_locks.json",
+      "source": "/workspace/abc-couture-engine/config/artwork_locks.json",
+      "sha256": "10e29da5b9ff618ab15c0e7eb2be68a7dfbec52b9ad7839ece101a372fb26718",
+      "size": 1828,
+      "mode": "100644",
+      "git_blob": "69692e3e2da69f589c94c074cc4873a302cc34ca"
+    },
+    {
+      "path": "config/defaults.json",
+      "source": "/workspace/abc-couture-engine/config/defaults.json",
+      "sha256": "96a74aab39c9784fdbb30d7ea1ff411535c013104619118fcc4bd14a2137442a",
+      "size": 368,
+      "mode": "100644",
+      "git_blob": "f99eda7bab547aa9f1b3ceae66820e5db98988ba"
+    },
+    {
+      "path": "config/schemas/project.schema.json",
+      "source": "/workspace/abc-couture-engine/config/schemas/project.schema.json",
+      "sha256": "bcafe6623c98df57a1a63c1fe38cbced426eb20ab0066d6a919e8e2b0ba0acd3",
+      "size": 1298,
+      "mode": "100644",
+      "git_blob": "713327c67125471ad804a1aeae7bfaad5155ece4"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "source": "/workspace/abc-couture-engine/docs/ARCHITECTURE.md",
+      "sha256": "ed19ca06312dbee51dcc3875e111df4d4b57fa14a064e7286e330fec279d4811",
+      "size": 549,
+      "mode": "100644",
+      "git_blob": "ba83fa25e1a9726d92099bb05c308783d358de1b"
+    },
+    {
+      "path": "docs/IMAGE_GENERATION_WORKFLOW.md",
+      "source": "/workspace/abc-couture-engine/docs/IMAGE_GENERATION_WORKFLOW.md",
+      "sha256": "decc6ce4a11980e07164a63ec9ab5d07d5ecabe9b0e555e0e813f0f8011e77e2",
+      "size": 3088,
+      "mode": "100644",
+      "git_blob": "3061bc98a33c3edb24ba91571eb0a45c7d3df7df"
+    },
+    {
+      "path": "docs/PROTOCOL_AUDIT.md",
+      "source": "/workspace/abc-couture-engine/docs/PROTOCOL_AUDIT.md",
+      "sha256": "d3036a8099a9852ce915afad6548abef3fca78cae4380e108e7b4d2a51ff86bc",
+      "size": 2093,
+      "mode": "100644",
+      "git_blob": "15a8e04f2fcc479f66c56a3728ea10c0bc833fd6"
+    },
+    {
+      "path": "docs/PROTOCOL_OPERATIONAL_SPEC.md",
+      "source": "/workspace/abc-couture-engine/docs/PROTOCOL_OPERATIONAL_SPEC.md",
+      "sha256": "ded91f386cce67a4f16e9166b36f5d8173b72d5ebfa4ecd98d097d5ad92cf9d3",
+      "size": 1193,
+      "mode": "100644",
+      "git_blob": "1fb887455cae004a3b5624884ba810ff64dc6c73"
+    },
+    {
+      "path": "engine/.gitkeep",
+      "source": "/workspace/abc-couture-engine/engine/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "mode": "100644",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "engine/__init__.py",
+      "source": "/workspace/abc-couture-engine/engine/__init__.py",
+      "sha256": "a87f34412135ab8187480c556f9ec8a22b06df7741edfb3989dcad3d94b9c51a",
+      "size": 69,
+      "mode": "100644",
+      "git_blob": "a855e61e39399dda86a8d9e37ba84293ea379f06"
+    },
+    {
+      "path": "engine/artwork_lock.py",
+      "source": "/workspace/abc-couture-engine/engine/artwork_lock.py",
+      "sha256": "ffa97866a82a60bdc965f19cd95851852a925f2b1a2783a84ff70e537a513565",
+      "size": 2285,
+      "mode": "100644",
+      "git_blob": "dff20f5fc29468c3095a0451464da71d52ee5285"
+    },
+    {
+      "path": "engine/assets.py",
+      "source": "/workspace/abc-couture-engine/engine/assets.py",
+      "sha256": "fe0f8257868df4d378e8ae5fd434a9ca5008df4fd682d990d0b410af0396313b",
+      "size": 916,
+      "mode": "100644",
+      "git_blob": "f48035c9435b64c764262f3c367d0b54339dacee"
+    },
+    {
+      "path": "engine/cli.py",
+      "source": "/workspace/abc-couture-engine/engine/cli.py",
+      "sha256": "ba50adcfe5cf82c32d040dcec4017444b0d9224594bdc5395fe20d8f4e49aa3f",
+      "size": 2048,
+      "mode": "100644",
+      "git_blob": "7727f02a6a3c9c3587476d371b8f8e1491b97816"
+    },
+    {
+      "path": "engine/evidence.py",
+      "source": "/workspace/abc-couture-engine/engine/evidence.py",
+      "sha256": "4fe188cdbef976c73f9e5ce0a4ceb1f4dd6449cc9e1dbad6b1e7e583099225fa",
+      "size": 332,
+      "mode": "100644",
+      "git_blob": "a731fc2d053d648b4bb72ffc4aa4e41ceab7230b"
+    },
+    {
+      "path": "engine/models.py",
+      "source": "/workspace/abc-couture-engine/engine/models.py",
+      "sha256": "ae281ea46ab32424e99cff146b34c11b996292f43bc3072af25549d850a654de",
+      "size": 1137,
+      "mode": "100644",
+      "git_blob": "75fc158121195b8a57555a9bff6293119338eeb8"
+    },
+    {
+      "path": "engine/pdf.py",
+      "source": "/workspace/abc-couture-engine/engine/pdf.py",
+      "sha256": "f8df5b0ef28571fba80c4995972f28ddc2dbed07949ac9516b0fa86b16450866",
+      "size": 3413,
+      "mode": "100644",
+      "git_blob": "4393d125f06e82e91ad0176c7269e31569d68ba4"
+    },
+    {
+      "path": "engine/pilot.py",
+      "source": "/workspace/abc-couture-engine/engine/pilot.py",
+      "sha256": "648940d71de3df94498a3982ec277e4fc17237390f5c290968d8415761f45b22",
+      "size": 6748,
+      "mode": "100644",
+      "git_blob": "c52391633e7259693e1a955f7f761986faebd7d1"
+    },
+    {
+      "path": "engine/plates.py",
+      "source": "/workspace/abc-couture-engine/engine/plates.py",
+      "sha256": "0da86ae7c20699aa1dfb1149286940a4486102792620fd1f404241fd8eaf6ad4",
+      "size": 3712,
+      "mode": "100644",
+      "git_blob": "a14849d74744c444d5522c55105c5ad4601b1553"
+    },
+    {
+      "path": "engine/protocol.py",
+      "source": "/workspace/abc-couture-engine/engine/protocol.py",
+      "sha256": "9597c7f0bc3591832ec12edc542e777cfa3e333e34375e7c317429b7b632bbb8",
+      "size": 1022,
+      "mode": "100644",
+      "git_blob": "0bbe59ccaf770edd7d47fed4c116b67a4e7d07d8"
+    },
+    {
+      "path": "engine/provider.py",
+      "source": "/workspace/abc-couture-engine/engine/provider.py",
+      "sha256": "18c91eaa9f176166deaa84ba0462be6667735e23b65c620650c35c6f1f58008e",
+      "size": 588,
+      "mode": "100644",
+      "git_blob": "23e93ff2cfad6ac37c55ec4bd1236fa755954082"
+    },
+    {
+      "path": "engine/revised_pilot.py",
+      "source": "/workspace/abc-couture-engine/engine/revised_pilot.py",
+      "sha256": "19f29b29ebdcc3ffe6664a052d0b8c302553a525ef270bdf388bb188b6677712",
+      "size": 9605,
+      "mode": "100644",
+      "git_blob": "baed4a46656befc39ef0c303be12a845fa10dbf9"
+    },
+    {
+      "path": "engine/revised_qc.py",
+      "source": "/workspace/abc-couture-engine/engine/revised_qc.py",
+      "sha256": "99d4bed99a6c0438b7a93e22f687d9d3cb74fdc29d62116d05b98d4a83266bc5",
+      "size": 13332,
+      "mode": "100644",
+      "git_blob": "681c72509f3d69f026a5f38a3cc09c1c38e1657a"
+    },
+    {
+      "path": "engine/sample.py",
+      "source": "/workspace/abc-couture-engine/engine/sample.py",
+      "sha256": "b89dd9bbcf481bf630b17fbfe5df8a4ef984409b2aaa37207a7eff5afe2d0592",
+      "size": 654,
+      "mode": "100644",
+      "git_blob": "379d67748142b83c6d7b6fb6e7f909d2f034d29a"
+    },
+    {
+      "path": "engine/skirt_single_look.py",
+      "source": "/workspace/abc-couture-engine/engine/skirt_single_look.py",
+      "sha256": "4a5968f00757874a332939445360717ee4bf84a1b0700a4161e5ab55e2d90dfe",
+      "size": 8479,
+      "mode": "100644",
+      "git_blob": "bb1bde5c3570ebbb3ba335e6c36966d85ebae335"
+    },
+    {
+      "path": "engine/validation.py",
+      "source": "/workspace/abc-couture-engine/engine/validation.py",
+      "sha256": "2e1fe81a3f34eb5f5adf53b7af81a447d8132811908ad98f1f220d206c32d4a0",
+      "size": 1574,
+      "mode": "100644",
+      "git_blob": "f5baa97bc35cc0f3518c2314a160bb7b4e40f290"
+    },
+    {
+      "path": "outputs/ABC_Couture_Dossier.pdf",
+      "source": "/workspace/abc-couture-engine/outputs/ABC_Couture_Dossier.pdf",
+      "sha256": "19a6cce275230d76961d9073291e8485d6d04f717a71a9e058ee37a82028345a",
+      "size": 17463,
+      "mode": "100644",
+      "git_blob": "c84a482e899335b202a2b53f4fd1497aa79cf46b"
+    },
+    {
+      "path": "outputs/ENGINE_CAPABILITY_REPORT.md",
+      "source": "/workspace/abc-couture-engine/outputs/ENGINE_CAPABILITY_REPORT.md",
+      "sha256": "c3ba9c341960fec7f149c3595e865419a490efe120c72815d5d61c3780db217a",
+      "size": 402,
+      "mode": "100644",
+      "git_blob": "581a6f2108a814af802e88ba7e5e3aabc46ee042"
+    },
+    {
+      "path": "outputs/OUTPUT_MANIFEST.json",
+      "source": "/workspace/abc-couture-engine/outputs/OUTPUT_MANIFEST.json",
+      "sha256": "9099e4ec78a9a0723faa4dca856b6936a116371bbebf1ce93514cb0db2f965d1",
+      "size": 222,
+      "mode": "100644",
+      "git_blob": "753c759daacb34c38e53079261fa3e5ef74c3fa3"
+    },
+    {
+      "path": "outputs/SYNTHETIC_SAMPLE_REFERENCE.png",
+      "source": "/workspace/abc-couture-engine/outputs/SYNTHETIC_SAMPLE_REFERENCE.png",
+      "sha256": "7938050589a5b64347bc512490075a6762a63c9549537976ec894ee07a0d81de",
+      "size": 9906,
+      "mode": "100644",
+      "git_blob": "598a0f6527ce5229b19cba0159dce4ab00b5bd32"
+    },
+    {
+      "path": "outputs/VALIDATION_REPORT.json",
+      "source": "/workspace/abc-couture-engine/outputs/VALIDATION_REPORT.json",
+      "sha256": "52beda37a124d9e367817c9e3b3cd82974c45de3a6b0ab6426987572a6ee765c",
+      "size": 113,
+      "mode": "100644",
+      "git_blob": "c141e848a7293883c8d31a990d3356f73bfd37c1"
+    },
+    {
+      "path": "outputs/VALIDATION_REPORT.md",
+      "source": "/workspace/abc-couture-engine/outputs/VALIDATION_REPORT.md",
+      "sha256": "9eed0946afbb5f955484f6c1d39463dc02ee422f46792d1c9de2aaea734a8111",
+      "size": 166,
+      "mode": "100644",
+      "git_blob": "358db41df90e2147585e092108d94dd8df5e1da9"
+    },
+    {
+      "path": "projects/.gitkeep",
+      "source": "/workspace/abc-couture-engine/projects/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "mode": "100644",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/GARMENT_INDEX.md",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/GARMENT_INDEX.md",
+      "sha256": "9a6e60050e272aa4d9d7a5de551f5450b6e84f3f00979b830fc9e4f13484b7b1",
+      "size": 912,
+      "mode": "100644",
+      "git_blob": "6b81948887ce4fe136165904891c47e9c2b2bc3a"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/PILOT_ANALYSIS.md",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/PILOT_ANALYSIS.md",
+      "sha256": "009d927dde178838b0be31d7e10fd976781c3d3d0089c61ec9ceacad1be2a11e",
+      "size": 1248,
+      "mode": "100644",
+      "git_blob": "06017fd331e50e3f0a35bf98a7ee09615396fcb9"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/01_F621ITFUAF0S0997/reference/01_xref_15.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/01_F621ITFUAF0S0997/reference/01_xref_15.jpeg",
+      "sha256": "e261b20286157ad93b4f15e3daaadc5ea584acfa5e8d3a4cd43be9d946dafc7e",
+      "size": 69212,
+      "mode": "100644",
+      "git_blob": "3f393688e00de7616c4745ff7c60bd345c8e1732"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/01_F621ITFUAF0S0997/reference/02_xref_16.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/01_F621ITFUAF0S0997/reference/02_xref_16.jpeg",
+      "sha256": "b44a560e68ad93d58ac27f17fb4474bb3c5a5eec98799a28fca327776d55633b",
+      "size": 70005,
+      "mode": "100644",
+      "git_blob": "26bb8103a3956525b4ad3a2510977256054f6a5d"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/01_F621ITFUAF0S0997/reference/03_xref_17.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/01_F621ITFUAF0S0997/reference/03_xref_17.jpeg",
+      "sha256": "5db3b111bfbbba8238c4267b44b716a551bb984b62039d328ebf261cb2497666",
+      "size": 120309,
+      "mode": "100644",
+      "git_blob": "37d187c4d354aed82cacda607f837c4cf277b699"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/01_F621ITFUAF0S0997/reference/04_xref_18.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/01_F621ITFUAF0S0997/reference/04_xref_18.jpeg",
+      "sha256": "cb8038a08bec0d2f55c711a86a0b58d85ce869cd088fa9f8a81a913dc55e4ba1",
+      "size": 149687,
+      "mode": "100644",
+      "git_blob": "79e41c971c8e51b5f5e733fd5c7bc221eefc4abc"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/01_F621ITFUAF0S0997/reference/05_xref_19.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/01_F621ITFUAF0S0997/reference/05_xref_19.jpeg",
+      "sha256": "c6017af2ea42e0643c0b9198a47197b02b9198e513376e059f06285c15e08d89",
+      "size": 71148,
+      "mode": "100644",
+      "git_blob": "f05776bdb41d11d78b1284e9853fffc094c41f38"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/01_F621ITFUAF0S0997/reference/06_xref_20.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/01_F621ITFUAF0S0997/reference/06_xref_20.jpeg",
+      "sha256": "713d8edec41c26e7db59e017580c1815100eb6267860c9778aad30b5bee5a2fc",
+      "size": 335962,
+      "mode": "100644",
+      "git_blob": "c575c215c059008ed9a9637037ef8eae0e8d08a3"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/02_F621LZFJODYS0997/reference/01_xref_24.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/02_F621LZFJODYS0997/reference/01_xref_24.jpeg",
+      "sha256": "67c170c13fd5608f8023f4247c1a3689cd9a28ac1fd67867cbe17152c5ce261c",
+      "size": 197298,
+      "mode": "100644",
+      "git_blob": "a54c916de8ba7441a42addfd75e145a18f5f86c8"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/02_F621LZFJODYS0997/reference/02_xref_25.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/02_F621LZFJODYS0997/reference/02_xref_25.jpeg",
+      "sha256": "975d8d1e83d24473add4db7bef63e4c90b48d33319a032a4be66e8adb35f0b4a",
+      "size": 145546,
+      "mode": "100644",
+      "git_blob": "671dc59a019f91c167406b131a8c3811afbcbc12"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/02_F621LZFJODYS0997/reference/03_xref_26.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/02_F621LZFJODYS0997/reference/03_xref_26.jpeg",
+      "sha256": "9672c7f1957cb624b66db47d2cbb180148c133fcba5b04b83dd80afabc84cd45",
+      "size": 375611,
+      "mode": "100644",
+      "git_blob": "8ef0b1a193cf77d40626713460ff88750d387dda"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/02_F621LZFJODYS0997/reference/04_xref_27.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/02_F621LZFJODYS0997/reference/04_xref_27.jpeg",
+      "sha256": "feb0e8f9a7aabf39b14d1746b1065960531a711b6877ac610890d98d7cde6cd7",
+      "size": 133837,
+      "mode": "100644",
+      "git_blob": "ca75d4200e54ce284d0c460e94e1afef5d95b30b"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/02_F621LZFJODYS0997/reference/05_xref_28.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/02_F621LZFJODYS0997/reference/05_xref_28.jpeg",
+      "sha256": "0713de740db6575bb07db7f2ea10b83d96a9896c17ebe14256dfc0d8d5a7d335",
+      "size": 136586,
+      "mode": "100644",
+      "git_blob": "5663667786033733611d297b021ac343a48b23a6"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/02_F621LZFJODYS0997/reference/06_xref_29.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/02_F621LZFJODYS0997/reference/06_xref_29.jpeg",
+      "sha256": "303983ccbf6c46d54618d67e3b567f88b947a2cf4f479ae845ea476ebe80a3b9",
+      "size": 201705,
+      "mode": "100644",
+      "git_blob": "4b8b31bde0436dd37ad7ffa7f74a8858d64b2655"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/generated/four_view_couture.png",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/generated/four_view_couture.png",
+      "sha256": "15e2a77312ff5be0674b0e98f464bdf4de12001ccc301b84400a6aa4317a094c",
+      "size": 1721380,
+      "mode": "100644",
+      "git_blob": "512cc421dffbff8c1eb2edb9d0e3ad53e4ef03e2"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/generated/four_view_couture_revised.png",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/generated/four_view_couture_revised.png",
+      "sha256": "c6eeca718457e8548d1f1768e24f6af43f9394d3fccee9004da055d2f2b4ac49",
+      "size": 2360511,
+      "mode": "100644",
+      "git_blob": "8624cc1734cd59f8892b6ca680c1673190556828"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/01_xref_33.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/01_xref_33.jpeg",
+      "sha256": "e49c1e6164015393fa3be73f53ef37d0d4e1a7fce9e7848164f7e64817a2a221",
+      "size": 91099,
+      "mode": "100644",
+      "git_blob": "3849fcc4bdfdec96d78c4d26a907abbab944507c"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/02_xref_34.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/02_xref_34.jpeg",
+      "sha256": "2596dce096c7e98c99f701ae6458700ab8541cbe254d2c7283b9bf30d6c5aecd",
+      "size": 68122,
+      "mode": "100644",
+      "git_blob": "aa3375e71c4d3ce0903ad87bf8c8428d5e0f8e65"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/03_xref_35.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/03_xref_35.jpeg",
+      "sha256": "d1d20a88f7fae613aa807b4dbb9ee48add50a5610caefc8a1d854350e839f39e",
+      "size": 161080,
+      "mode": "100644",
+      "git_blob": "b236ebe22795d137f5bafe797bef6c75eb343a6b"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/04_xref_36.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/04_xref_36.jpeg",
+      "sha256": "97a44edc5a750e2489413b770f2502183477180d3b3ad371d073a98af1882f2d",
+      "size": 132713,
+      "mode": "100644",
+      "git_blob": "7a983d7d07670e425cfbd86382abdf347ca5d9a4"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/05_xref_37.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/05_xref_37.jpeg",
+      "sha256": "b1a0adafdbe984c95be8efea6cb456e1b1561760da5e4c7c14cb8ebae8af1402",
+      "size": 87985,
+      "mode": "100644",
+      "git_blob": "55822218f12f78ea120635b3d0120a8b0077e9de"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/06_xref_38.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/06_xref_38.jpeg",
+      "sha256": "d91a8c784e4ead15869962794ce6f492b4123910fb0791bf4ce8ed02d801314c",
+      "size": 257679,
+      "mode": "100644",
+      "git_blob": "61d8ab81190cb647c145a87b18184d422c65d535"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/detail_front.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/detail_front.jpeg",
+      "sha256": "d1d20a88f7fae613aa807b4dbb9ee48add50a5610caefc8a1d854350e839f39e",
+      "size": 161080,
+      "mode": "100644",
+      "git_blob": "b236ebe22795d137f5bafe797bef6c75eb343a6b"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/model_back.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/model_back.jpeg",
+      "sha256": "97a44edc5a750e2489413b770f2502183477180d3b3ad371d073a98af1882f2d",
+      "size": 132713,
+      "mode": "100644",
+      "git_blob": "7a983d7d07670e425cfbd86382abdf347ca5d9a4"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/model_front.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/model_front.jpeg",
+      "sha256": "2596dce096c7e98c99f701ae6458700ab8541cbe254d2c7283b9bf30d6c5aecd",
+      "size": 68122,
+      "mode": "100644",
+      "git_blob": "aa3375e71c4d3ce0903ad87bf8c8428d5e0f8e65"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/product_back.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/product_back.jpeg",
+      "sha256": "b1a0adafdbe984c95be8efea6cb456e1b1561760da5e4c7c14cb8ebae8af1402",
+      "size": 87985,
+      "mode": "100644",
+      "git_blob": "55822218f12f78ea120635b3d0120a8b0077e9de"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/product_front.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/product_front.jpeg",
+      "sha256": "e49c1e6164015393fa3be73f53ef37d0d4e1a7fce9e7848164f7e64817a2a221",
+      "size": 91099,
+      "mode": "100644",
+      "git_blob": "3849fcc4bdfdec96d78c4d26a907abbab944507c"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/sequin_closeup.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/sequin_closeup.jpeg",
+      "sha256": "d91a8c784e4ead15869962794ce6f492b4123910fb0791bf4ce8ed02d801314c",
+      "size": 257679,
+      "mode": "100644",
+      "git_blob": "61d8ab81190cb647c145a87b18184d422c65d535"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/04_F623UZFJODZS0997/reference/01_xref_42.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/04_F623UZFJODZS0997/reference/01_xref_42.jpeg",
+      "sha256": "edd8e6e6502db87fbb1783d19ccdfd7475198094bb538ab16f0dc8929a029939",
+      "size": 134937,
+      "mode": "100644",
+      "git_blob": "d8fd2f6c155a7b5fa8f8343b8eb6d7fb74609695"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/04_F623UZFJODZS0997/reference/02_xref_43.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/04_F623UZFJODZS0997/reference/02_xref_43.jpeg",
+      "sha256": "5b6817d3822f128f7610e703ed792d65118168f3bb843a7fee31777804e90d05",
+      "size": 121202,
+      "mode": "100644",
+      "git_blob": "e96140505138f60c1b52670651bec5e4227fd54b"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/04_F623UZFJODZS0997/reference/03_xref_44.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/04_F623UZFJODZS0997/reference/03_xref_44.jpeg",
+      "sha256": "e0c509bc6acde7e7957c1d90a722303343710440e149e880d371f58b69653dee",
+      "size": 153993,
+      "mode": "100644",
+      "git_blob": "83834c4d4bc36d9c04a01e03540a0f2b092b35d5"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/04_F623UZFJODZS0997/reference/04_xref_45.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/04_F623UZFJODZS0997/reference/04_xref_45.jpeg",
+      "sha256": "aab4e84efa871ba43b9bc3b83d51f4b3992bad421478d1cb7ac717920fad03fd",
+      "size": 284976,
+      "mode": "100644",
+      "git_blob": "545199ad9bc24340b656883e4ced0e035b0cc453"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/04_F623UZFJODZS0997/reference/05_xref_46.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/04_F623UZFJODZS0997/reference/05_xref_46.jpeg",
+      "sha256": "914f09d8159525ddc7006d1de0f828038df6c7aa7ae9bbf746ecec18a07100b2",
+      "size": 134283,
+      "mode": "100644",
+      "git_blob": "2341c04b24bd0411202bee4e3afd980ecc0da365"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/04_F623UZFJODZS0997/reference/06_xref_47.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/04_F623UZFJODZS0997/reference/06_xref_47.jpeg",
+      "sha256": "af868751d09769b39d8a1bf61f7ea7afa88146ca578fcd2410d54a23b72e1b61",
+      "size": 295878,
+      "mode": "100644",
+      "git_blob": "64c70a69d59ebebcc2a0ee74d1b3e2422e9c143a"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/05_F620VZFJUBPS0997/reference/01_xref_51.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/05_F620VZFJUBPS0997/reference/01_xref_51.jpeg",
+      "sha256": "eb8e7bd081b51fd944f134741701a73027ba91466da3fd91cd92284909ef42b9",
+      "size": 110989,
+      "mode": "100644",
+      "git_blob": "6ab141777bb1ed06f8d8c2e89223b5ea293c670b"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/05_F620VZFJUBPS0997/reference/02_xref_52.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/05_F620VZFJUBPS0997/reference/02_xref_52.jpeg",
+      "sha256": "6e72fa6bc9ce75c968586a9067c6f9f628f555860bd2eba3510dbc1b54b96ce8",
+      "size": 77865,
+      "mode": "100644",
+      "git_blob": "e4e06ee35f8a9d067d2fe256b0187d9c4be0bc1b"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/05_F620VZFJUBPS0997/reference/03_xref_53.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/05_F620VZFJUBPS0997/reference/03_xref_53.jpeg",
+      "sha256": "3a84381d6218419a80f7a5b35f88f64dea3fa7847ac07e9cf937080f67e4f80e",
+      "size": 158681,
+      "mode": "100644",
+      "git_blob": "237676b3479027daa8344fa15a0138de3d88125a"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/05_F620VZFJUBPS0997/reference/04_xref_54.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/05_F620VZFJUBPS0997/reference/04_xref_54.jpeg",
+      "sha256": "696b9fb0b9a6f39640f22b6fb642693c74f3bb1d28305dd0925334bd69fc766c",
+      "size": 265278,
+      "mode": "100644",
+      "git_blob": "fec1ee9c323fc0ab6557f55ef1fce92c7af3c32d"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/05_F620VZFJUBPS0997/reference/05_xref_55.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/05_F620VZFJUBPS0997/reference/05_xref_55.jpeg",
+      "sha256": "95813cb162a7210e8aef0c8be243ba68a046b3df4c0508d6e1631401e4ebb4f0",
+      "size": 108142,
+      "mode": "100644",
+      "git_blob": "710f90d5664b2610d5d3e2fa99342b1f36282c34"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/05_F620VZFJUBPS0997/reference/06_xref_56.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/05_F620VZFJUBPS0997/reference/06_xref_56.jpeg",
+      "sha256": "860d15559a5c47e1391df25b3217555b12a166c92184d4576b938b97d3694ca4",
+      "size": 523194,
+      "mode": "100644",
+      "git_blob": "2b094c85c23788317a6b77a7bf8594f8887a5bbf"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/output/ABC_Couture_DG_F623MTILME4N0000_Pilot.pdf",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/output/ABC_Couture_DG_F623MTILME4N0000_Pilot.pdf",
+      "sha256": "eefc18565d961d890f9e7cd841fa714a20dba4851202fd093843a97a4a9e06c9",
+      "size": 3134182,
+      "mode": "100644",
+      "git_blob": "47ed8ea0ad6c38028f706268c5bdc988b47d0cc7"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/output/ABC_Couture_DG_F623MTILME4N0000_REVISED.pdf",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/output/ABC_Couture_DG_F623MTILME4N0000_REVISED.pdf",
+      "sha256": "4f9e0d241262aa5fe8d991847f7d6b50689af80facca34cdd6e1abc125218dc4",
+      "size": 3985191,
+      "mode": "100644",
+      "git_blob": "bafdb3d0f95408b67e713fad24cae9d30c373726"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/output/ABC_PROTOCOL_COMPLIANCE_MATRIX.md",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/output/ABC_PROTOCOL_COMPLIANCE_MATRIX.md",
+      "sha256": "5979c4be3944540a6b53129bdaa7baf77358251ee2bcdd3b72f8cb85355507bb",
+      "size": 5550,
+      "mode": "100644",
+      "git_blob": "383bf4d2f2250f14f993d57a7302b63c2880e5b2"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/output/ALL_EXTRACTED_REFERENCES.zip",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/output/ALL_EXTRACTED_REFERENCES.zip",
+      "sha256": "99151dcccd1ca7a0a9c31fa85940f153495eeba14ef7b2b9d15a81a555caa9e9",
+      "size": 5064521,
+      "mode": "100644",
+      "git_blob": "7de31cbea81818dace92f276fb647affcab36380"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/output/ASSET_PROVENANCE.json",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/output/ASSET_PROVENANCE.json",
+      "sha256": "1ee8ab46f3c598131cb2a2477a055c381b1463a3591cbe952299001809b4f8d0",
+      "size": 4674,
+      "mode": "100644",
+      "git_blob": "ce543a9068ee475bef9c130fefde19262d4d051e"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/output/ENGINE_CAPABILITY_REPORT.md",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/output/ENGINE_CAPABILITY_REPORT.md",
+      "sha256": "e7367df4359503c27cb32376f1eef4bbffe72bffe52caef13e253277dce15aa2",
+      "size": 520,
+      "mode": "100644",
+      "git_blob": "173ab95fe441bb9c09d6b3e26e6da9bf5f6e3c7a"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/output/HIGH_DEFINITION_AUDIT.json",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/output/HIGH_DEFINITION_AUDIT.json",
+      "sha256": "3f2162d12697ea93324b6bbd95b6c35d1cb68e424896f42f4615ddf5baff923e",
+      "size": 9265,
+      "mode": "100644",
+      "git_blob": "ec5657a309dd7a744c51f5564bde532218e7a260"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/output/PILOT_REFERENCE_SET.zip",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/output/PILOT_REFERENCE_SET.zip",
+      "sha256": "799eab545bdbd9671a7dc97c073444d4975b5cf60498a26d4618aabea66a7ba7",
+      "size": 1554213,
+      "mode": "100644",
+      "git_blob": "3aea3d4c99dd9dc057316285ee68db061ba833fb"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/output/REVISED_ASSET_PROVENANCE.json",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/output/REVISED_ASSET_PROVENANCE.json",
+      "sha256": "3ca0a21c0beea0bded5107ab95583153fd1e6c0de288ac56c76ec9950c20dcc0",
+      "size": 5619,
+      "mode": "100644",
+      "git_blob": "510c98666fb2eca497238c6aa32ff15c55677d22"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/output/TECHNICAL_COMPLETENESS_REPORT.md",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/output/TECHNICAL_COMPLETENESS_REPORT.md",
+      "sha256": "dd15bcaec64bbd6c055d1b47058500ec9d17073901d0809604d32f78d8f316c8",
+      "size": 612,
+      "mode": "100644",
+      "git_blob": "1ea26da0dcf3559efa2d58bf2f35171b2ead3b1f"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/output/VALIDATION_REPORT.json",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/output/VALIDATION_REPORT.json",
+      "sha256": "6e8fe67e2730be89cad38f79380d0531d981dec283c27cb8ef7437c61e64fe97",
+      "size": 834,
+      "mode": "100644",
+      "git_blob": "b81f6809997fc10adaaaee13d271377ba3e36b2a"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/output/VALIDATION_REPORT.md",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/output/VALIDATION_REPORT.md",
+      "sha256": "c6b7144c06d393881f4eb78da2c75b311622368c346179ff7e9795e5ddfa4e76",
+      "size": 369,
+      "mode": "100644",
+      "git_blob": "769f5d12d36d32853604e63663aab3b03108747e"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/output/VISUAL_FIDELITY_REPORT.md",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/output/VISUAL_FIDELITY_REPORT.md",
+      "sha256": "fd778b7913e5b3fa7e77219075467b0238a5d1c151f2881b259614e1f32e7885",
+      "size": 768,
+      "mode": "100644",
+      "git_blob": "4799336d01e2b18b68ca31bc468e4ff24ccf5bbc"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/output/page_1_preview.png",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/output/page_1_preview.png",
+      "sha256": "ed2732c1b94cc34e36fc536f60ed07b0d187b444d1a19ae98adbcfa8f9984769",
+      "size": 185230,
+      "mode": "100644",
+      "git_blob": "fdd4032cee49d3b95f5053f3cc64df9cab620e3f"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/output/page_2_preview.png",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/output/page_2_preview.png",
+      "sha256": "2cff34f8ac25b31a34c3e0bbccababe7b8b1b170c78beca1a90de0ff7e26f24b",
+      "size": 662069,
+      "mode": "100644",
+      "git_blob": "1ef8ab00abb40b14719794b2eb2e7653dc4ef92c"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/output/page_3_preview.png",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/output/page_3_preview.png",
+      "sha256": "0adc53ac925feb2c09ede52c650f0f1d18cd155073b9c367f018939f207907b2",
+      "size": 98314,
+      "mode": "100644",
+      "git_blob": "96c2ed11baf28822690f6985eab6baa49ad4f13d"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/output/page_4_preview.png",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/output/page_4_preview.png",
+      "sha256": "8aa562bd7980183657ce7b4a413a6b3c1f52d40ec1e476bfb9459e571f05c59e",
+      "size": 474599,
+      "mode": "100644",
+      "git_blob": "5823e8d3962d2023248b74c35cda872877b26e10"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/output/page_5_preview.png",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/output/page_5_preview.png",
+      "sha256": "c831bd67304c5146fb36589093037de32dbd675f6dda5e54c78beff5c1b7be4c",
+      "size": 230496,
+      "mode": "100644",
+      "git_blob": "002acfec83179a06d208d9fb753d1fdcfe2c9cfa"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/references/extraction_manifest.json",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/references/extraction_manifest.json",
+      "sha256": "b4f3bf505a391691313b7398d8798534372444dfa031e2a04d5c222f7d93343c",
+      "size": 16167,
+      "mode": "100644",
+      "git_blob": "f96a344c99acb0233a5980b9296c148e65120fdd"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/references/raw/xref_15.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/references/raw/xref_15.jpeg",
+      "sha256": "e261b20286157ad93b4f15e3daaadc5ea584acfa5e8d3a4cd43be9d946dafc7e",
+      "size": 69212,
+      "mode": "100644",
+      "git_blob": "3f393688e00de7616c4745ff7c60bd345c8e1732"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/references/raw/xref_16.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/references/raw/xref_16.jpeg",
+      "sha256": "b44a560e68ad93d58ac27f17fb4474bb3c5a5eec98799a28fca327776d55633b",
+      "size": 70005,
+      "mode": "100644",
+      "git_blob": "26bb8103a3956525b4ad3a2510977256054f6a5d"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/references/raw/xref_17.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/references/raw/xref_17.jpeg",
+      "sha256": "5db3b111bfbbba8238c4267b44b716a551bb984b62039d328ebf261cb2497666",
+      "size": 120309,
+      "mode": "100644",
+      "git_blob": "37d187c4d354aed82cacda607f837c4cf277b699"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/references/raw/xref_18.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/references/raw/xref_18.jpeg",
+      "sha256": "cb8038a08bec0d2f55c711a86a0b58d85ce869cd088fa9f8a81a913dc55e4ba1",
+      "size": 149687,
+      "mode": "100644",
+      "git_blob": "79e41c971c8e51b5f5e733fd5c7bc221eefc4abc"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/references/raw/xref_19.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/references/raw/xref_19.jpeg",
+      "sha256": "c6017af2ea42e0643c0b9198a47197b02b9198e513376e059f06285c15e08d89",
+      "size": 71148,
+      "mode": "100644",
+      "git_blob": "f05776bdb41d11d78b1284e9853fffc094c41f38"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/references/raw/xref_20.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/references/raw/xref_20.jpeg",
+      "sha256": "713d8edec41c26e7db59e017580c1815100eb6267860c9778aad30b5bee5a2fc",
+      "size": 335962,
+      "mode": "100644",
+      "git_blob": "c575c215c059008ed9a9637037ef8eae0e8d08a3"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/references/raw/xref_24.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/references/raw/xref_24.jpeg",
+      "sha256": "67c170c13fd5608f8023f4247c1a3689cd9a28ac1fd67867cbe17152c5ce261c",
+      "size": 197298,
+      "mode": "100644",
+      "git_blob": "a54c916de8ba7441a42addfd75e145a18f5f86c8"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/references/raw/xref_25.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/references/raw/xref_25.jpeg",
+      "sha256": "975d8d1e83d24473add4db7bef63e4c90b48d33319a032a4be66e8adb35f0b4a",
+      "size": 145546,
+      "mode": "100644",
+      "git_blob": "671dc59a019f91c167406b131a8c3811afbcbc12"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/references/raw/xref_26.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/references/raw/xref_26.jpeg",
+      "sha256": "9672c7f1957cb624b66db47d2cbb180148c133fcba5b04b83dd80afabc84cd45",
+      "size": 375611,
+      "mode": "100644",
+      "git_blob": "8ef0b1a193cf77d40626713460ff88750d387dda"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/references/raw/xref_27.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/references/raw/xref_27.jpeg",
+      "sha256": "feb0e8f9a7aabf39b14d1746b1065960531a711b6877ac610890d98d7cde6cd7",
+      "size": 133837,
+      "mode": "100644",
+      "git_blob": "ca75d4200e54ce284d0c460e94e1afef5d95b30b"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/references/raw/xref_28.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/references/raw/xref_28.jpeg",
+      "sha256": "0713de740db6575bb07db7f2ea10b83d96a9896c17ebe14256dfc0d8d5a7d335",
+      "size": 136586,
+      "mode": "100644",
+      "git_blob": "5663667786033733611d297b021ac343a48b23a6"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/references/raw/xref_29.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/references/raw/xref_29.jpeg",
+      "sha256": "303983ccbf6c46d54618d67e3b567f88b947a2cf4f479ae845ea476ebe80a3b9",
+      "size": 201705,
+      "mode": "100644",
+      "git_blob": "4b8b31bde0436dd37ad7ffa7f74a8858d64b2655"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/references/raw/xref_33.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/references/raw/xref_33.jpeg",
+      "sha256": "e49c1e6164015393fa3be73f53ef37d0d4e1a7fce9e7848164f7e64817a2a221",
+      "size": 91099,
+      "mode": "100644",
+      "git_blob": "3849fcc4bdfdec96d78c4d26a907abbab944507c"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/references/raw/xref_34.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/references/raw/xref_34.jpeg",
+      "sha256": "2596dce096c7e98c99f701ae6458700ab8541cbe254d2c7283b9bf30d6c5aecd",
+      "size": 68122,
+      "mode": "100644",
+      "git_blob": "aa3375e71c4d3ce0903ad87bf8c8428d5e0f8e65"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/references/raw/xref_35.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/references/raw/xref_35.jpeg",
+      "sha256": "d1d20a88f7fae613aa807b4dbb9ee48add50a5610caefc8a1d854350e839f39e",
+      "size": 161080,
+      "mode": "100644",
+      "git_blob": "b236ebe22795d137f5bafe797bef6c75eb343a6b"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/references/raw/xref_36.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/references/raw/xref_36.jpeg",
+      "sha256": "97a44edc5a750e2489413b770f2502183477180d3b3ad371d073a98af1882f2d",
+      "size": 132713,
+      "mode": "100644",
+      "git_blob": "7a983d7d07670e425cfbd86382abdf347ca5d9a4"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/references/raw/xref_37.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/references/raw/xref_37.jpeg",
+      "sha256": "b1a0adafdbe984c95be8efea6cb456e1b1561760da5e4c7c14cb8ebae8af1402",
+      "size": 87985,
+      "mode": "100644",
+      "git_blob": "55822218f12f78ea120635b3d0120a8b0077e9de"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/references/raw/xref_38.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/references/raw/xref_38.jpeg",
+      "sha256": "d91a8c784e4ead15869962794ce6f492b4123910fb0791bf4ce8ed02d801314c",
+      "size": 257679,
+      "mode": "100644",
+      "git_blob": "61d8ab81190cb647c145a87b18184d422c65d535"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/references/raw/xref_42.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/references/raw/xref_42.jpeg",
+      "sha256": "edd8e6e6502db87fbb1783d19ccdfd7475198094bb538ab16f0dc8929a029939",
+      "size": 134937,
+      "mode": "100644",
+      "git_blob": "d8fd2f6c155a7b5fa8f8343b8eb6d7fb74609695"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/references/raw/xref_43.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/references/raw/xref_43.jpeg",
+      "sha256": "5b6817d3822f128f7610e703ed792d65118168f3bb843a7fee31777804e90d05",
+      "size": 121202,
+      "mode": "100644",
+      "git_blob": "e96140505138f60c1b52670651bec5e4227fd54b"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/references/raw/xref_44.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/references/raw/xref_44.jpeg",
+      "sha256": "e0c509bc6acde7e7957c1d90a722303343710440e149e880d371f58b69653dee",
+      "size": 153993,
+      "mode": "100644",
+      "git_blob": "83834c4d4bc36d9c04a01e03540a0f2b092b35d5"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/references/raw/xref_45.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/references/raw/xref_45.jpeg",
+      "sha256": "aab4e84efa871ba43b9bc3b83d51f4b3992bad421478d1cb7ac717920fad03fd",
+      "size": 284976,
+      "mode": "100644",
+      "git_blob": "545199ad9bc24340b656883e4ced0e035b0cc453"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/references/raw/xref_46.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/references/raw/xref_46.jpeg",
+      "sha256": "914f09d8159525ddc7006d1de0f828038df6c7aa7ae9bbf746ecec18a07100b2",
+      "size": 134283,
+      "mode": "100644",
+      "git_blob": "2341c04b24bd0411202bee4e3afd980ecc0da365"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/references/raw/xref_47.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/references/raw/xref_47.jpeg",
+      "sha256": "af868751d09769b39d8a1bf61f7ea7afa88146ca578fcd2410d54a23b72e1b61",
+      "size": 295878,
+      "mode": "100644",
+      "git_blob": "64c70a69d59ebebcc2a0ee74d1b3e2422e9c143a"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/references/raw/xref_51.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/references/raw/xref_51.jpeg",
+      "sha256": "eb8e7bd081b51fd944f134741701a73027ba91466da3fd91cd92284909ef42b9",
+      "size": 110989,
+      "mode": "100644",
+      "git_blob": "6ab141777bb1ed06f8d8c2e89223b5ea293c670b"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/references/raw/xref_52.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/references/raw/xref_52.jpeg",
+      "sha256": "6e72fa6bc9ce75c968586a9067c6f9f628f555860bd2eba3510dbc1b54b96ce8",
+      "size": 77865,
+      "mode": "100644",
+      "git_blob": "e4e06ee35f8a9d067d2fe256b0187d9c4be0bc1b"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/references/raw/xref_53.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/references/raw/xref_53.jpeg",
+      "sha256": "3a84381d6218419a80f7a5b35f88f64dea3fa7847ac07e9cf937080f67e4f80e",
+      "size": 158681,
+      "mode": "100644",
+      "git_blob": "237676b3479027daa8344fa15a0138de3d88125a"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/references/raw/xref_54.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/references/raw/xref_54.jpeg",
+      "sha256": "696b9fb0b9a6f39640f22b6fb642693c74f3bb1d28305dd0925334bd69fc766c",
+      "size": 265278,
+      "mode": "100644",
+      "git_blob": "fec1ee9c323fc0ab6557f55ef1fce92c7af3c32d"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/references/raw/xref_55.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/references/raw/xref_55.jpeg",
+      "sha256": "95813cb162a7210e8aef0c8be243ba68a046b3df4c0508d6e1631401e4ebb4f0",
+      "size": 108142,
+      "mode": "100644",
+      "git_blob": "710f90d5664b2610d5d3e2fa99342b1f36282c34"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/references/raw/xref_56.jpeg",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/references/raw/xref_56.jpeg",
+      "sha256": "860d15559a5c47e1391df25b3217555b12a166c92184d4576b938b97d3694ca4",
+      "size": 523194,
+      "mode": "100644",
+      "git_blob": "2b094c85c23788317a6b77a7bf8594f8887a5bbf"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/source/DG_Cocktail_Evening_Online_2026.pdf",
+      "source": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/source/DG_Cocktail_Evening_Online_2026.pdf",
+      "sha256": "dfe54378913114f7f9a4c93fe073bb86e1b0317f59f79b58aa243b9fdafbc648",
+      "size": 5227918,
+      "mode": "100644",
+      "git_blob": "b93de7292522b07afa2dddabe212be4101aad467"
+    },
+    {
+      "path": "projects/dg-skirt-F4DE8ZGDD0VS8400/generated/four_view_candidate1.png",
+      "source": "/workspace/abc-couture-engine/projects/dg-skirt-F4DE8ZGDD0VS8400/generated/four_view_candidate1.png",
+      "sha256": "ef9503b4fd81af37987f1479f2763459dd83c28306f084b1b14081e567dfb37e",
+      "size": 2037697,
+      "mode": "100644",
+      "git_blob": "d09d1293380cfa2c6e93e2ba33f3debc84b0d2db"
+    },
+    {
+      "path": "projects/dg-skirt-F4DE8ZGDD0VS8400/generated/four_view_candidate2.png",
+      "source": "/workspace/abc-couture-engine/projects/dg-skirt-F4DE8ZGDD0VS8400/generated/four_view_candidate2.png",
+      "sha256": "17df643a7f2f8621c9608e6cdc2194e5b0ab978a22870f59b0e37d4985d217eb",
+      "size": 2118225,
+      "mode": "100644",
+      "git_blob": "a0d72eba14c3aff3e87173ce4d5278aeb509cf53"
+    },
+    {
+      "path": "projects/dg-skirt-F4DE8ZGDD0VS8400/generated/four_view_couture.png",
+      "source": "/workspace/abc-couture-engine/projects/dg-skirt-F4DE8ZGDD0VS8400/generated/four_view_couture.png",
+      "sha256": "723ec38acfb1fc95d4119302cc2497984f5262b019ed0f9053cea9254fe97328",
+      "size": 2027212,
+      "mode": "100644",
+      "git_blob": "68d09333c83c1aa3cca3acee99fff36e7e82f78c"
+    },
+    {
+      "path": "projects/dg-skirt-F4DE8ZGDD0VS8400/output/ABC_Couture_F4DE8ZGDD0VS8400_SINGLE_LOOK_REVIEW.pdf",
+      "source": "/workspace/abc-couture-engine/projects/dg-skirt-F4DE8ZGDD0VS8400/output/ABC_Couture_F4DE8ZGDD0VS8400_SINGLE_LOOK_REVIEW.pdf",
+      "sha256": "b29aed6f18a2a8d53e3a4df86b37735ebd9bf3c6d81290d0aa7c9a2bd678b215",
+      "size": 2647935,
+      "mode": "100644",
+      "git_blob": "499ae9c22b5cf55fe2fb7a129acf1ccabf596dd8"
+    },
+    {
+      "path": "projects/dg-skirt-F4DE8ZGDD0VS8400/output/HIGH_DEFINITION_AUDIT.json",
+      "source": "/workspace/abc-couture-engine/projects/dg-skirt-F4DE8ZGDD0VS8400/output/HIGH_DEFINITION_AUDIT.json",
+      "sha256": "7a621740883e4f15ba457c3fca8eabf618bda9c73a89c80472ea133131641a9a",
+      "size": 835,
+      "mode": "100644",
+      "git_blob": "e266c8b345fe92b5a0f77ce6768d801dc0d33880"
+    },
+    {
+      "path": "projects/dg-skirt-F4DE8ZGDD0VS8400/output/IMAGE_PROVENANCE.md",
+      "source": "/workspace/abc-couture-engine/projects/dg-skirt-F4DE8ZGDD0VS8400/output/IMAGE_PROVENANCE.md",
+      "sha256": "f712a32018fa81aa81eb572196363330e723caabbe78272d53938e91d78e4146",
+      "size": 1100,
+      "mode": "100644",
+      "git_blob": "a5d6685459baf49120ea8688e1e6ad7b612e4270"
+    },
+    {
+      "path": "projects/dg-skirt-F4DE8ZGDD0VS8400/output/PROTOCOL_COMPLIANCE_REPORT.md",
+      "source": "/workspace/abc-couture-engine/projects/dg-skirt-F4DE8ZGDD0VS8400/output/PROTOCOL_COMPLIANCE_REPORT.md",
+      "sha256": "410d08fd160882815b74d347431be1667e58f08f60fd75de2ef0735cfb25acdf",
+      "size": 4158,
+      "mode": "100644",
+      "git_blob": "e8d3a4292c74940939f513a906f82f47b21f24ca"
+    },
+    {
+      "path": "projects/dg-skirt-F4DE8ZGDD0VS8400/output/VISUAL_FIDELITY_REPORT.md",
+      "source": "/workspace/abc-couture-engine/projects/dg-skirt-F4DE8ZGDD0VS8400/output/VISUAL_FIDELITY_REPORT.md",
+      "sha256": "1c7db9ec6659ff65a4523c874d1c09af92975b167f60084384968e882598ecbf",
+      "size": 2732,
+      "mode": "100644",
+      "git_blob": "37fa63d34b3eb1c2059cb8d125c3e3ced6e38846"
+    },
+    {
+      "path": "projects/experimental/maison-margiela-SI0CT0007S49465102/v001/build_v001.py",
+      "source": "/workspace/abc-couture-engine/projects/experimental/maison-margiela-SI0CT0007S49465102/v001/build_v001.py",
+      "sha256": "4e35cf61d5b753a9c5ca3e699d9401bd63010b76fa1674853dad6903223d08d8",
+      "size": 14896,
+      "mode": "100644",
+      "git_blob": "305490127e4b7bbdad540b4f714d4f37cc0a5e44"
+    },
+    {
+      "path": "projects/experimental/maison-margiela-SI0CT0007S49465102/v001/generated/back_detail_v001.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/maison-margiela-SI0CT0007S49465102/v001/generated/back_detail_v001.png",
+      "sha256": "04575341991bb351eab490ccdfee776e6cac6a6406ed391200170c88a66be96f",
+      "size": 1637303,
+      "mode": "100644",
+      "git_blob": "ecaad571a904de550d5d4723c3824612c67f6032"
+    },
+    {
+      "path": "projects/experimental/maison-margiela-SI0CT0007S49465102/v001/generated/detail_studies_v001.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/maison-margiela-SI0CT0007S49465102/v001/generated/detail_studies_v001.png",
+      "sha256": "abbb018589051c911196a99a79d65cedef0da0d0236c2739f35f4b01afdac0c6",
+      "size": 2245398,
+      "mode": "100644",
+      "git_blob": "cfb454b1360817f41d82f7ea29bd00ae8225bb5a"
+    },
+    {
+      "path": "projects/experimental/maison-margiela-SI0CT0007S49465102/v001/generated/four_view_v001.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/maison-margiela-SI0CT0007S49465102/v001/generated/four_view_v001.png",
+      "sha256": "567e473937375307e5b075e0de113b88bb9878d71a7ba9e589dc96a54f2499f5",
+      "size": 1606725,
+      "mode": "100644",
+      "git_blob": "1f1f0400f52fc732ecbe51603b723ab6de1175d3"
+    },
+    {
+      "path": "projects/experimental/maison-margiela-SI0CT0007S49465102/v001/output/ABC_Margiela_Hammered_Satin_Gown_EXPERIMENT_v001.pdf",
+      "source": "/workspace/abc-couture-engine/projects/experimental/maison-margiela-SI0CT0007S49465102/v001/output/ABC_Margiela_Hammered_Satin_Gown_EXPERIMENT_v001.pdf",
+      "sha256": "539b3baf9b3614eb093de56985eb5e1361e21025c1f286df5e377ef3ca360d4e",
+      "size": 8132201,
+      "mode": "100644",
+      "git_blob": "89e75bff6d1894da18e51ffb1006cff52de60ac9"
+    },
+    {
+      "path": "projects/experimental/maison-margiela-SI0CT0007S49465102/v001/output/EXPERIMENTAL_REVIEW_v001.md",
+      "source": "/workspace/abc-couture-engine/projects/experimental/maison-margiela-SI0CT0007S49465102/v001/output/EXPERIMENTAL_REVIEW_v001.md",
+      "sha256": "80ca866f1d1456e3aff0c312faf299eb16c1fb6e9f3dc2b6e7e8fd885123166c",
+      "size": 5373,
+      "mode": "100644",
+      "git_blob": "34c30f7c99f31b81a09f3f2b6579dd40759bab80"
+    },
+    {
+      "path": "projects/experimental/maison-margiela-SI0CT0007S49465102/v001/output/RESOLUTION_AND_LAYOUT_AUDIT_v001.json",
+      "source": "/workspace/abc-couture-engine/projects/experimental/maison-margiela-SI0CT0007S49465102/v001/output/RESOLUTION_AND_LAYOUT_AUDIT_v001.json",
+      "sha256": "c3d102f6d9953791db0ba8e1aa1dfa297e612f55ac953787c43631096168bb4d",
+      "size": 2278,
+      "mode": "100644",
+      "git_blob": "9a845e77da61ed299008d2d3e3a32d7768a36d24"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/front_accuracy_gate_v001/Claramae_FRONT_PREVIEW.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/front_accuracy_gate_v001/Claramae_FRONT_PREVIEW.png",
+      "sha256": "1afdaf64677d85c2e1ad3e80231002acb6aae6898c19cb6299af44aa18570604",
+      "size": 1012075,
+      "mode": "100644",
+      "git_blob": "627d9bb67f1ad04c41630919babaa7fb0ad5fd18"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/front_accuracy_gate_v001/Claramae_FRONT_RECONSTRUCTION.svg",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/front_accuracy_gate_v001/Claramae_FRONT_RECONSTRUCTION.svg",
+      "sha256": "511d80b58f17eed60d8f5ed14e4faeca3884a63dac997738a651b08f5ad4436b",
+      "size": 35483,
+      "mode": "100644",
+      "git_blob": "012bee6e36e6953cd1bf37de693d74dca6fd666a"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/front_accuracy_gate_v001/Claramae_FRONT_SOURCE_COMPARISON.pdf",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/front_accuracy_gate_v001/Claramae_FRONT_SOURCE_COMPARISON.pdf",
+      "sha256": "84821ce38c1ed04d83758631be5b8c51b94aa02aa09146780a8a9eca21a5de3e",
+      "size": 219694,
+      "mode": "100644",
+      "git_blob": "60dfb57ed2be96d0a9bf37d1c85f0bdbdb043587"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/front_accuracy_gate_v001/VISUAL_ACCURACY_REPORT.md",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/front_accuracy_gate_v001/VISUAL_ACCURACY_REPORT.md",
+      "sha256": "3090ccfaaf16434385ec6dad95026c96d4084586886d7912cd7c56a9558c8ce4",
+      "size": 5375,
+      "mode": "100644",
+      "git_blob": "af66f726b7f08d267e409eb6931f0024d42fc2c3"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/front_accuracy_gate_v001/build_front.py",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/front_accuracy_gate_v001/build_front.py",
+      "sha256": "fe9436124f3949c265b66a489618a966580e80a438da94e30c79d164ae900997",
+      "size": 19418,
+      "mode": "100644",
+      "git_blob": "9042f8fd1ad8912c0e974b79582827bc55cef7bd"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/front_accuracy_gate_v001/evidence_and_checksums.json",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/front_accuracy_gate_v001/evidence_and_checksums.json",
+      "sha256": "b02a4b8b56bb8216eab6130d214b819a57c4749010a8ee242640846a1c9b13ad",
+      "size": 3541,
+      "mode": "100644",
+      "git_blob": "46b923146b42b51461ffb80c7b85c8d242fd0cb0"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/technical_sheets_v001/build_technical_sheets.py",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/technical_sheets_v001/build_technical_sheets.py",
+      "sha256": "ec1ba847c7d4431d29a63286ebaf87503fcb11d08d8fc7a6ea3948369a47e073",
+      "size": 13209,
+      "mode": "100644",
+      "git_blob": "81428990b1ec3bc3315f6bf5741eeb7593020c4e"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/technical_sheets_v001/output/ABC_AP_01_TECHNICAL_SHEETS_REVIEW_v001.pdf",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/technical_sheets_v001/output/ABC_AP_01_TECHNICAL_SHEETS_REVIEW_v001.pdf",
+      "sha256": "64856c0d6ea5bab5047c9e305c98cd12c3db8d3e5039c443fd16001be671dedc",
+      "size": 213793,
+      "mode": "100644",
+      "git_blob": "ac147f767a0c261f6e9b479779f2803a16796bcc"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/technical_sheets_v001/output/TECHNICAL_SHEETS_AUDIT_v001.json",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/technical_sheets_v001/output/TECHNICAL_SHEETS_AUDIT_v001.json",
+      "sha256": "5e5db6e93bf65a7160267e13ec5a9909cef680c798971ad66fea999c19567ba4",
+      "size": 851,
+      "mode": "100644",
+      "git_blob": "e7ec75e15d2e650bbfb16a8c15f6cd7814793e2e"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/technical_sheets_v001/output/TECHNICAL_SHEETS_REVIEW_REPORT_v001.md",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/technical_sheets_v001/output/TECHNICAL_SHEETS_REVIEW_REPORT_v001.md",
+      "sha256": "91d47a8de2413e8dba53721802f273d8bc42de60a25ccc0a67066891b0b7e27c",
+      "size": 1815,
+      "mode": "100644",
+      "git_blob": "354683f14235c2e955bb4a53198f24474bb9b436"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/technical_sheets_v001/reference_original/photo_01_model_front.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/technical_sheets_v001/reference_original/photo_01_model_front.png",
+      "sha256": "b5daf48a4c9b42ce05cdfe5e6cc96583a062a24e517b582c891f4da6a4a2bb41",
+      "size": 392453,
+      "mode": "100644",
+      "git_blob": "0b10c3fadbc3bd3b9b1ab3692c928aa6135e31e1"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/technical_sheets_v001/reference_original/photo_02_product_front.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/technical_sheets_v001/reference_original/photo_02_product_front.png",
+      "sha256": "9b7043ad8d39e4346bc5d55c01fe85d5027a806763233fa75d5e88bfed142347",
+      "size": 163161,
+      "mode": "100644",
+      "git_blob": "efb2d23fdd406aa6c29df89a6d6ecae57be47a96"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/technical_sheets_v001/reference_original/photo_03_model_threequarter.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/technical_sheets_v001/reference_original/photo_03_model_threequarter.png",
+      "sha256": "60b779c755372f5f052acd8c7728431cafaab24599869648414e30854f39d2ec",
+      "size": 284740,
+      "mode": "100644",
+      "git_blob": "50288a3c37564d993d77237bb0a5f9d0d6f57581"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/technical_sheets_v001/reference_original/photo_04_model_side.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/technical_sheets_v001/reference_original/photo_04_model_side.png",
+      "sha256": "215fc73fa4966ab9358525cc1c930b773430d8742d2e6ab37e4bd32e4e54e362",
+      "size": 223603,
+      "mode": "100644",
+      "git_blob": "dfb068b2d94c8facf77f4af21716113243505a1c"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/technical_sheets_v001/reference_original/photo_05_product_back.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/technical_sheets_v001/reference_original/photo_05_product_back.png",
+      "sha256": "6638d0b436281a3e36ecc5b6159af1ba869fa591baebab4c631eedb7b66be921",
+      "size": 112618,
+      "mode": "100644",
+      "git_blob": "803c5ace8829f97e0dfd9ae29f2941b46ea56c8d"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/drawing_pipeline_repair_v001/vector_reconstruction.py",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/drawing_pipeline_repair_v001/vector_reconstruction.py",
+      "sha256": "1656b5177c3cdd39be6585c33a6670c00d205b46c25df610146c6aeadd7da85a",
+      "size": 20185,
+      "mode": "100644",
+      "git_blob": "ef071cba7baac446a5dcff30ce9183d74dd359eb"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/drawing_pipeline_repair_v001/source_photos/photo_01_model_front.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/drawing_pipeline_repair_v001/source_photos/photo_01_model_front.png",
+      "sha256": "b5daf48a4c9b42ce05cdfe5e6cc96583a062a24e517b582c891f4da6a4a2bb41",
+      "size": 392453,
+      "mode": "100644",
+      "git_blob": "0b10c3fadbc3bd3b9b1ab3692c928aa6135e31e1"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/drawing_pipeline_repair_v001/source_photos/photo_02_product_front.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/drawing_pipeline_repair_v001/source_photos/photo_02_product_front.png",
+      "sha256": "9b7043ad8d39e4346bc5d55c01fe85d5027a806763233fa75d5e88bfed142347",
+      "size": 163161,
+      "mode": "100644",
+      "git_blob": "efb2d23fdd406aa6c29df89a6d6ecae57be47a96"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/drawing_pipeline_repair_v001/source_photos/photo_03_model_threequarter.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/drawing_pipeline_repair_v001/source_photos/photo_03_model_threequarter.png",
+      "sha256": "60b779c755372f5f052acd8c7728431cafaab24599869648414e30854f39d2ec",
+      "size": 284740,
+      "mode": "100644",
+      "git_blob": "50288a3c37564d993d77237bb0a5f9d0d6f57581"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/drawing_pipeline_repair_v001/source_photos/photo_04_model_side.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/drawing_pipeline_repair_v001/source_photos/photo_04_model_side.png",
+      "sha256": "215fc73fa4966ab9358525cc1c930b773430d8742d2e6ab37e4bd32e4e54e362",
+      "size": 223603,
+      "mode": "100644",
+      "git_blob": "dfb068b2d94c8facf77f4af21716113243505a1c"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/drawing_pipeline_repair_v001/source_photos/photo_05_product_back.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/drawing_pipeline_repair_v001/source_photos/photo_05_product_back.png",
+      "sha256": "6638d0b436281a3e36ecc5b6159af1ba869fa591baebab4c631eedb7b66be921",
+      "size": 112618,
+      "mode": "100644",
+      "git_blob": "803c5ace8829f97e0dfd9ae29f2941b46ea56c8d"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/drawing_pipeline_repair_v001/output/ABC_AP_01_DRAWING_PIPELINE_REPAIR_v001.pdf",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/drawing_pipeline_repair_v001/output/ABC_AP_01_DRAWING_PIPELINE_REPAIR_v001.pdf",
+      "sha256": "bb4c61df53e7a58840683e844db189f8af404f693e696004125d950c58c5777a",
+      "size": 215657,
+      "mode": "100644",
+      "git_blob": "acf248f5352fd7a604bc51c1fea044ff9749f9d1"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/drawing_pipeline_repair_v001/output/DRAWING_PIPELINE_REPAIR_AUDIT_v001.json",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/drawing_pipeline_repair_v001/output/DRAWING_PIPELINE_REPAIR_AUDIT_v001.json",
+      "sha256": "403e67dab36e28e685cb97fc2eaad2aa3fdf2374abdc8deeb2c878b69ee00574",
+      "size": 624,
+      "mode": "100644",
+      "git_blob": "cbc01b870c9b6132cb2ff8ea0bf1fa72b6415b27"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/drawing_pipeline_repair_v001/output/DRAWING_PIPELINE_REPAIR_REPORT_v001.md",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/drawing_pipeline_repair_v001/output/DRAWING_PIPELINE_REPAIR_REPORT_v001.md",
+      "sha256": "b77fe7cf25229dd15d7dff2b5563224d0c5ed107334a8ee1c27c2f3da086c703",
+      "size": 2174,
+      "mode": "100644",
+      "git_blob": "99a1a7e2ad32314f005a1e9e36e933f4aca729e2"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/drawing_pipeline_repair_v001/output/attempt_03_trapezoid_band/ABC_AP_01_DRAWING_PIPELINE_REPAIR_v001.pdf",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/drawing_pipeline_repair_v001/output/attempt_03_trapezoid_band/ABC_AP_01_DRAWING_PIPELINE_REPAIR_v001.pdf",
+      "sha256": "c90c70dbb2ed6d7f2f50e5f3b3d49fc1508eef08dac7101cada8bdc9534361a4",
+      "size": 215520,
+      "mode": "100644",
+      "git_blob": "dc1ee05e4186a6d3d1ede7b2230f90e0b61764a3"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/drawing_pipeline_repair_v001/output/attempt_03_trapezoid_band/DRAWING_PIPELINE_REPAIR_AUDIT_v001.json",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/drawing_pipeline_repair_v001/output/attempt_03_trapezoid_band/DRAWING_PIPELINE_REPAIR_AUDIT_v001.json",
+      "sha256": "79b71e4a6a2c0a20bde08413472c5dc99cfdc18ea47c835f5d3d6590e847507e",
+      "size": 624,
+      "mode": "100644",
+      "git_blob": "9b27553293fb4f5740b88b99240d4bddb5513467"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/drawing_pipeline_repair_v001/output/attempt_02_band_overlay/ABC_AP_01_DRAWING_PIPELINE_REPAIR_v001.pdf",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/drawing_pipeline_repair_v001/output/attempt_02_band_overlay/ABC_AP_01_DRAWING_PIPELINE_REPAIR_v001.pdf",
+      "sha256": "371bbe4859ba4cddfca02245b1376e91ef145cbf09d5cbe404730db41c6cddc0",
+      "size": 215507,
+      "mode": "100644",
+      "git_blob": "7e6f5c79fccda1688e9afa58e2a0aea168c62829"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/drawing_pipeline_repair_v001/output/attempt_02_band_overlay/DRAWING_PIPELINE_REPAIR_AUDIT_v001.json",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/drawing_pipeline_repair_v001/output/attempt_02_band_overlay/DRAWING_PIPELINE_REPAIR_AUDIT_v001.json",
+      "sha256": "d9fb1f1d4c323a3f7d351dad1ad7ae3f09dd5dd286c3ac923731f7a0e3d66d1f",
+      "size": 624,
+      "mode": "100644",
+      "git_blob": "b233938fadbe139763ad705bd034c99a15f883f3"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/drawing_pipeline_repair_v001/output/attempt_01_primitive_overlay/ABC_AP_01_DRAWING_PIPELINE_REPAIR_v001.pdf",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/drawing_pipeline_repair_v001/output/attempt_01_primitive_overlay/ABC_AP_01_DRAWING_PIPELINE_REPAIR_v001.pdf",
+      "sha256": "48fe5cc197e3eec0536880bbd50bb3bc1a9a7e2a9dd25ef9d2c3832fe13142d1",
+      "size": 215505,
+      "mode": "100644",
+      "git_blob": "71b6ccb727e04f50313389d5b3728f009e01cb42"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/drawing_pipeline_repair_v001/output/attempt_01_primitive_overlay/DRAWING_PIPELINE_REPAIR_AUDIT_v001.json",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/drawing_pipeline_repair_v001/output/attempt_01_primitive_overlay/DRAWING_PIPELINE_REPAIR_AUDIT_v001.json",
+      "sha256": "da2db4792cafd32801c0abee7065ce08ebc6dee3a97e6cc1b1bd60c2bd923c5e",
+      "size": 624,
+      "mode": "100644",
+      "git_blob": "45390b0271622c19f94a3eb1916c7e977504adcc"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/drawing_pipeline_repair_v001/vector/back_flat.svg",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/drawing_pipeline_repair_v001/vector/back_flat.svg",
+      "sha256": "1dffb7b3cb25494f275118ddd69d074ac61431cd05117ec30746c00acfe6f39f",
+      "size": 2168,
+      "mode": "100644",
+      "git_blob": "56ee7a45e5c358b34f7865811a41ade40b3022bb"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/drawing_pipeline_repair_v001/vector/front_flat.svg",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/drawing_pipeline_repair_v001/vector/front_flat.svg",
+      "sha256": "0fe43e6a942d1b427e8435fd23f857406ca6d1e1f4b104dca36a73850bcab456",
+      "size": 3564,
+      "mode": "100644",
+      "git_blob": "e8e02c0cbfbacaef0af436a3bf6e7c201aea5abe"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v002/README_EXPERIMENTAL.md",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v002/README_EXPERIMENTAL.md",
+      "sha256": "6cdd06d6d9f44c7d0d09fc1229456e6edfa2288f26b49a53934165394cd5aabf",
+      "size": 456,
+      "mode": "100644",
+      "git_blob": "32059f6c18b878fe3c0f75e4630ef5c4a0f4cedc"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v002/build_v002.py",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v002/build_v002.py",
+      "sha256": "b9d231d27251592b493c35e4b1c319a91d09b7657171cbf20d65077a5d987e2e",
+      "size": 13458,
+      "mode": "100644",
+      "git_blob": "c22f45d8917f0cefed22e3947c3ef2003bdcf9b6"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v002/output/ABC_AP_01_Coeur_de_Creme_EXPERIMENT_v002.pdf",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v002/output/ABC_AP_01_Coeur_de_Creme_EXPERIMENT_v002.pdf",
+      "sha256": "fc57be19d947227d029e198936f0c744309a48cf9002aceb8b778248fb3fecca",
+      "size": 1968201,
+      "mode": "100644",
+      "git_blob": "2a1523a047cf25b04d6af13e1c4fb65c07f5e15b"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v002/output/ABC_PROTOCOL_COMPLIANCE_MATRIX.md",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v002/output/ABC_PROTOCOL_COMPLIANCE_MATRIX.md",
+      "sha256": "f4ca4205bd93ab0c8a7a602b4c55deccd5bd8fa63ef3d72a937bdb5abef16b2b",
+      "size": 2204,
+      "mode": "100644",
+      "git_blob": "37d9f36b6c15c7de7c5f150ce00b28ec77db996f"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v002/output/ABC_REFERENCE_AUDIT.md",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v002/output/ABC_REFERENCE_AUDIT.md",
+      "sha256": "6d5387f30b902ca678cde7feb6c433d26d1ab04652b2966ccb09b720d7351ceb",
+      "size": 1339,
+      "mode": "100644",
+      "git_blob": "bb75da9641235047b34b89d49ac2f7f680738ba0"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v002/output/ENGINE_CAPABILITIES_AND_BLOCKERS.md",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v002/output/ENGINE_CAPABILITIES_AND_BLOCKERS.md",
+      "sha256": "80c68bb09c21ec6434a8ef2e412c5add00570e01af3ad1e689978ef5ed1f6dee",
+      "size": 1164,
+      "mode": "100644",
+      "git_blob": "908dba94b157df51b80463c5698fab16cdc41f5f"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v002/output/HIGH_DEFINITION_AUDIT_v002.json",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v002/output/HIGH_DEFINITION_AUDIT_v002.json",
+      "sha256": "3ef4b822d3d12220b795264717fdded0dbb7a3afdd55a9360340196b46ef561b",
+      "size": 5627,
+      "mode": "100644",
+      "git_blob": "ad848e46a637c88fb54bf4cd3316a7987544b54c"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v002/output/SOURCE_EVIDENCE_MANIFEST.json",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v002/output/SOURCE_EVIDENCE_MANIFEST.json",
+      "sha256": "b47fdc30de199682b3c56f0f93d62fd85e2f4291a3c463492d3e898069f243b0",
+      "size": 866,
+      "mode": "100644",
+      "git_blob": "bbcbbd05280e0129a7a548805a002443242ee8b4"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v002/output/VISUAL_FIDELITY_QC.md",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v002/output/VISUAL_FIDELITY_QC.md",
+      "sha256": "17d505d74b7725682df52c773fceb5f61047ce6d670d88288badbfcfe05be6cb",
+      "size": 957,
+      "mode": "100644",
+      "git_blob": "9936114869ec5de06a9ec36debba4dd4d08f18d0"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v002/reference_original/photo_01_model_front.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v002/reference_original/photo_01_model_front.png",
+      "sha256": "b5daf48a4c9b42ce05cdfe5e6cc96583a062a24e517b582c891f4da6a4a2bb41",
+      "size": 392453,
+      "mode": "100644",
+      "git_blob": "0b10c3fadbc3bd3b9b1ab3692c928aa6135e31e1"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v002/reference_original/photo_02_product_front.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v002/reference_original/photo_02_product_front.png",
+      "sha256": "9b7043ad8d39e4346bc5d55c01fe85d5027a806763233fa75d5e88bfed142347",
+      "size": 163161,
+      "mode": "100644",
+      "git_blob": "efb2d23fdd406aa6c29df89a6d6ecae57be47a96"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v002/reference_original/photo_03_model_threequarter.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v002/reference_original/photo_03_model_threequarter.png",
+      "sha256": "60b779c755372f5f052acd8c7728431cafaab24599869648414e30854f39d2ec",
+      "size": 284740,
+      "mode": "100644",
+      "git_blob": "50288a3c37564d993d77237bb0a5f9d0d6f57581"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v002/reference_original/photo_04_model_side.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v002/reference_original/photo_04_model_side.png",
+      "sha256": "215fc73fa4966ab9358525cc1c930b773430d8742d2e6ab37e4bd32e4e54e362",
+      "size": 223603,
+      "mode": "100644",
+      "git_blob": "dfb068b2d94c8facf77f4af21716113243505a1c"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v002/reference_original/photo_05_product_back.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v002/reference_original/photo_05_product_back.png",
+      "sha256": "6638d0b436281a3e36ecc5b6159af1ba869fa591baebab4c631eedb7b66be921",
+      "size": 112618,
+      "mode": "100644",
+      "git_blob": "803c5ace8829f97e0dfd9ae29f2941b46ea56c8d"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v002/reference_original/supplied_four_view_reference.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v002/reference_original/supplied_four_view_reference.png",
+      "sha256": "5ca90961f1af397048c6546b456f3794e36c309c3e3c953d19820ba1431833b3",
+      "size": 388376,
+      "mode": "100644",
+      "git_blob": "28131b2a0fbad035a8fbb0403b4e1e47df6902a6"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v004/build_v004.py",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v004/build_v004.py",
+      "sha256": "382b964c5dd421af2551d66e7e906d2aff50e1944023f9d1f68ce63e11d64b94",
+      "size": 23180,
+      "mode": "100644",
+      "git_blob": "df1de1248dfb040542ea7766aedbaa120f5e2669"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v004/output/ABC_AP_01_Coeur_de_Creme_EXPERIMENT_v004.pdf",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v004/output/ABC_AP_01_Coeur_de_Creme_EXPERIMENT_v004.pdf",
+      "sha256": "3811024fe57c9632344fbeba148f16770e4f43bf78749b834d07f736fddd2211",
+      "size": 3676650,
+      "mode": "100644",
+      "git_blob": "2284e239f185a3a66879d4f78986075a605c4490"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v004/output/ABC_PROTOCOL_COMPLIANCE_MATRIX_v004.md",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v004/output/ABC_PROTOCOL_COMPLIANCE_MATRIX_v004.md",
+      "sha256": "380fb6c71ca19970368769eb9bdc554aa1fd94e9b3a31071b7197163dab68b1f",
+      "size": 1922,
+      "mode": "100644",
+      "git_blob": "fa5b412e88d8c3f0bd8ca7d639a04ca6a0a994c3"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v004/output/ENGINE_CAPABILITIES_AND_BLOCKERS_v004.md",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v004/output/ENGINE_CAPABILITIES_AND_BLOCKERS_v004.md",
+      "sha256": "54f2e50151985ac4f596b9aa49d29dc564ccd5241fdf701cb82e914eea30d4ce",
+      "size": 1091,
+      "mode": "100644",
+      "git_blob": "8ddacd417e019241d00e250e80dd9d11d1dc612d"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v004/output/HIGH_DEFINITION_AUDIT_v004.json",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v004/output/HIGH_DEFINITION_AUDIT_v004.json",
+      "sha256": "bb2da785713389ad6695683af611346100368bb54bc923d69aaa51dbeff6340f",
+      "size": 4194,
+      "mode": "100644",
+      "git_blob": "4a3bba8779c1c8d7a3120fa7c34b5a8cf2fcce86"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v004/output/MATERIAL_CODE_CONSISTENCY_v004.md",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v004/output/MATERIAL_CODE_CONSISTENCY_v004.md",
+      "sha256": "3ac66f26cbffda29f0b69b7e9f88a1ded5473884722741606d43ebdc7eddb035",
+      "size": 791,
+      "mode": "100644",
+      "git_blob": "3dd26971712ac830d8bbc8f12debbab81844c608"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v004/output/SOURCE_EVIDENCE_MANIFEST_v004.json",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v004/output/SOURCE_EVIDENCE_MANIFEST_v004.json",
+      "sha256": "b420a07455b244fe101d6e37b7aa7bfbafc833f1c3e76432095d18e70d3d1cf9",
+      "size": 1564,
+      "mode": "100644",
+      "git_blob": "fd17acf55b0b9433a3ed60e3f614dd6d91b35658"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v004/output/TECHNICAL_PATTERN_QC_v004.md",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v004/output/TECHNICAL_PATTERN_QC_v004.md",
+      "sha256": "79b71fcea424f4f9e8ef803025e8dd962a7a603b3dfe0d3686ec7d60c90bf424",
+      "size": 1014,
+      "mode": "100644",
+      "git_blob": "53bfdd328cfe5477cd1021dba28af1eed0878814"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v004/output/VALIDATION_REPORT_v004.md",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v004/output/VALIDATION_REPORT_v004.md",
+      "sha256": "ef01cef6e7f8b9735a5216a8eb78e912c6a9145913be685f70384b29293999f1",
+      "size": 966,
+      "mode": "100644",
+      "git_blob": "ac59e3214612971eebdc4ffdc26f1a269a07dbed"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v004/output/VISUAL_FIDELITY_COMPARISON_v004.md",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v004/output/VISUAL_FIDELITY_COMPARISON_v004.md",
+      "sha256": "24c811ea4378787c479b19bc86887f8916e3ea2162295da4010c9721cc4a0820",
+      "size": 1031,
+      "mode": "100644",
+      "git_blob": "45f1cfe2c24fc788ea2cd1ca4400292817aba778"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v004/generated/four_view_generated_v004_prior.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v004/generated/four_view_generated_v004_prior.png",
+      "sha256": "676df5475f301f4b8b9a5fa7c3d60cf706f00b473b31f9d38593ec2ebcee8825",
+      "size": 1700292,
+      "mode": "100644",
+      "git_blob": "7390c02882073f35cc9e0d16fbd57348a85cdf24"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v004/reference_original/photo_01_model_front.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v004/reference_original/photo_01_model_front.png",
+      "sha256": "b5daf48a4c9b42ce05cdfe5e6cc96583a062a24e517b582c891f4da6a4a2bb41",
+      "size": 392453,
+      "mode": "100644",
+      "git_blob": "0b10c3fadbc3bd3b9b1ab3692c928aa6135e31e1"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v004/reference_original/photo_02_product_front.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v004/reference_original/photo_02_product_front.png",
+      "sha256": "9b7043ad8d39e4346bc5d55c01fe85d5027a806763233fa75d5e88bfed142347",
+      "size": 163161,
+      "mode": "100644",
+      "git_blob": "efb2d23fdd406aa6c29df89a6d6ecae57be47a96"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v004/reference_original/photo_03_model_threequarter.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v004/reference_original/photo_03_model_threequarter.png",
+      "sha256": "60b779c755372f5f052acd8c7728431cafaab24599869648414e30854f39d2ec",
+      "size": 284740,
+      "mode": "100644",
+      "git_blob": "50288a3c37564d993d77237bb0a5f9d0d6f57581"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v004/reference_original/photo_04_model_side.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v004/reference_original/photo_04_model_side.png",
+      "sha256": "215fc73fa4966ab9358525cc1c930b773430d8742d2e6ab37e4bd32e4e54e362",
+      "size": 223603,
+      "mode": "100644",
+      "git_blob": "dfb068b2d94c8facf77f4af21716113243505a1c"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v004/reference_original/photo_05_product_back.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v004/reference_original/photo_05_product_back.png",
+      "sha256": "6638d0b436281a3e36ecc5b6159af1ba869fa591baebab4c631eedb7b66be921",
+      "size": 112618,
+      "mode": "100644",
+      "git_blob": "803c5ace8829f97e0dfd9ae29f2941b46ea56c8d"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v004/reference_original/supplied_four_view_reference.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v004/reference_original/supplied_four_view_reference.png",
+      "sha256": "5ca90961f1af397048c6546b456f3794e36c309c3e3c953d19820ba1431833b3",
+      "size": 388376,
+      "mode": "100644",
+      "git_blob": "28131b2a0fbad035a8fbb0403b4e1e47df6902a6"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v001/build_v001.py",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v001/build_v001.py",
+      "sha256": "fb6d06f6477d3ae997d3d72c0bcb623d4ad171a74c2ba9249eafe3125e74ad6f",
+      "size": 11239,
+      "mode": "100644",
+      "git_blob": "98645db20eaad2d2ed6b22d596f9ca1b854bc441"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v001/output/ABC_AP_01_Coeur_de_Creme_EXPERIMENT_v001.pdf",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v001/output/ABC_AP_01_Coeur_de_Creme_EXPERIMENT_v001.pdf",
+      "sha256": "149a76f103aa66323892066af6c3297177394b7033946d3277ffe4cb0ed6c879",
+      "size": 1968203,
+      "mode": "100644",
+      "git_blob": "971430887306dc112126be2afe1e2b9282ce34b5"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v001/output/HIGH_DEFINITION_AUDIT_v001.json",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v001/output/HIGH_DEFINITION_AUDIT_v001.json",
+      "sha256": "bc17c219706287df2608b8aa2f77bc9eb6c7c64dd84d500422192c6950b4d964",
+      "size": 5596,
+      "mode": "100644",
+      "git_blob": "6fe606820ce9275f90fbb1ab220f8671c84d9b5d"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v001/reference_original/photo_01_model_front.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v001/reference_original/photo_01_model_front.png",
+      "sha256": "9b7043ad8d39e4346bc5d55c01fe85d5027a806763233fa75d5e88bfed142347",
+      "size": 163161,
+      "mode": "100644",
+      "git_blob": "efb2d23fdd406aa6c29df89a6d6ecae57be47a96"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v001/reference_original/photo_02_model_detail.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v001/reference_original/photo_02_model_detail.png",
+      "sha256": "b5daf48a4c9b42ce05cdfe5e6cc96583a062a24e517b582c891f4da6a4a2bb41",
+      "size": 392453,
+      "mode": "100644",
+      "git_blob": "0b10c3fadbc3bd3b9b1ab3692c928aa6135e31e1"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v001/reference_original/photo_03_model_threequarter.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v001/reference_original/photo_03_model_threequarter.png",
+      "sha256": "60b779c755372f5f052acd8c7728431cafaab24599869648414e30854f39d2ec",
+      "size": 284740,
+      "mode": "100644",
+      "git_blob": "50288a3c37564d993d77237bb0a5f9d0d6f57581"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v001/reference_original/photo_04_product_front.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v001/reference_original/photo_04_product_front.png",
+      "sha256": "215fc73fa4966ab9358525cc1c930b773430d8742d2e6ab37e4bd32e4e54e362",
+      "size": 223603,
+      "mode": "100644",
+      "git_blob": "dfb068b2d94c8facf77f4af21716113243505a1c"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v001/reference_original/photo_05_product_back.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v001/reference_original/photo_05_product_back.png",
+      "sha256": "6638d0b436281a3e36ecc5b6159af1ba869fa591baebab4c631eedb7b66be921",
+      "size": 112618,
+      "mode": "100644",
+      "git_blob": "803c5ace8829f97e0dfd9ae29f2941b46ea56c8d"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v001/reference_original/supplied_four_view_reference.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v001/reference_original/supplied_four_view_reference.png",
+      "sha256": "5ca90961f1af397048c6546b456f3794e36c309c3e3c953d19820ba1431833b3",
+      "size": 388376,
+      "mode": "100644",
+      "git_blob": "28131b2a0fbad035a8fbb0403b4e1e47df6902a6"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v003/build_v003.py",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v003/build_v003.py",
+      "sha256": "2a136f221064adad5033230e40d812a5c68be967269063c09e526cc0ade7ef5f",
+      "size": 18594,
+      "mode": "100644",
+      "git_blob": "ce547afbaa0340964d090fadf806af891eb090bc"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v003/output/ABC_AP_01_Coeur_de_Creme_EXPERIMENT_v003.pdf",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v003/output/ABC_AP_01_Coeur_de_Creme_EXPERIMENT_v003.pdf",
+      "sha256": "e2b5acef169d3740fe0efbbda223cfb2b9c8027f19858fc745ac6863092d5096",
+      "size": 3672460,
+      "mode": "100644",
+      "git_blob": "52a79232c28a98502c8fd965f9ee4519dc74cdb7"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v003/output/ABC_PROTOCOL_COMPLIANCE_MATRIX_v003.md",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v003/output/ABC_PROTOCOL_COMPLIANCE_MATRIX_v003.md",
+      "sha256": "6bf6e1b2a61a47f109545d165f890aab2a0fad22ad2eab89c6aeca5bff96a0ab",
+      "size": 2206,
+      "mode": "100644",
+      "git_blob": "b13906efd01fff1138b5209d5955c12fa56306a9"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v003/output/ENGINE_CAPABILITIES_AND_BLOCKERS_v003.md",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v003/output/ENGINE_CAPABILITIES_AND_BLOCKERS_v003.md",
+      "sha256": "83780f1c50e12126598dc7e045f8b5f3d47762b8457bf4419dba9cd630a733c2",
+      "size": 1479,
+      "mode": "100644",
+      "git_blob": "ddbc68646e3fa5317ef54a9146f4f7469171456e"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v003/output/HIGH_DEFINITION_AUDIT_v003.json",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v003/output/HIGH_DEFINITION_AUDIT_v003.json",
+      "sha256": "c6b2634a5537fef866e1bb87f326e2809f5043cc233afc6dc97ee58ecd6b3f79",
+      "size": 4040,
+      "mode": "100644",
+      "git_blob": "015173540ea3ead0f2b482c80c91baac729a0e46"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v003/output/MATERIAL_CODE_CONSISTENCY_v003.md",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v003/output/MATERIAL_CODE_CONSISTENCY_v003.md",
+      "sha256": "39e229b7149d4ce1aba4242269dec5a45224827de201c0cdb8b0b7143d798658",
+      "size": 725,
+      "mode": "100644",
+      "git_blob": "82303ca856103080bbd4f0f4b23b0cd6458a2e24"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v003/output/TECHNICAL_PATTERN_VERIFICATION_v003.md",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v003/output/TECHNICAL_PATTERN_VERIFICATION_v003.md",
+      "sha256": "7629bf0b022533f9c848fe0272f13c44d8b77de4a0f3baaf35a3677a521bc6a5",
+      "size": 1133,
+      "mode": "100644",
+      "git_blob": "c3abaad57781441e07e270198bc5932b29d2831d"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v003/output/VISUAL_FIDELITY_COMPARISON_v003.md",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v003/output/VISUAL_FIDELITY_COMPARISON_v003.md",
+      "sha256": "71eb179f80a3d4d6353609e171ff6bacaaecbee55842423bf695cdc261fd0272",
+      "size": 1178,
+      "mode": "100644",
+      "git_blob": "9ddbc08121a4918f5c4b4288521d11f0a77a326d"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v003/generated/four_view_generated_v003.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v003/generated/four_view_generated_v003.png",
+      "sha256": "676df5475f301f4b8b9a5fa7c3d60cf706f00b473b31f9d38593ec2ebcee8825",
+      "size": 1700292,
+      "mode": "100644",
+      "git_blob": "7390c02882073f35cc9e0d16fbd57348a85cdf24"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v003/reference_original/photo_01_model_front.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v003/reference_original/photo_01_model_front.png",
+      "sha256": "b5daf48a4c9b42ce05cdfe5e6cc96583a062a24e517b582c891f4da6a4a2bb41",
+      "size": 392453,
+      "mode": "100644",
+      "git_blob": "0b10c3fadbc3bd3b9b1ab3692c928aa6135e31e1"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v003/reference_original/photo_02_product_front.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v003/reference_original/photo_02_product_front.png",
+      "sha256": "9b7043ad8d39e4346bc5d55c01fe85d5027a806763233fa75d5e88bfed142347",
+      "size": 163161,
+      "mode": "100644",
+      "git_blob": "efb2d23fdd406aa6c29df89a6d6ecae57be47a96"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v003/reference_original/photo_03_model_threequarter.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v003/reference_original/photo_03_model_threequarter.png",
+      "sha256": "60b779c755372f5f052acd8c7728431cafaab24599869648414e30854f39d2ec",
+      "size": 284740,
+      "mode": "100644",
+      "git_blob": "50288a3c37564d993d77237bb0a5f9d0d6f57581"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v003/reference_original/photo_04_model_side.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v003/reference_original/photo_04_model_side.png",
+      "sha256": "215fc73fa4966ab9358525cc1c930b773430d8742d2e6ab37e4bd32e4e54e362",
+      "size": 223603,
+      "mode": "100644",
+      "git_blob": "dfb068b2d94c8facf77f4af21716113243505a1c"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v003/reference_original/photo_05_product_back.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v003/reference_original/photo_05_product_back.png",
+      "sha256": "6638d0b436281a3e36ecc5b6159af1ba869fa591baebab4c631eedb7b66be921",
+      "size": 112618,
+      "mode": "100644",
+      "git_blob": "803c5ace8829f97e0dfd9ae29f2941b46ea56c8d"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/v003/reference_original/supplied_four_view_reference.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v003/reference_original/supplied_four_view_reference.png",
+      "sha256": "5ca90961f1af397048c6546b456f3794e36c309c3e3c953d19820ba1431833b3",
+      "size": 388376,
+      "mode": "100644",
+      "git_blob": "28131b2a0fbad035a8fbb0403b4e1e47df6902a6"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/front_rendering_repair_v002/Claramae_FRONT_PREVIEW_v002.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/front_rendering_repair_v002/Claramae_FRONT_PREVIEW_v002.png",
+      "sha256": "5237f3ecae4a89d58a2bc3d7983463ee71756f95b89ca9db415be17da865039b",
+      "size": 1117514,
+      "mode": "100644",
+      "git_blob": "094883cab899774ea621d921392e939df630cfb9"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/front_rendering_repair_v002/Claramae_FRONT_RECONSTRUCTION_v002.svg",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/front_rendering_repair_v002/Claramae_FRONT_RECONSTRUCTION_v002.svg",
+      "sha256": "511d80b58f17eed60d8f5ed14e4faeca3884a63dac997738a651b08f5ad4436b",
+      "size": 35483,
+      "mode": "100644",
+      "git_blob": "012bee6e36e6953cd1bf37de693d74dca6fd666a"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/front_rendering_repair_v002/Claramae_FRONT_SOURCE_COMPARISON_v002.pdf",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/front_rendering_repair_v002/Claramae_FRONT_SOURCE_COMPARISON_v002.pdf",
+      "sha256": "b711c237f66c41476f6363248f60d4cedf1db4719ed991ff2f7236acc7c148a3",
+      "size": 210348,
+      "mode": "100644",
+      "git_blob": "cecd0803a8539388d75ab45fb7a082874c99877c"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/front_rendering_repair_v002/PDF_RENDER_GHOSTSCRIPT.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/front_rendering_repair_v002/PDF_RENDER_GHOSTSCRIPT.png",
+      "sha256": "4ff3dffc00307c47fd5849454cfbdd0fb536edb5a86ca415963685bb7fdb5101",
+      "size": 808881,
+      "mode": "100644",
+      "git_blob": "b67978dbe686d1eb3a3c98c3be1950f6e5895dca"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/front_rendering_repair_v002/PDF_RENDER_POPPLER.png",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/front_rendering_repair_v002/PDF_RENDER_POPPLER.png",
+      "sha256": "8bb4bb7835ccab7a51418be55dcd704354e298d56cf4e4bdb8a39d9bf1565769",
+      "size": 1133890,
+      "mode": "100644",
+      "git_blob": "09b8facb312e986b8dbd383192ef9fbfa711a311"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/front_rendering_repair_v002/RENDERING_VERIFICATION.json",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/front_rendering_repair_v002/RENDERING_VERIFICATION.json",
+      "sha256": "46c5c1370225c4fa739898bf79a4b810b050aedfe013f1910ff7010abf3b79c8",
+      "size": 1966,
+      "mode": "100644",
+      "git_blob": "2feb794cacc6a2a2681712ee20e1cb74c9dba653"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/front_rendering_repair_v002/RENDERING_VERIFICATION_REPORT.md",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/front_rendering_repair_v002/RENDERING_VERIFICATION_REPORT.md",
+      "sha256": "872186345259e65c052fab219d21ae36899181183686f5f17f7f3586e5abc95a",
+      "size": 4570,
+      "mode": "100644",
+      "git_blob": "c883b15d9cb954b4721f6dba79c0772b0c8cf84a"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/front_rendering_repair_v002/export_layout.svg",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/front_rendering_repair_v002/export_layout.svg",
+      "sha256": "da738be671945923a1015821d9092174952e60881e603101e01a1bab99eeeccb",
+      "size": 258514,
+      "mode": "100644",
+      "git_blob": "948643d2748b2100cb3a747d0d6ba0fab299022c"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/front_rendering_repair_v002/export_repair.py",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/front_rendering_repair_v002/export_repair.py",
+      "sha256": "f1874aef4902f850578c4ae69604f35ac5dcd51df595502e378db32569c86626",
+      "size": 6098,
+      "mode": "100644",
+      "git_blob": "6a279299aac3bbd30d61977381f6310ba6a40474"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/front_rendering_repair_v002/ghostscript_render.log",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/front_rendering_repair_v002/ghostscript_render.log",
+      "sha256": "2a02afb9ba6cd5366173a3ef0d8f13e4875e2d33a7b02196d91b9c705e6c6f1e",
+      "size": 247,
+      "mode": "100644",
+      "git_blob": "8fe8cdae7e11a65cb747d27331d18b5a32676685"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/front_rendering_repair_v002/inkscape_pdf.log",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/front_rendering_repair_v002/inkscape_pdf.log",
+      "sha256": "71d541b78bce76dfdf496fca3c8a084596e2266b2a66e45cc2659a5663ce0e3e",
+      "size": 359,
+      "mode": "100644",
+      "git_blob": "87d9e82189ced6d3605be10a5d340a68f60ce665"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/front_rendering_repair_v002/inkscape_png.log",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/front_rendering_repair_v002/inkscape_png.log",
+      "sha256": "257d2d398fc470c008bab395ff4e97be84161fce6fe5884e15155483854b602f",
+      "size": 359,
+      "mode": "100644",
+      "git_blob": "b9cb3c78ffdea6aaca08442b386da58e256c5e1c"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/front_rendering_repair_v002/poppler_render.log",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/front_rendering_repair_v002/poppler_render.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "mode": "100644",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "projects/experimental/agent-provocateur-ABC-AP-01/front_rendering_repair_v002/verify_rendering.py",
+      "source": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/front_rendering_repair_v002/verify_rendering.py",
+      "sha256": "8bc06c90d3293f7bf121a26ac0b062ef2733b2eb73d9460a23d413888e978b14",
+      "size": 4160,
+      "mode": "100644",
+      "git_blob": "a3e88d51ce52ab039b0412baba291ec06a03538a"
+    },
+    {
+      "path": "protocol/README.md",
+      "source": "/workspace/abc-couture-engine/protocol/README.md",
+      "sha256": "c75e4d9e37fc35d5ddf43b33bdfd099efbb4f9ccd68af1b2bcaef47b04f0ee7a",
+      "size": 349,
+      "mode": "100644",
+      "git_blob": "73b86d1bfdb80e9a36d961eb1c85a13f44f5b678"
+    },
+    {
+      "path": "protocol/STATUS.md",
+      "source": "/workspace/abc-couture-engine/protocol/STATUS.md",
+      "sha256": "7f0505fddbc0f8c5436d6048fe8e75f75401fe4844505b04a4edf0ffc391fb3d",
+      "size": 805,
+      "mode": "100644",
+      "git_blob": "20d73daa2eb22af0b8bad7693794f43ad60923b6"
+    },
+    {
+      "path": "protocol/protocol_spec.json",
+      "source": "/workspace/abc-couture-engine/protocol/protocol_spec.json",
+      "sha256": "f64cd3d094b435ba24cad5d847ff4f02e8841c14690fb07408c9721befb77a29",
+      "size": 2824,
+      "mode": "100644",
+      "git_blob": "6e46aabcbaefd204c7021e2a8e0a9cc1fbb65401"
+    },
+    {
+      "path": "protocol/source/ABC_Protocol_original.it.txt",
+      "source": "/workspace/abc-couture-engine/protocol/source/ABC_Protocol_original.it.txt",
+      "sha256": "5ae112e5deb4bc4a60c4f923029d45dbd722de9bc7a1f4092b86599b12fbe67c",
+      "size": 21170,
+      "mode": "100644",
+      "git_blob": "59bd223f0999e1d52c72d05d58cd1d73b7083b2b"
+    },
+    {
+      "path": "protocol/source/ABC_Protocol_original.pdf",
+      "source": "/workspace/abc-couture-engine/protocol/source/ABC_Protocol_original.pdf",
+      "sha256": "ecfa09248b1a90356d8e48c1c1e93df8cfd6ea2bff700806e98663c4af28d9f4",
+      "size": 355659,
+      "mode": "100644",
+      "git_blob": "23a856a7771f0c1da2628d09293648549fe4a221"
+    },
+    {
+      "path": "templates/.gitkeep",
+      "source": "/workspace/abc-couture-engine/templates/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "mode": "100644",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "tests/.gitkeep",
+      "source": "/workspace/abc-couture-engine/tests/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "mode": "100644",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "tests/test_ap_technical_sheets_v001.py",
+      "source": "/workspace/abc-couture-engine/tests/test_ap_technical_sheets_v001.py",
+      "sha256": "d347346b0b0af7e7804c740880258ace444c77193c760868f43f2e22b5932dae",
+      "size": 1072,
+      "mode": "100644",
+      "git_blob": "2329b43aa7465871085b4f53462c2078ca60838b"
+    },
+    {
+      "path": "tests/test_ap_v003_artifact.py",
+      "source": "/workspace/abc-couture-engine/tests/test_ap_v003_artifact.py",
+      "sha256": "da9953f36d452c23a770c5a9bea3674c9789785cd2232b4393c3c05fa2311405",
+      "size": 1218,
+      "mode": "100644",
+      "git_blob": "5f58f8c5449979eda55fd0e0bcfc1df7e283bf40"
+    },
+    {
+      "path": "tests/test_ap_v004_artifact.py",
+      "source": "/workspace/abc-couture-engine/tests/test_ap_v004_artifact.py",
+      "sha256": "6fdf0f95408ed11505a4decac7a0bf43021124a65748585da9cf320fb19c9240",
+      "size": 1304,
+      "mode": "100644",
+      "git_blob": "497cf91fc2adcb3c216550e7a7a5e1f0d31922a1"
+    },
+    {
+      "path": "tests/test_artwork_lock.py",
+      "source": "/workspace/abc-couture-engine/tests/test_artwork_lock.py",
+      "sha256": "e7f262ea2113bf53e92b5bed6476b0d5585c446e79d72b12c9a29f7d2482f99b",
+      "size": 1499,
+      "mode": "100644",
+      "git_blob": "997fd43528860d404c5dba2376e3f3a69764ad14"
+    },
+    {
+      "path": "tests/test_drawing_pipeline_repair_v001.py",
+      "source": "/workspace/abc-couture-engine/tests/test_drawing_pipeline_repair_v001.py",
+      "sha256": "bc4fa7b90d0867f5914f9403fabc4f6083346eac2f92c499d9bad6867766ca42",
+      "size": 1144,
+      "mode": "100644",
+      "git_blob": "ed800d36b43b8a560a8d4fdcfe2d784c200e084f"
+    },
+    {
+      "path": "tests/test_engine.py",
+      "source": "/workspace/abc-couture-engine/tests/test_engine.py",
+      "sha256": "d072e0a350de81e9acf49f6dd65372e7facc0ddef3336bd69c73927a3cf6b3f2",
+      "size": 2729,
+      "mode": "100644",
+      "git_blob": "05965567e57fa68db296549958fa5c6b41ba387a"
+    },
+    {
+      "path": "tests/test_pilot.py",
+      "source": "/workspace/abc-couture-engine/tests/test_pilot.py",
+      "sha256": "2e17517bed3747a8be9288226e2bf7798c4337411af46d5b77bcf6d818c348dd",
+      "size": 951,
+      "mode": "100644",
+      "git_blob": "ddd65c6edcad4504bc29db05a8eea94d67482172"
+    },
+    {
+      "path": "tests/test_revised_pilot.py",
+      "source": "/workspace/abc-couture-engine/tests/test_revised_pilot.py",
+      "sha256": "13099c390cc79a5b724e295d2aa0542942c358521db4fff805b0fc954dbfed31",
+      "size": 1622,
+      "mode": "100644",
+      "git_blob": "9d4f4f19b3b54e7c30ed98cf58a641dce930f237"
+    },
+    {
+      "path": "tests/test_skirt_single_look.py",
+      "source": "/workspace/abc-couture-engine/tests/test_skirt_single_look.py",
+      "sha256": "e9a2297454da070178413af8f17a00e0610e6d5fb7a257c072713002f41f7b3c",
+      "size": 1450,
+      "mode": "100644",
+      "git_blob": "17c27f13823eadc6bb8e5c937a49a6c9b247eeb9"
+    },
+    {
+      "path": "backup_reference_assets/attachments/29387d96-17e6-47f1-81c1-4fbea5e326c8/ABC - Protocol .pdf",
+      "source": "/workspace/attachments/29387d96-17e6-47f1-81c1-4fbea5e326c8/ABC - Protocol .pdf",
+      "sha256": "ecfa09248b1a90356d8e48c1c1e93df8cfd6ea2bff700806e98663c4af28d9f4",
+      "size": 355659,
+      "mode": "100644",
+      "git_blob": "23a856a7771f0c1da2628d09293648549fe4a221"
+    },
+    {
+      "path": "backup_reference_assets/attachments/3a25d66b-f852-4a07-9a92-1b69b21b9ab5/Pasted text.txt",
+      "source": "/workspace/attachments/3a25d66b-f852-4a07-9a92-1b69b21b9ab5/Pasted text.txt",
+      "sha256": "7ed962494cf72c591395f0f08e4b107e2fd68a139f57c487370ef02795270637",
+      "size": 6331,
+      "mode": "100644",
+      "git_blob": "71c8886f0d275b4cdc3fc55306fc0d5e5e02e785"
+    },
+    {
+      "path": "backup_reference_assets/attachments/66b7269c-5e17-41c1-b33a-ca6c47d9e387/D&G - COCKTAIL AND EVENING - ONLINE 2026.pdf",
+      "source": "/workspace/attachments/66b7269c-5e17-41c1-b33a-ca6c47d9e387/D&G - COCKTAIL AND EVENING - ONLINE 2026.pdf",
+      "sha256": "dfe54378913114f7f9a4c93fe073bb86e1b0317f59f79b58aa243b9fdafbc648",
+      "size": 5227918,
+      "mode": "100644",
+      "git_blob": "b93de7292522b07afa2dddabe212be4101aad467"
+    },
+    {
+      "path": "backup_reference_assets/attachments/f73875d6-b030-416b-83ac-248dcb612e57/ABC - Protocol .pdf",
+      "source": "/workspace/attachments/f73875d6-b030-416b-83ac-248dcb612e57/ABC - Protocol .pdf",
+      "sha256": "ecfa09248b1a90356d8e48c1c1e93df8cfd6ea2bff700806e98663c4af28d9f4",
+      "size": 355659,
+      "mode": "100644",
+      "git_blob": "23a856a7771f0c1da2628d09293648549fe4a221"
+    },
+    {
+      "path": "backup_reference_assets/attachments/8b2e7d9a-26ba-4298-b61e-6706e9cd4045/ABC_Couture_Reference_Engine_Proposal.md",
+      "source": "/workspace/attachments/8b2e7d9a-26ba-4298-b61e-6706e9cd4045/ABC_Couture_Reference_Engine_Proposal.md",
+      "sha256": "6e086785ba9520723d441b2901faa83c64ec3432e19d98dc2ced67b58f448c0a",
+      "size": 14422,
+      "mode": "100644",
+      "git_blob": "df46d4d69e2cbb20d30160e0ee51e9da3dc7cc69"
+    },
+    {
+      "path": "backup_reference_assets/attachments/4111c8ad-230e-4cfa-8caf-ac5e9c0b6255/ABC_AP_Reference_Part_2_of_2_Pages_29-53.pdf",
+      "source": "/workspace/attachments/4111c8ad-230e-4cfa-8caf-ac5e9c0b6255/ABC_AP_Reference_Part_2_of_2_Pages_29-53.pdf",
+      "sha256": "5714805e7ee93d28c0820ea00e46118be57e34d10192b3ef622478f89717772a",
+      "size": 20345413,
+      "mode": "100644",
+      "git_blob": "1f5de1b85c74443fc66421d90ce427c68c1ddeab"
+    },
+    {
+      "path": "backup_reference_assets/attachments/c75ddfcf-ce31-475e-953c-ee8ce1134acd/ABC_AP_Reference_Part_1_of_2_Pages_01-28.pdf",
+      "source": "/workspace/attachments/c75ddfcf-ce31-475e-953c-ee8ce1134acd/ABC_AP_Reference_Part_1_of_2_Pages_01-28.pdf",
+      "sha256": "a575889c84dd376f76861cd42e806e9d267e5cbb918129502d011d083f01484f",
+      "size": 20976321,
+      "mode": "100644",
+      "git_blob": "262e13607e8d5058cad5f5ab79abb9fe4f781eb5"
+    },
+    {
+      "path": "backup_reference_assets/attachments/f555b5e8-c8e8-43de-8737-a3be572bfc9f/ABC_AP_01_DRAWING_PIPELINE_REPAIR_v001_recovered.pdf",
+      "source": "/workspace/attachments/f555b5e8-c8e8-43de-8737-a3be572bfc9f/ABC_AP_01_DRAWING_PIPELINE_REPAIR_v001_recovered.pdf",
+      "sha256": "dff69fc188c998a6f1c3c14a6fb69f8b66f0c0bbea7438247d85cf731a031792",
+      "size": 215665,
+      "mode": "100644",
+      "git_blob": "bba02a8776cc87c8867cbad89ed9ba5eee84aa19"
+    },
+    {
+      "path": "backup_reference_assets/attachments/3feadc54-e977-4fa1-bbb1-e7fe62490260/Pasted text.txt",
+      "source": "/workspace/attachments/3feadc54-e977-4fa1-bbb1-e7fe62490260/Pasted text.txt",
+      "sha256": "80fb2fc0de715c0a4d9fa4b8d8aa39e06bf752665f1da5c88e5b2ea12c94d27d",
+      "size": 7427,
+      "mode": "100644",
+      "git_blob": "5c59f0b62e4af3d0dce7c56f658a0cdb9c23aca7"
+    },
+    {
+      "path": "backup_reference_assets/generated_images/exec-057c359e-b861-47c1-b350-e55491c90eee.png",
+      "source": "/workspace/generated_images/exec-057c359e-b861-47c1-b350-e55491c90eee.png",
+      "sha256": "c6eeca718457e8548d1f1768e24f6af43f9394d3fccee9004da055d2f2b4ac49",
+      "size": 2360511,
+      "mode": "100644",
+      "git_blob": "8624cc1734cd59f8892b6ca680c1673190556828"
+    },
+    {
+      "path": "backup_reference_assets/generated_images/exec-0ee79458-a5ee-447c-8ddf-d29539e59946.png",
+      "source": "/workspace/generated_images/exec-0ee79458-a5ee-447c-8ddf-d29539e59946.png",
+      "sha256": "ef9503b4fd81af37987f1479f2763459dd83c28306f084b1b14081e567dfb37e",
+      "size": 2037697,
+      "mode": "100644",
+      "git_blob": "d09d1293380cfa2c6e93e2ba33f3debc84b0d2db"
+    },
+    {
+      "path": "backup_reference_assets/generated_images/exec-44e187d9-afdb-470b-81f0-e35e9adc7018.png",
+      "source": "/workspace/generated_images/exec-44e187d9-afdb-470b-81f0-e35e9adc7018.png",
+      "sha256": "17df643a7f2f8621c9608e6cdc2194e5b0ab978a22870f59b0e37d4985d217eb",
+      "size": 2118225,
+      "mode": "100644",
+      "git_blob": "a0d72eba14c3aff3e87173ce4d5278aeb509cf53"
+    },
+    {
+      "path": "backup_reference_assets/generated_images/exec-674d8862-df15-4db2-a1da-d52b12a43c8d.png",
+      "source": "/workspace/generated_images/exec-674d8862-df15-4db2-a1da-d52b12a43c8d.png",
+      "sha256": "04575341991bb351eab490ccdfee776e6cac6a6406ed391200170c88a66be96f",
+      "size": 1637303,
+      "mode": "100644",
+      "git_blob": "ecaad571a904de550d5d4723c3824612c67f6032"
+    },
+    {
+      "path": "backup_reference_assets/generated_images/exec-7d897ce5-31f6-4e48-af0d-479893698798.png",
+      "source": "/workspace/generated_images/exec-7d897ce5-31f6-4e48-af0d-479893698798.png",
+      "sha256": "723ec38acfb1fc95d4119302cc2497984f5262b019ed0f9053cea9254fe97328",
+      "size": 2027212,
+      "mode": "100644",
+      "git_blob": "68d09333c83c1aa3cca3acee99fff36e7e82f78c"
+    },
+    {
+      "path": "backup_reference_assets/generated_images/exec-8391ce2f-ae2d-4092-add7-42519ce92039.png",
+      "source": "/workspace/generated_images/exec-8391ce2f-ae2d-4092-add7-42519ce92039.png",
+      "sha256": "567e473937375307e5b075e0de113b88bb9878d71a7ba9e589dc96a54f2499f5",
+      "size": 1606725,
+      "mode": "100644",
+      "git_blob": "1f1f0400f52fc732ecbe51603b723ab6de1175d3"
+    },
+    {
+      "path": "backup_reference_assets/generated_images/exec-9187c58b-ea1a-4aa3-9f51-7c89b6524032.png",
+      "source": "/workspace/generated_images/exec-9187c58b-ea1a-4aa3-9f51-7c89b6524032.png",
+      "sha256": "7265494c81745d52a461aaad66c1abeda5fbc4f0c5ed69c04e0468ed48c54f79",
+      "size": 1768545,
+      "mode": "100644",
+      "git_blob": "bc83535a25ba24777331d5d2c92ba00945e4b6ff"
+    },
+    {
+      "path": "backup_reference_assets/generated_images/exec-aaf7b084-bb9f-4225-9475-9753e91d3bab.png",
+      "source": "/workspace/generated_images/exec-aaf7b084-bb9f-4225-9475-9753e91d3bab.png",
+      "sha256": "abbb018589051c911196a99a79d65cedef0da0d0236c2739f35f4b01afdac0c6",
+      "size": 2245398,
+      "mode": "100644",
+      "git_blob": "cfb454b1360817f41d82f7ea29bd00ae8225bb5a"
+    },
+    {
+      "path": "backup_reference_assets/generated_images/exec-c8eb1c4e-e7b5-47fe-a4fd-88c9d4752ad5.png",
+      "source": "/workspace/generated_images/exec-c8eb1c4e-e7b5-47fe-a4fd-88c9d4752ad5.png",
+      "sha256": "15e2a77312ff5be0674b0e98f464bdf4de12001ccc301b84400a6aa4317a094c",
+      "size": 1721380,
+      "mode": "100644",
+      "git_blob": "512cc421dffbff8c1eb2edb9d0e3ad53e4ef03e2"
+    },
+    {
+      "path": "backup_reference_assets/generated_images/exec-fec027fa-52b6-43c0-ad25-ca8b714ee00f.png",
+      "source": "/workspace/generated_images/exec-fec027fa-52b6-43c0-ad25-ca8b714ee00f.png",
+      "sha256": "676df5475f301f4b8b9a5fa7c3d60cf706f00b473b31f9d38593ec2ebcee8825",
+      "size": 1700292,
+      "mode": "100644",
+      "git_blob": "7390c02882073f35cc9e0d16fbd57348a85cdf24"
+    }
+  ],
+  "exclusions": [
+    {
+      "path": "/workspace/abc-couture-engine/.git",
+      "reason": "Git metadata, cache or temporary environment"
+    },
+    {
+      "path": "/workspace/abc-couture-engine/.pytest_cache",
+      "reason": "Git metadata, cache or temporary environment"
+    },
+    {
+      "path": "/workspace/abc-couture-engine/.ruff_cache",
+      "reason": "Git metadata, cache or temporary environment"
+    },
+    {
+      "path": "/workspace/abc-couture-engine/engine/__pycache__",
+      "reason": "Git metadata, cache or temporary environment"
+    },
+    {
+      "path": "/workspace/abc-couture-engine/projects/experimental/maison-margiela-SI0CT0007S49465102/v001/__pycache__",
+      "reason": "Git metadata, cache or temporary environment"
+    },
+    {
+      "path": "/workspace/abc-couture-engine/tests/__pycache__",
+      "reason": "Git metadata, cache or temporary environment"
+    }
+  ],
+  "files_not_uploaded": [],
+  "unavailable_inputs": [
+    "Original single-file 53-page reference unavailable; unchanged 28-page and 25-page original parts included under backup_reference_assets.",
+    "Professional four-panel benchmark and six design boards unavailable as local attachments."
+  ],
+  "temporary_or_platform_material_not_in_scope": [
+    "/workspace/shared delivery duplicates and read-only backup ZIP",
+    "platform credential/configuration directories",
+    "temporary execution environments"
+  ]
+}

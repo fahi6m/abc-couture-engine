@@ -1,0 +1,184 @@
+# ABC COUTURE ENGINE — PHASE 7.1
+## STRICT PROTOCOL COMPLIANCE & TRUE HIGH-DEFINITION REBUILD
+
+**STATUS: EXISTING PILOT REJECTED FOR FINAL DELIVERY — MAJOR REVISION REQUIRED**
+
+Reopen and read the complete original 12-page Italian ABC Protocol PDF. Treat all 18 sections as mandatory requirements.
+
+Review the existing file:
+
+`ABC_Couture_DG_F623MTILME4N0000_Pilot.pdf`
+
+The current pilot has passed basic PDF integrity checks but has NOT passed full ABC Protocol visual, technical or high-definition quality requirements.
+
+Do not reuse the current output as an approved final dossier.
+
+### 1. SOURCE-BASED COMPLIANCE AUDIT
+
+Create a requirement-by-requirement comparison between the original ABC Protocol and the current PDF.
+
+For every requirement, record:
+
+- PASS
+- PARTIAL
+- FAIL
+- BLOCKED
+- Supporting page and evidence
+- Exact corrective action
+
+Do not confuse PDF structural validity with visual or technical compliance.
+
+### 2. TRUE HIGH-DEFINITION REQUIREMENTS
+
+Rebuild all illustration and detail assets at the highest genuine native resolution supported by the available tools.
+
+Mandatory:
+
+- Inspect actual source-image pixel dimensions.
+- Record native resolution for every generated asset.
+- Record effective PPI at its final PDF placement size.
+- Target 300 effective PPI for raster assets where genuine source resolution permits.
+- Prefer vector paths for technical drawings, lines, arrows, labels and pattern geometry.
+- Do not upscale and claim new visual information.
+- Do not fabricate missing textile or construction details.
+- Generate dedicated enlarged detail studies where source evidence supports them.
+- Add supplementary pages rather than shrinking complex content.
+- Maintain readable text and clean margins.
+- Preserve original aspect ratios.
+- Produce an image-resolution and PDF-quality audit report.
+
+If a genuine high-resolution asset cannot be produced, report the limitation and keep the corresponding quality gate open.
+
+### 3. PLATE 1 — COMPLETE COUTURE ILLUSTRATION
+
+Rebuild the four-view illustration using the precise style specified in ABC Protocol Section 11:
+
+- Fine hand-drawn black ink
+- Copic-style colour rendering
+- White paper background
+- Elegant elongated adult couture figure
+- Consistent anatomy and garment construction
+- Front, true side/profile, three-quarter and back
+- Four complete figures at consistent scale
+- Identical garment silhouette, neckline, hem, draping and sequin distribution
+
+Use the original reference photographs as the garment-design authority.
+
+Do not produce photorealistic fashion photography or glossy CGI as a substitute for couture illustration.
+
+Follow the footwear requirements of Section 14. Clearly label any footwear adaptation as ADDED STYLING / PROPOSED.
+
+Mark unseen or reconstructed garment details as TBC.
+
+### 4. PLATE 2 — TECHNICAL FLATS & PATTERN STUDIES
+
+Replace the simplified placeholder diagrams with detailed, garment-specific technical studies.
+
+Include:
+
+- Accurate front and back flats
+- Separate two-dimensional pattern-piece studies
+- Cutting and sewing lines
+- Panel relationships
+- Seam locations
+- Notches and matching references
+- Grainline and fabric-direction indications where applicable
+- Draping and pleat construction studies
+- Material and surface detail enlargements
+- Small original garment reference image
+
+Never invent production-ready pattern geometry or verified measurements.
+
+Use NOT TO SCALE and TBC wherever required.
+
+### 5. PLATE 3 — CONSTRUCTION & WORKMANSHIP
+
+Produce actual enlarged technical construction drawings, not just photographs and paragraphs.
+
+Include:
+
+- Garment-specific seam and hem studies
+- Sequin surface and attachment studies
+- Draping construction
+- Side-zip position and technical study
+- Layer and finishing diagrams
+- Numbered proposed assembly sequence
+- Relevant fitting and quality-control checkpoints
+- Separate accessory and footwear studies
+- Small original reference image
+
+Clearly distinguish OBSERVED, PROPOSED / TBC and UNSEEN / TBC.
+
+### 6. PLATE 4 — ORIGINAL REFERENCES
+
+Preserve every original reference photograph without generated replacement, recolouring or retouching.
+
+Include accurate labels, source mapping and original-image provenance.
+
+Add supplementary reference pages whenever needed to maintain readability and image quality.
+
+### 7. FABRIC, TRIM & COLOUR REGISTER
+
+Implement the complete Section 15 register.
+
+Include stable material codes, component locations, texture, surface, transparency, colour, source, confirmation status, fibre-composition field and verified Pantone or PANTONE TBC.
+
+Add physical-swatch and laboratory-confirmation requirements wherever necessary.
+
+Create dedicated material-detail pages if the register cannot fit legibly.
+
+### 8. DOCUMENT ASSEMBLY
+
+Follow the original ABC Protocol page order.
+
+Maintain landscape orientation, white backgrounds, accurate page numbering, a visual cover and a clickable index.
+
+The minimum five-page structure is not a maximum. Add pages whenever required for readable technical details and true high-definition presentation.
+
+### 9. QUALITY CONTROL
+
+Perform separate validation for:
+
+A. Protocol completeness
+
+B. Couture illustration style
+
+C. Garment-reference fidelity
+
+D. Four-view consistency
+
+E. Technical drawing completeness
+
+F. Construction drawing completeness
+
+G. Materials and accessories
+
+H. Original image preservation
+
+I. Native image resolution and effective PPI
+
+J. PDF layout, fonts, clipping and integrity
+
+Use visual inspection, not automated file checks alone.
+
+Do not mark subjective visual-fidelity checks as passed without a supported reference comparison.
+
+### 10. FINAL DELIVERABLES
+
+Generate:
+
+1. `ABC_Couture_DG_F623MTILME4N0000_REVISED.pdf`
+2. `ABC_PROTOCOL_COMPLIANCE_MATRIX.md`
+3. `HIGH_DEFINITION_AUDIT.json`
+4. `VISUAL_FIDELITY_REPORT.md`
+5. `TECHNICAL_COMPLETENESS_REPORT.md`
+6. `VALIDATION_REPORT.md`
+7. `ENGINE_CAPABILITY_REPORT.md`
+
+Preserve all previous files and work.
+
+Use the existing Codex account-level tools where supported. No external API keys or paid services.
+
+Do not proceed to batch production until the revised single-look pilot meets the protocol requirements or all remaining limitations have been explicitly documented.
+
+**EXECUTE THE REBUILD. DO NOT STOP AT PLANNING. DO NOT CLAIM COMPLETION BASED ONLY ON PASSING PYTEST.**

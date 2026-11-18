@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ABC Couture generated and local files
+.venv/
+dist/
+*.egg-info/
+outputs/
+fixtures/generated/
+__pycache__/
+.pytest_cache/
+.ruff_cache/

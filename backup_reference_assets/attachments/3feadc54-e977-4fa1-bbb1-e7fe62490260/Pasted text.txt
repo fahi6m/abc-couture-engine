@@ -1,0 +1,206 @@
+# ABC COUTURE ENGINE — EXPERIMENTAL v004
+## ONE-PASS COMPLETE REBUILD, VISUAL CORRECTION & DELIVERY
+
+**EXECUTE NOW — DO NOT STOP AT PLANNING**
+
+Continue in the EXISTING Codex conversation, repository and ABC Couture Engine. Use the original 12-page Italian ABC Protocol, the complete 53-page Agent Provocateur visual reference, and all previous v002/v003 source code and outputs.
+
+**Objective:** Produce the highest-quality, source-faithful, reference-driven couture dossier achievable with the existing environment for:
+
+**ABC-AP-01 — Coeur de Creme / Claramae Balconette Bra**
+
+The v003 PDF has been reviewed and remains NOT APPROVED.
+
+This is one consolidated execution request. Complete all independently executable phases without repeatedly asking me to approve intermediate steps.
+
+## PHASE 1 — REUSE AND REPAIR
+
+1. Inspect v003's actual implementation, generated artwork, vector flats, pattern studies, construction diagrams and validation reports.
+2. Reuse working modules rather than creating another unrelated engine.
+3. Identify and correct the underlying causes of poor technical detail.
+4. Preserve all earlier versions and original source assets.
+5. Work only in a new, versioned experimental v004 directory.
+
+## PHASE 2 — FOUR-VIEW COUTURE ARTWORK
+
+Create or improve one consistent four-view illustration plate:
+
+FRONT / TRUE SIDE PROFILE / THREE-QUARTER / BACK.
+
+Requirements:
+
+- Same imaginary adult model, 25+, across all views.
+- Fine black fashion-illustration ink with Copic-marker rendering.
+- Accurate Claramae Balconette Bra silhouette and decoration.
+- Faithful cup shape, straps, bows, embroidery, mesh transparency and closure.
+- No invented garment components.
+- Any additional underwear, footwear or styling must be identified as ADDED STYLING.
+- All four figures fully framed, correctly oriented and consistently proportioned.
+- No reused artwork falsely presented as newly generated.
+
+Compare the new illustration with actual source photographs and correct visible mismatches.
+
+## PHASE 3 — REBUILD TECHNICAL DRAWINGS
+
+Replace overly simplified or generic diagrams with garment-specific technical artwork.
+
+Create:
+
+- Large, accurate front and back vector flats.
+- Enlarged underwired cup and neckline studies.
+- Centre-front, bridge, side-wing and back-band studies.
+- Adjustable shoulder-strap and attachment diagrams.
+- Hook-and-eye closure detail labeled H01.
+- Embroidered heart motif and lace-ruffle placement.
+- Transparent versus opaque textile-layer diagrams.
+- Exploded component views with stable IDs.
+
+Do not use decorative outlines, generic bra icons or rectangular placeholders as substitutes for real technical studies.
+
+Each illustration must be traceable to a source photograph or explicitly marked PROPOSED / TBC.
+
+## PHASE 4 — PATTERN ENGINEERING
+
+Create garment-specific, non-rectangular 2D pattern studies for the actual product components.
+
+Include:
+
+- Individual cup panels and relevant subdivisions.
+- Centre bridge.
+- Side wings and back band.
+- Lace and ruffle sections.
+- Strap, binding and closure relationships.
+- Cut lines versus sewing lines.
+- Proposed seam allowances.
+- Matching notches and registration points.
+- Grain/stretch arrows where evidence supports them.
+- Component IDs and quantity assumptions.
+- Numbered construction sequence.
+
+Never invent verified dimensions or industrial-ready patterns.
+
+Mark unknown geometry and measurements as PROPOSED / TBC.
+
+Use NOT TO SCALE — NON IN SCALA where required.
+
+## PHASE 5 — MATERIALS AND WORKMANSHIP
+
+Create high-detail enlarged studies for:
+
+- Sheer mesh and tulle.
+- Cream contrasting lace.
+- Heart embroidery.
+- Ruffled edges.
+- Satin bows.
+- Elastic bindings.
+- Underwire channel.
+- Strap adjusters.
+- Hook-and-eye closure.
+- Stitching, seam junctions and attachment points.
+
+Every study must identify its location on the garment.
+
+Use one consistent material/component register across every page:
+
+F01 / F02 / T01 / T02 / H01 / S01, extending it only when necessary.
+
+Reconcile all labels, arrows, swatches, pattern pieces and atelier registers.
+
+Do not invent fabric composition, Pantone values or hidden construction.
+
+## PHASE 6 — PREMIUM DOCUMENT DESIGN
+
+Match the visual sophistication and technical density of the supplied 53-page reference dossier.
+
+Use:
+
+- A3 landscape.
+- White background.
+- Refined serif couture headings.
+- Clean sans-serif technical labels.
+- Thin black rules and restrained cream/beige accents.
+- Strong visual hierarchy and balanced grids.
+- Large garment-specific drawings.
+- Detailed close-ups and technical annotations.
+- Legible tables and material registers.
+- Selectable PDF text and native vector linework.
+- All original product photographs, unmodified.
+
+Use an adaptive page count. Add supplementary pages instead of compressing technical content.
+
+Include a collection cover and clickable index, fashion illustration, design/materials, workmanship, pattern engineering, construction, atelier verification and original-photo reference sheets.
+
+## PHASE 7 — ADVERSARIAL QUALITY CONTROL
+
+Independently inspect every rendered page.
+
+Check:
+
+1. Product silhouette and construction fidelity.
+2. Four-view consistency and correct labels.
+3. Technical flat accuracy.
+4. Pattern-piece plausibility and honest TBC labels.
+5. Material and component ID consistency.
+6. Source-to-detail traceability.
+7. Original-photo preservation.
+8. Typography, readability and visual hierarchy.
+9. Actual image resolution and effective PPI.
+10. Original ABC Protocol compliance.
+11. No placeholder graphics presented as finished engineering.
+12. No missing, clipped, distorted or duplicated visual elements.
+
+Record PASS / PARTIAL / FAIL / BLOCKED with evidence.
+
+Correct every detectable failure that can be fixed using the existing environment, then regenerate and inspect the final experimental PDF.
+
+Do not equate passing automated tests with passing visual inspection.
+
+## PHASE 8 — REAL DELIVERY
+
+Deliver:
+
+- `ABC_AP_01_Coeur_de_Creme_EXPERIMENT_v004.pdf`
+- Complete v004 experimental source code.
+- Updated source-evidence manifest.
+- Visual fidelity comparison against v003 and the reference.
+- Detailed protocol compliance matrix.
+- Technical drawing and pattern QC report.
+- Native-resolution audit.
+- Full validation report.
+- Remaining limitations and blockers.
+- Complete ZIP.
+- SHA-256 checksums.
+
+Verify the final PDF opens, renders correctly and matches the reported checksum.
+
+**DOWNLOAD REQUIREMENT**
+
+Do not provide only `/workspace/...` paths.
+
+Publish or attach the actual files using whatever artifact-delivery mechanism is supported.
+
+If direct attachment is unavailable, state that limitation explicitly. Do not paste raw PDF binary into chat or mislabel internal paths as downloadable links.
+
+## STRICT APPROVAL POLICY
+
+- Keep everything EXPERIMENTAL.
+- Do not modify AGENTS.md or SKILL.md.
+- Do not change permanent project instructions.
+- Do not overwrite v001, v002 or v003.
+- Do not declare production readiness.
+- Do not freeze the design.
+- Do not request paid API keys.
+
+Only I can approve the final design by explicitly saying:
+
+**ABC-FINAL — APPROVED**
+
+## EXECUTION ORDER
+
+Inspect → Repair → Generate → Render → Visually Audit → Correct → Revalidate → Package → Deliver.
+
+Do not stop after producing another implementation plan.
+
+Do not ask for intermediate approvals.
+
+**START THE COMPLETE v004 EXECUTION NOW.**

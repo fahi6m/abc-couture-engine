@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://abc-couture-engine.local/schemas/project.schema.json",
+  "type": "object",
+  "required": ["project_id", "name", "evidence"],
+  "properties": {
+    "project_id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9_-]*$"},
+    "name": {"type": "string", "minLength": 1},
+    "evidence": {"type": "array", "items": {"$ref": "#/$defs/evidence"}},
+    "assets": {"type": "array", "items": {"$ref": "#/$defs/asset"}}
+  },
+  "$defs": {
+    "evidence": {
+      "type": "object",
+      "required": ["label", "statement"],
+      "properties": {
+        "label": {"enum": ["OBSERVED", "INFERRED / TBC", "PROPOSED / TBC", "UNSEEN / TBC", "LAB MUST CONFIRM"]},
+        "statement": {"type": "string", "minLength": 1},
+        "source": {"type": ["string", "null"]}
+      },
+      "additionalProperties": false
+    },
+    "asset": {
+      "type": "object",
+      "required": ["asset_id", "kind", "path"],
+      "properties": {
+        "asset_id": {"type": "string"},
+        "kind": {"enum": ["reference", "illustration", "technical_drawing", "fabric", "other"]},
+        "path": {"type": "string"},
+        "view": {"type": ["string", "null"]}
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

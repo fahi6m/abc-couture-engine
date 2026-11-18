@@ -1,0 +1,28 @@
+{
+  "pdf": "projects/dg-skirt-F4DE8ZGDD0VS8400/output/ABC_Couture_F4DE8ZGDD0VS8400_SINGLE_LOOK_REVIEW.pdf",
+  "pages": 6,
+  "landscape": true,
+  "index_links": 5,
+  "generated_asset_native_px": [
+    1536,
+    1024
+  ],
+  "generated_asset_sha256": "723ec38acfb1fc95d4119302cc2497984f5262b019ed0f9053cea9254fe97328",
+  "generated_asset_effective_ppi": 159.1,
+  "raster_ppi_target": 300,
+  "raster_ppi_target_met": false,
+  "original_reference_images_embedded": 0,
+  "pdf_images_by_page": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+  ],
+  "page_text_outside_media_box": 0,
+  "original_reference_preservation": "BLOCKED: inline slide has no downloadable file",
+  "visual_fidelity": "FAIL: surface and embellishment placement differ from visible slide",
+  "technical_completeness": "PARTIAL / TBC",
+  "production_status": "NOT APPROVED"
+}

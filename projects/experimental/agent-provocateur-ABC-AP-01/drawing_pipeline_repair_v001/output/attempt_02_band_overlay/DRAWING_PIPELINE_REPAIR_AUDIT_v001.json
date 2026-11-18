@@ -1,0 +1,16 @@
+{
+  "status": "EXPERIMENTAL / REVIEW ONLY",
+  "pdf": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/drawing_pipeline_repair_v001/output/ABC_AP_01_DRAWING_PIPELINE_REPAIR_v001.pdf",
+  "pdf_sha256": "371bbe4859ba4cddfca02245b1376e91ef145cbf09d5cbe404730db41c6cddc0",
+  "pages": 5,
+  "all_landscape": true,
+  "text_spans_outside_page": 0,
+  "vector_assets": [
+    "vector/front_flat.svg",
+    "vector/back_flat.svg"
+  ],
+  "benchmark_available": false,
+  "benchmark_comparison": "BLOCKED",
+  "source_driven_repair": "PASS / demonstrable versus primitive review",
+  "production_ready": false
+}

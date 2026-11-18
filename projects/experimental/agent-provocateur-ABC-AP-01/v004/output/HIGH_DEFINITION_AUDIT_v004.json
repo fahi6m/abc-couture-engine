@@ -1,0 +1,144 @@
+{
+  "status": "EXPERIMENTAL / NOT APPROVED",
+  "pdf": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v004/output/ABC_AP_01_Coeur_de_Creme_EXPERIMENT_v004.pdf",
+  "pdf_sha256": "3811024fe57c9632344fbeba148f16770e4f43bf78749b834d07f736fddd2211",
+  "pages": 10,
+  "all_landscape": true,
+  "cover_index_links": 9,
+  "text_spans_outside_page": 0,
+  "new_generated_four_view": false,
+  "art_reused_from_v003": true,
+  "generation_status": "BLOCKED by account safety filter for lingerie reference",
+  "generated_art_native_px": [
+    1536,
+    1024
+  ],
+  "generated_art_sha256": "676df5475f301f4b8b9a5fa7c3d60cf706f00b473b31f9d38593ec2ebcee8825",
+  "original_photo_count": 5,
+  "original_photo_sha256": {
+    "photo_01_model_front.png": "b5daf48a4c9b42ce05cdfe5e6cc96583a062a24e517b582c891f4da6a4a2bb41",
+    "photo_02_product_front.png": "9b7043ad8d39e4346bc5d55c01fe85d5027a806763233fa75d5e88bfed142347",
+    "photo_03_model_threequarter.png": "60b779c755372f5f052acd8c7728431cafaab24599869648414e30854f39d2ec",
+    "photo_04_model_side.png": "215fc73fa4966ab9358525cc1c930b773430d8742d2e6ab37e4bd32e4e54e362",
+    "photo_05_product_back.png": "6638d0b436281a3e36ecc5b6159af1ba869fa591baebab4c631eedb7b66be921"
+  },
+  "placements": [
+    {
+      "page": 1,
+      "asset": "reference_original/photo_01_model_front.png",
+      "native_px": [
+        513,
+        654
+      ],
+      "placement_pt": [
+        390.0,
+        497.19
+      ],
+      "effective_ppi": 94.7,
+      "sha256": "b5daf48a4c9b42ce05cdfe5e6cc96583a062a24e517b582c891f4da6a4a2bb41"
+    },
+    {
+      "page": 2,
+      "asset": "generated/four_view_generated_v004_prior.png",
+      "native_px": [
+        1536,
+        1024
+      ],
+      "placement_pt": [
+        1045.33,
+        696.89
+      ],
+      "effective_ppi": 105.8,
+      "sha256": "676df5475f301f4b8b9a5fa7c3d60cf706f00b473b31f9d38593ec2ebcee8825"
+    },
+    {
+      "page": 3,
+      "asset": "reference_original/photo_02_product_front.png",
+      "native_px": [
+        408,
+        342
+      ],
+      "placement_pt": [
+        226.67,
+        190.0
+      ],
+      "effective_ppi": 129.6,
+      "sha256": "9b7043ad8d39e4346bc5d55c01fe85d5027a806763233fa75d5e88bfed142347"
+    },
+    {
+      "page": 8,
+      "asset": "reference_original/photo_01_model_front.png",
+      "native_px": [
+        513,
+        654
+      ],
+      "placement_pt": [
+        240.0,
+        305.96
+      ],
+      "effective_ppi": 153.9,
+      "sha256": "b5daf48a4c9b42ce05cdfe5e6cc96583a062a24e517b582c891f4da6a4a2bb41"
+    },
+    {
+      "page": 8,
+      "asset": "reference_original/photo_03_model_threequarter.png",
+      "native_px": [
+        513,
+        654
+      ],
+      "placement_pt": [
+        240.0,
+        305.96
+      ],
+      "effective_ppi": 153.9,
+      "sha256": "60b779c755372f5f052acd8c7728431cafaab24599869648414e30854f39d2ec"
+    },
+    {
+      "page": 8,
+      "asset": "reference_original/photo_04_model_side.png",
+      "native_px": [
+        513,
+        654
+      ],
+      "placement_pt": [
+        240.0,
+        305.96
+      ],
+      "effective_ppi": 153.9,
+      "sha256": "215fc73fa4966ab9358525cc1c930b773430d8742d2e6ab37e4bd32e4e54e362"
+    },
+    {
+      "page": 8,
+      "asset": "reference_original/photo_02_product_front.png",
+      "native_px": [
+        408,
+        342
+      ],
+      "placement_pt": [
+        262.46,
+        220.0
+      ],
+      "effective_ppi": 111.9,
+      "sha256": "9b7043ad8d39e4346bc5d55c01fe85d5027a806763233fa75d5e88bfed142347"
+    },
+    {
+      "page": 8,
+      "asset": "reference_original/photo_05_product_back.png",
+      "native_px": [
+        360,
+        306
+      ],
+      "placement_pt": [
+        258.82,
+        220.0
+      ],
+      "effective_ppi": 100.1,
+      "sha256": "6638d0b436281a3e36ecc5b6159af1ba869fa591baebab4c631eedb7b66be921"
+    }
+  ],
+  "visual_fidelity": "PARTIAL / prior generated plate retained; human comparison required",
+  "technical_accuracy": "PARTIAL / pattern and hidden construction TBC",
+  "material_code_consistency": "PASS",
+  "resolution_target_300ppi": "PARTIAL / source assets below target at some placements",
+  "production_readiness": false
+}

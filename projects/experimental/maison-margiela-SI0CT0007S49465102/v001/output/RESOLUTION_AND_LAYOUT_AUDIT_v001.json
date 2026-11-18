@@ -1,0 +1,86 @@
+{
+  "status": "EXPERIMENTAL / NOT APPROVED",
+  "pdf": "/workspace/abc-couture-engine/projects/experimental/maison-margiela-SI0CT0007S49465102/v001/output/ABC_Margiela_Hammered_Satin_Gown_EXPERIMENT_v001.pdf",
+  "pdf_sha256": "539b3baf9b3614eb093de56985eb5e1361e21025c1f286df5e377ef3ca360d4e",
+  "pages": 8,
+  "all_landscape": true,
+  "cover_index_links": 7,
+  "raster_images_by_page": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+  ],
+  "text_spans_outside_page": 0,
+  "generated_asset_placements": [
+    {
+      "page": 1,
+      "asset": "generated/four_view_v001.png",
+      "native_px": [
+        1536,
+        1024
+      ],
+      "placement_pt": [
+        541.0,
+        360.67
+      ],
+      "effective_ppi": 204.4,
+      "sha256": "567e473937375307e5b075e0de113b88bb9878d71a7ba9e589dc96a54f2499f5",
+      "provenance": "account-level generated art / not an original reference"
+    },
+    {
+      "page": 2,
+      "asset": "generated/four_view_v001.png",
+      "native_px": [
+        1536,
+        1024
+      ],
+      "placement_pt": [
+        690.41,
+        460.28
+      ],
+      "effective_ppi": 160.2,
+      "sha256": "567e473937375307e5b075e0de113b88bb9878d71a7ba9e589dc96a54f2499f5",
+      "provenance": "account-level generated art / not an original reference"
+    },
+    {
+      "page": 7,
+      "asset": "generated/detail_studies_v001.png",
+      "native_px": [
+        1774,
+        887
+      ],
+      "placement_pt": [
+        785.89,
+        392.94
+      ],
+      "effective_ppi": 162.5,
+      "sha256": "abbb018589051c911196a99a79d65cedef0da0d0236c2739f35f4b01afdac0c6",
+      "provenance": "account-level generated art / not an original reference"
+    },
+    {
+      "page": 8,
+      "asset": "generated/back_detail_v001.png",
+      "native_px": [
+        1312,
+        1199
+      ],
+      "placement_pt": [
+        300.0,
+        274.16
+      ],
+      "effective_ppi": 314.9,
+      "sha256": "04575341991bb351eab490ccdfee776e6cac6a6406ed391200170c88a66be96f",
+      "provenance": "account-level generated art / not an original reference"
+    }
+  ],
+  "original_reference_bytes_available": false,
+  "original_reference_photos_embedded": 0,
+  "raster_300_ppi_target_met": false,
+  "visual_fidelity_passed": false,
+  "production_readiness": false
+}

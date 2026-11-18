@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "protocol_status": "SOURCE_PRESERVED_LOOK_INPUTS_REQUIRED",
+  "evidence_labels": [
+    "OBSERVED",
+    "INFERRED / TBC",
+    "PROPOSED / TBC",
+    "UNSEEN / TBC",
+    "LAB MUST CONFIRM"
+  ],
+  "required_view_slots": ["front", "true_side", "three_quarter", "back"],
+  "paid_services_enabled": false,
+  "image_generation_enabled": false
+}

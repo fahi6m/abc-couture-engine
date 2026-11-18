@@ -1,0 +1,121 @@
+{
+  "assets": [
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/01_xref_33.jpeg",
+      "kind": "original_reference",
+      "sha256": "e49c1e6164015393fa3be73f53ef37d0d4e1a7fce9e7848164f7e64817a2a221",
+      "width": 588,
+      "height": 750,
+      "source": "embedded source PDF page 3",
+      "status": "OBSERVED"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/02_xref_34.jpeg",
+      "kind": "original_reference",
+      "sha256": "2596dce096c7e98c99f701ae6458700ab8541cbe254d2c7283b9bf30d6c5aecd",
+      "width": 588,
+      "height": 750,
+      "source": "embedded source PDF page 3",
+      "status": "OBSERVED"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/03_xref_35.jpeg",
+      "kind": "original_reference",
+      "sha256": "d1d20a88f7fae613aa807b4dbb9ee48add50a5610caefc8a1d854350e839f39e",
+      "width": 588,
+      "height": 750,
+      "source": "embedded source PDF page 3",
+      "status": "OBSERVED"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/04_xref_36.jpeg",
+      "kind": "original_reference",
+      "sha256": "97a44edc5a750e2489413b770f2502183477180d3b3ad371d073a98af1882f2d",
+      "width": 588,
+      "height": 750,
+      "source": "embedded source PDF page 3",
+      "status": "OBSERVED"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/05_xref_37.jpeg",
+      "kind": "original_reference",
+      "sha256": "b1a0adafdbe984c95be8efea6cb456e1b1561760da5e4c7c14cb8ebae8af1402",
+      "width": 588,
+      "height": 750,
+      "source": "embedded source PDF page 3",
+      "status": "OBSERVED"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/06_xref_38.jpeg",
+      "kind": "original_reference",
+      "sha256": "d91a8c784e4ead15869962794ce6f492b4123910fb0791bf4ce8ed02d801314c",
+      "width": 588,
+      "height": 750,
+      "source": "embedded source PDF page 3",
+      "status": "OBSERVED"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/detail_front.jpeg",
+      "kind": "original_reference",
+      "sha256": "d1d20a88f7fae613aa807b4dbb9ee48add50a5610caefc8a1d854350e839f39e",
+      "width": 588,
+      "height": 750,
+      "source": "embedded source PDF page 3",
+      "status": "OBSERVED"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/model_back.jpeg",
+      "kind": "original_reference",
+      "sha256": "97a44edc5a750e2489413b770f2502183477180d3b3ad371d073a98af1882f2d",
+      "width": 588,
+      "height": 750,
+      "source": "embedded source PDF page 3",
+      "status": "OBSERVED"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/model_front.jpeg",
+      "kind": "original_reference",
+      "sha256": "2596dce096c7e98c99f701ae6458700ab8541cbe254d2c7283b9bf30d6c5aecd",
+      "width": 588,
+      "height": 750,
+      "source": "embedded source PDF page 3",
+      "status": "OBSERVED"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/product_back.jpeg",
+      "kind": "original_reference",
+      "sha256": "b1a0adafdbe984c95be8efea6cb456e1b1561760da5e4c7c14cb8ebae8af1402",
+      "width": 588,
+      "height": 750,
+      "source": "embedded source PDF page 3",
+      "status": "OBSERVED"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/product_front.jpeg",
+      "kind": "original_reference",
+      "sha256": "e49c1e6164015393fa3be73f53ef37d0d4e1a7fce9e7848164f7e64817a2a221",
+      "width": 588,
+      "height": 750,
+      "source": "embedded source PDF page 3",
+      "status": "OBSERVED"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/sequin_closeup.jpeg",
+      "kind": "original_reference",
+      "sha256": "d91a8c784e4ead15869962794ce6f492b4123910fb0791bf4ce8ed02d801314c",
+      "width": 588,
+      "height": 750,
+      "source": "embedded source PDF page 3",
+      "status": "OBSERVED"
+    },
+    {
+      "path": "projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/generated/four_view_couture.png",
+      "kind": "generated_illustration",
+      "sha256": "15e2a77312ff5be0674b0e98f464bdf4de12001ccc301b84400a6aa4317a094c",
+      "width": 1536,
+      "height": 1024,
+      "source": "account-level image_gen tool using five preserved references",
+      "status": "PROPOSED / TBC"
+    }
+  ]
+}

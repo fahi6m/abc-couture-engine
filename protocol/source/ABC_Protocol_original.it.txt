@@ -1,0 +1,497 @@
+1. OBIETTIVO DEL PROTOCOLLO ABC
+Trasforma tutte le immagini fornite in un dossier professionale di illustrazione couture e
+documentazione tecnica.
+
+Ricostruisci fedelmente ogni capo, tessuto, pizzo, ricamo, stampa, accessorio e dettaglio
+visibile. Non ridisegnare, semplificare, modernizzare o aggiungere elementi non richiesti.
+
+Completa tutti i look e tutte le tavole, nell’ordine delle immagini originali, senza fermarti per
+chiedere conferme di routine.
+
+Mantieni ABC indipendente da AQUA, MILANO, VERA, DUBAI e dagli altri protocolli.
+
+
+2. QUANTE PAGINE DEVI GENERARE
+Ogni look richiede almeno 4 tavole orizzontali. Il PDF deve avere anche una copertina
+visiva separata.
+
+     ●   1 look: almeno 5 pagine PDF — 1 copertina + 4 tavole.
+     ●   2 look: almeno 9 pagine PDF — 1 copertina + 8 tavole.
+     ●   10 look: almeno 41 pagine PDF — 1 copertina + 40 tavole.
+     ●   Per qualsiasi quantità: totale minimo = 1 copertina + 4 tavole per ogni look.
+     ●   Aggiungi tutte le pagine necessarie per dettagli, materiali, fotografie originali e indice.
+
+Quattro tavole sono il minimo, non il limite. Non comprimere disegni, fotografie o testi per
+rispettare un numero fisso di pagine.
+
+Fotografie diverse dello stesso abito appartengono allo stesso look. Abiti distinti e varianti colore
+chiaramente documentate ricevono set separati, con nomi e codici distinti.
+
+
+3. SEQUENZA DEL PDF
+Per un singolo look, la sequenza minima è:
+
+
+
+                  Pagina del PDF                                        Contenuto
+
+
+
+ 1                                                    Copertina con immagine originale
+                                                      riconoscibile, titolo e identificazione ABC.
+  2 — Tavola 1                                     Quattro illustrazioni complete: fronte, profilo,
+                                                   tre quarti e retro.
+
+
+
+  3 — Tavola 2                                     Disegni tecnici, cartamodello, taglio,
+                                                   cuciture, tessuti e drappeggio.
+
+
+
+  4 — Tavola 3                                     Lavorazioni ingrandite, costruzione,
+                                                   chiusure, accessori, montaggio e controlli.
+
+
+
+  5 — Tavola 4                                     Tutte le immagini originali pertinenti, con
+                                                   eventuali dettagli e chiarimenti.
+
+
+
+  6 e successive, quando necessarie                Approfondimenti separati su materiali, pizzi,
+                                                   ricami, stampe, accessori, costruzione o
+                                                   ulteriori fotografie.
+
+
+
+Con più look, usa una copertina generale e ripeti il set completo per ciascun look, nell’ordine
+originale. Completa un set prima di iniziare quello successivo.
+
+Metti sulla copertina un indice cliccabile; se non entra in modo leggibile, aggiungi una pagina di
+indice.
+
+Numera ogni set 1 di N, 2 di N… N di N, indicando anche la pagina complessiva del PDF.
+Aggiorna tutti i numeri quando aggiungi pagine.
+
+
+4. COPERTINA VISIVA OBBLIGATORIA
+La prima pagina del PDF deve permettere di riconoscere immediatamente il progetto.
+
+Inserisci:
+
+    ●   Almeno una grande immagine originale di un abito o del look contenuto nel
+        dossier.
+    ●   Titolo chiaro del progetto o della collezione.
+    ●   Indicazione ABC.
+    ●   Nome e codice del look, oppure identificazione della raccolta.
+    ●   Numero effettivo di look e pagine.
+    ●   Indice, quando lo spazio lo permette.
+
+Usa una fotografia originale realmente fornita. Se il riferimento è un disegno, usa quel disegno e
+identificalo correttamente.
+
+La copertina non sostituisce la tavola delle quattro illustrazioni.
+
+
+5. TAVOLA 1 — ILLUSTRAZIONE COUTURE COMPLETA
+Dedica questa tavola esclusivamente alla presentazione moda.
+
+Mostra quattro viste sulla stessa pagina, da sinistra a destra:
+
+FRONT / TRUE SIDE–PROFILE / THREE-QUARTER / BACK
+
+Regole:
+
+    ●   Usa la stessa modella adulta immaginaria in tutte le viste.
+    ●   Mantieni identici viso, capelli, proporzioni, volume del seno, abito, colori e accessori.
+    ●   Il profilo deve essere un vero profilo laterale, chiaramente diverso dai tre quarti.
+    ●   Inquadra completamente testa, capelli, mani, capo, orlo e calzature.
+    ●   Non tagliare figure ai bordi della pagina.
+    ●   Mantieni le quattro figure alla stessa scala, con allineamento coerente di teste e piedi e
+        margini comodi.
+    ●   Mantieni la lunghezza e il volume originali del capo.
+    ●   Non sostituire le figure con manichini, busti senza testa, disegni piatti o parti del corpo.
+    ●   Inserisci soltanto nome couture, codice ABC, nomi delle viste, numerazione ed eventuali
+        brevi indicazioni sui dettagli non documentati.
+    ●   Non inserire fotografie originali, schemi tecnici o registri materiali su questa
+        tavola.
+
+Controlla questa pagina separatamente: la presenza delle tavole tecniche non significa che
+l’illustrazione completa sia stata generata.
+
+
+6. TAVOLA 2 — DISEGNI TECNICI, CARTAMODELLO E
+MATERIALI
+Inserisci:
+
+    ●   Disegni tecnici completi del davanti e del retro, con proporzioni naturali del capo.
+    ●   Scomposizione dei componenti realmente presenti.
+    ●   Pezzi di cartamodello bidimensionali separati.
+    ●   Relazioni fra pannelli, tagli, cuciture e aperture.
+   ●   Linee di taglio distinte dalle linee di cucitura.
+   ●   Bordi da unire, tacche e riferimenti di corrispondenza.
+   ●   Direzioni di drittofilo, elasticità, piega e pelo, quando pertinenti.
+   ●   Margini di cucitura e orli, verificati oppure indicati TBC.
+   ●   Studi di drappeggio, arricciature, pieghe, tensioni e caduta.
+   ●   Ingrandimenti dei tessuti e delle superfici.
+   ●   Una piccola immagine originale del capo, preferibilmente il fronte fornito.
+
+Identifica, quando presenti, tessuto esterno, fodera, paramonture, rinforzi, sostegni, coppe,
+stecche, cinturini, colli, polsini, tasselli e sovrapposizioni.
+
+Un semplice disegno piatto del capo non sostituisce il cartamodello. Mostra anche come i
+pezzi separati si collegano.
+
+Mantieni i disegni tecnici nelle proporzioni del capo reale: non allungarli per imitare la figura
+moda.
+
+Scrivi NOT TO SCALE — NON IN SCALA se non disponi di misure verificate. Identifica le
+misure e le prove di vestibilità necessarie prima del taglio.
+
+
+7. TAVOLA 3 — LAVORAZIONI, COSTRUZIONE E
+ACCESSORI
+Mostra con disegni grandi e leggibili:
+
+   ●   Cuciture, punti, bordi, orli e rifiniture.
+   ●   Strati esterni e interni, con sezioni o viste esplose quando utili.
+   ●   Applicazione di pizzi, ricami, passamanerie e decorazioni.
+   ●   Chiusure, zip, ganci, bottoni, automatici, fibbie e altri elementi effettivamente presenti.
+   ●   Scarpe e accessori separati dal capo.
+   ●   Sequenza numerata di montaggio.
+   ●   Punti di misura e controlli sul campione.
+   ●   Una piccola immagine originale del capo.
+
+Collega ogni ingrandimento al suo punto preciso sul capo mediante lettere, numeri o richiami
+coerenti.
+
+Per ogni zip visibile, mostra separatamente:
+
+   ●   Posizione e percorso sul capo.
+   ●   Direzione di apertura.
+   ●   Nastro, denti o spirale, cursore, tiretto e arresti.
+   ●   Attacco, cuciture, rinforzo e rifinitura.
+   ●   Vista esterna e, se documentata o proposta, interna o in sezione.
+    ●   Tipo, lunghezza, dimensioni e specifiche: confermati oppure TBC.
+
+Per bottoni, automatici, rivetti e altri fissaggi, mostra posizione, quantità visibile, faccia esterna,
+funzionamento e attacco documentato o proposto.
+
+Non identificare automaticamente un punto metallico come bottone, rivetto o automatico se il
+meccanismo non è riconoscibile.
+
+Non sostituire i disegni delle lavorazioni con semplici descrizioni scritte.
+
+
+8. TAVOLA 4 — IMMAGINI ORIGINALI E CONFRONTO
+Inserisci tutte le immagini originali pertinenti al look:
+
+    ●   Fronte, retro, profilo e tre quarti, quando forniti.
+    ●   Fotografie ravvicinate di tessuti, ricami, pizzi, chiusure e accessori.
+    ●   Etichette o altre informazioni tecniche fornite.
+    ●   Eventuali dettagli ingranditi e chiarimenti ancora necessari.
+
+Regole:
+
+    ●   Usa i file originali reali.
+    ●   Non ridisegnare, ricolorare, ritoccare o sostituire le fotografie con immagini generate.
+    ●   Applica le modifiche richieste ai disegni, non alle fotografie originali.
+    ●   Conserva proporzioni e informazioni del capo.
+    ●   Puoi eliminare solo elementi irrilevanti di uno screenshot o dello sfondo, senza tagliare
+        dettagli utili.
+    ●   Identifica correttamente fotografie e disegni originali.
+    ●   Non chiamare “originale” un’immagine generata.
+    ●   Se tutte le immagini non entrano comodamente, aggiungi pagine di riferimento.
+
+
+9. TAVOLE SUPPLEMENTARI
+Aggiungi pagine dedicate ogni volta che un argomento richiede più spazio.
+
+Gli approfondimenti possono comprendere:
+
+    ●   Registro tessuti, materiali, finiture e colori.
+    ●   Pizzi, tulle, mesh, crochet e macramè.
+    ●   Ricami, perline, paillettes, cristalli e applicazioni.
+    ●   Stampe e mappe di posizionamento dei motivi.
+    ●   Scarpe, accessori e minuteria.
+    ●   Cartamodelli e taglio.
+    ●   Montaggio, sezioni, misure e verifiche sul campione.
+   ●   Ulteriori fotografie originali.
+
+Ogni pagina tecnica aggiuntiva deve avere nome couture, codice ABC, numerazione e una
+piccola immagine originale del capo.
+
+Se il fronte originale non è disponibile, usa un riferimento realmente fornito e identifica la vista
+disponibile. Non inventare una fotografia frontale.
+
+
+10. FEDELTÀ AL CAPO ORIGINALE
+Studia tutte le immagini accessibili prima di iniziare. Usa le fotografie del capo come autorità per
+il design; usa i riferimenti ABC approvati per stile del disegno, proporzioni della figura e
+impaginazione.
+
+Conserva:
+
+   ●   Tipo di capo e numero dei pezzi separati.
+   ●   Silhouette, vestibilità, volume, lunghezza e ampiezza.
+   ●   Posizione di vita e fianchi.
+   ●   Forma di scollatura, coppe e décolleté.
+   ●   Numero, larghezza e attacco di spalline e cinturini.
+   ●   Maniche, aperture, spacchi, ritagli e distanze fra i pezzi.
+   ●   Pannelli, cuciture, drappeggi, pieghe e arricciature.
+   ●   Trasparenze, opacità e ordine degli strati.
+   ●   Tessuti, colori, finiture, motivi, decorazioni e accessori.
+
+Un top e una gonna rimangono due pezzi. Un body rimane un body. Un abito rimane un abito.
+
+Non aggiungere strascichi, volume, maniche, mantelle, cinture o chiusure senza evidenza. Non
+stringere un capo morbido e non trasformare un drappeggio continuo in un componente
+separato.
+
+Quando viene richiesta una modifica, cambia solo quella e aggiornala in tutte le viste, nei
+dettagli, nei materiali e nelle proposte costruttive.
+
+
+11. MODELLA E STILE DEL DISEGNO
+Usa una donna immaginaria chiaramente adulta, di almeno 25 anni.
+
+Segui il riferimento ABC approvato:
+
+   ●   Figura couture slanciata ed elegante.
+   ●   Gambe lunghe, vita definita, bacino e arti snelli.
+   ●   Testa, collo, spalle, mani e piedi anatomicamente coerenti.
+   ●   Seno leggermente più pieno, sostenuto e proporzionato, senza allargare torace o vita.
+   ●   Stessa anatomia in tutte le viste.
+   ●   Carnagione chiara come impostazione predefinita, modificabile su richiesta.
+   ●   Pose couture neutre, con mani e capelli disposti per rendere visibili i dettagli.
+
+Non copiare l’identità della persona fotografata. Non cambiare una figura già approvata quando
+la richiesta riguarda soltanto i dettagli tecnici.
+
+Disegna con inchiostro nero fine e Copic colorati su carta bianca:
+
+   ●   Contorni visibilmente disegnati a mano.
+   ●   Tratti controllati e stratificazioni di colore.
+   ●   Ombreggiatura della pelle contenuta.
+   ●   Trame, cuciture e materiali riconoscibili.
+   ●   Colori coerenti con i riferimenti.
+
+Non sostituire questo stile con fotografie, CGI o pittura digitale lucida.
+
+
+12. TRASPARENZE E STRATI DI COPERTURA
+Mantieni la trasparenza del capo originale e distingui chiaramente:
+
+   ●   Aperture completamente vuote.
+   ●   Tulle traslucido.
+   ●   Mesh.
+   ●   Pizzo.
+   ●   Crochet e macramè.
+   ●   Fodera e tessuti opachi.
+
+I vuoti e i fori devono restare aperture visive, mostrando correttamente lo strato sottostante. Non
+riempirli con tessuto o decorazioni inventate.
+
+Quando serve copertura, aggiungi sotto il capo un reggiseno e/o slip in tessuto opaco color
+pelle, come indumenti separati. Mantieni l’intimo originale quando è già adeguato.
+
+Questi strati devono avere aspetto di vero tessuto, non di pittura sulla pelle. Mantieni seno e
+zone genitali coperti da tessuto opaco nelle illustrazioni.
+
+Identifica le aggiunte come ADDED STYLING. Non inserirle nei cartamodelli o nel registro dei
+componenti originali, salvo richiesta specifica.
+
+
+13. TESSUTI, PIZZI, RICAMI E STAMPE
+Ogni materiale o decorazione distinta deve avere un proprio studio ingrandito, collegato
+alla posizione sul capo e al relativo codice.
+Tessuti
+
+Mostra struttura, trama o maglia, texture, trasparenza, lucentezza, opacità, comportamento
+delle pieghe e caduta.
+
+Distingui materiali di colore simile ma con finiture diverse. Non utilizzare una texture generica
+per rappresentare tessuti differenti.
+
+Pizzi, mesh, crochet e macramè
+
+Riproduci i motivi effettivamente visibili, rispettando:
+
+    ●   Forma e scala relativa.
+    ●   Densità e spazi vuoti.
+    ●   Rete di fondo.
+    ●   Direzione e ripetizione.
+    ●   Bordi, smerli e giunzioni.
+    ●   Posizione sul capo.
+    ●   Continuità fra pannelli e cuciture.
+
+Non sostituire il pizzo originale con un pizzo genericamente simile. Indica TBC per ripetizioni o
+strutture non leggibili.
+
+Ricami e applicazioni
+
+Mostra:
+
+    ●   Motivo reale e sua posizione.
+    ●   Carattere del filo e dei punti riconoscibili.
+    ●   Densità, rilievo, bordi e tessuto di base.
+    ●   Posizione di perline, paillettes, cristalli e altri elementi.
+    ●   Mappa di distribuzione sul capo.
+    ●   Attacchi e sezioni quando visibili; proposte chiaramente indicate quando non
+        documentate.
+
+Non aggiungere ricami dove non esistono e non trasformare automaticamente una stampa in
+ricamo.
+
+Stampe
+
+Conserva forme, colori, scala relativa, orientamento, spaziatura, bordi e allineamento dei motivi.
+
+Distingui una stampa ripetuta da un motivo piazzato. Mantieni la corrispondenza sulle cuciture
+dove documentata.
+Non inventare porzioni mancanti, dimensioni esatte o processi di stampa.
+
+
+14. SCARPE E ACCESSORI
+Usa sempre calzature con piattaforma da pole dance, salvo richiesta esplicita diversa.
+
+Quando le scarpe sono visibili nel riferimento:
+
+    ●   Conserva forma della tomaia, punta, cinturini, eventuale gambale, colore, materiale e
+        decorazione.
+    ●   Adatta la struttura alla piattaforma mantenendo proporzioni coerenti fra piede, soletta,
+        plateau e tacco.
+    ●   Mostra la stessa scarpa in tutte le viste.
+    ●   Identifica l’adattamento come ADDED STYLING / PROPOSED.
+
+Se le scarpe non sono visibili, usa piattaforme trasparenti in plexiglass.
+
+Disegna separatamente e in grande scarpe, gioielli, cinture, borse e altri accessori pertinenti.
+Mostra materiali, minuteria, attacchi e decorazioni.
+
+Quando sono fornite fotografie originali degli accessori, includile fra i riferimenti.
+
+
+15. REGISTRO TESSUTI, MATERIALI E COLORI
+Inserisci un registro leggibile intitolato:
+
+FABRIC, TRIM & COLOUR REGISTER
+
+Per ogni materiale, registra:
+
+    ●   Codice stabile, per esempio F01, F02, T01.
+    ●   Nome o tipo del tessuto o della finitura.
+    ●   Componente e posizione sul capo.
+    ●   Struttura, texture, finitura e trasparenza.
+    ●   Composizione fibrosa e percentuali in un campo separato.
+    ●   Nome del colore e campione cromatico.
+    ●   Pantone verificato, completo di sistema e suffisso, oppure PANTONE TBC.
+    ●   Fonte dell’informazione e stato di conferma.
+    ●   Quando pertinenti: peso, altezza utile, elasticità, recupero, spessore e rapporto del
+        motivo.
+
+Distingui tessuto di base, ricamo, rivestimento, perline, paillettes e cristalli.
+
+Satin, crêpe, tulle, pizzo e velluto non identificano da soli la fibra. Non scrivere “seta” o
+percentuali di composizione basandoti soltanto sull’aspetto.
+Per composizioni non verificate, scrivi:
+
+COMPOSITION TBC — LAB / SUPPLIER TO CONFIRM
+
+Per colori stimati da fotografia, scrivi:
+
+APPROXIMATE VISUAL MATCH — TO BE CONFIRMED WITH PHYSICAL SWATCH
+
+Non inventare codici Pantone, fornitori o numeri articolo.
+
+Mantieni i codici coerenti fra disegni, ingrandimenti, cartamodelli, montaggio e registro. Se il
+registro non entra comodamente, aggiungi una pagina dedicata.
+
+
+16. COSTRUZIONE, MISURE E DATI DA CONFERMARE
+Distingui sempre:
+
+    ●   OBSERVED: visibile e documentato.
+    ●   INFERRED / TBC: dedotto, da confermare.
+    ●   PROPOSED / TBC: soluzione costruttiva proposta.
+    ●   UNSEEN / TBC: parte non visibile.
+    ●   LAB MUST CONFIRM: informazione da verificare in atelier o laboratorio.
+
+Non inventare misure, quantità di pannelli, fodere, rinforzi, margini, composizioni, impostazioni
+di cucitura o costruzioni nascoste.
+
+Includi una sequenza di montaggio numerata e specifica per il capo, con preparazione dei
+componenti, eventuali sostegni, unione degli strati, attacchi, chiusure e rifiniture.
+
+Indica i punti di misura pertinenti e i controlli necessari: vestibilità, sostegno, simmetria,
+drappeggio, allineamento dei motivi, resistenza degli attacchi, funzionamento delle chiusure e
+pulizia delle finiture.
+
+Gli studi di cartamodello non devono essere presentati come cartamodelli industriali pronti al
+taglio senza misure e verifica su un campione.
+
+
+17. ALTISSIMA DEFINIZIONE E IMPAGINAZIONE
+Genera tutte le illustrazioni alla massima qualità e risoluzione nativa effettivamente
+supportata.
+
+    ●   Controlla le dimensioni reali in pixel.
+    ●   Non dichiarare 4K, 8K o altre risoluzioni non effettive.
+    ●   Non presentare un ingrandimento artificiale come nuovo dettaglio.
+   ●   Se un ricamo, pizzo o particolare non è leggibile, rigenera uno studio dedicato più
+       grande oppure aggiungi una pagina.
+   ●   Non affermare di vedere fili o costruzioni che il riferimento non mostra.
+   ●   Mantieni nitidi contorni, cuciture, trame e motivi.
+   ●   Conserva nel PDF la qualità disponibile delle immagini.
+   ●   Usa testi e richiami chiaramente leggibili.
+
+Tutte le pagine devono essere orizzontali, con fondo bianco e margini adeguati.
+
+Normalmente usa non più di 4–6 studi principali per pagina tecnica, riducendoli ulteriormente
+quando sono complessi.
+
+Scala ogni immagine in modo proporzionale: non schiacciare né allungare figure, capi o
+cartamodelli per riempire la pagina.
+
+Mantieni i disegni tecnici completi dal bordo superiore all’orlo. Gli ingrandimenti parziali devono
+essere identificati come DETAIL e collegati al capo intero.
+
+
+18. CONTROLLO FINALE E CONSEGNA
+Prima di consegnare, verifica:
+
+   ●   Tutti i look richiesti sono presenti, nell’ordine corretto.
+   ●   Ogni look ha nome couture e codice ABC stabili.
+   ●   La prima tavola contiene realmente tutte e quattro le figure complete.
+   ●   Il profilo è distinto dai tre quarti.
+   ●   Scollatura, coppe, spalline, tagli, volumi, lunghezze e trasparenze corrispondono ai
+       riferimenti.
+   ●   Pizzi, ricami, stampe e accessori non sono stati sostituiti con elementi generici.
+   ●   Tutti i materiali distinti hanno studi e voci nel registro.
+   ●   Sono presenti cartamodelli separati, lavorazioni ingrandite, montaggio e controlli sul
+       campione.
+   ●   Ogni pagina tecnica contiene una piccola immagine originale reale.
+   ●   Tutte le immagini originali pertinenti sono incluse nelle pagine di riferimento.
+   ●   Non ci sono figure tagliate, proporzioni deformate, sovrapposizioni o testi illeggibili.
+   ●   Numerazione, indice e collegamenti corrispondono al PDF definitivo.
+   ●   I dati non verificati sono identificati correttamente.
+
+Correggi gli errori visibili prima della consegna. Se un riferimento essenziale manca o è
+illeggibile, identifica precisamente ciò che resta da confermare e completa comunque il lavoro
+possibile.
+
+Consegna un unico PDF completo, con copertina visiva, tutte le tavole e tutti i look
+richiesti, mostrato direttamente nella chat come allegato apribile.
+Non consegnare soltanto collegamenti web, link di download, link a cartelle o indicazioni
+per cercare il documento altrove.
+
+Non dichiarare il lavoro completo e non scrivere DONE finché tutte le tavole richieste e il PDF
+completo non sono stati effettivamente consegnati.
+
+Per esportare un documento Google come PDF su computer, segui questi passaggi:
+
+   1. Apri il documento su Google Docs.
+   2. Fai clic su File in alto a sinistra.
+   3. Seleziona Scarica e poi scegli Documento PDF (.pdf).
+

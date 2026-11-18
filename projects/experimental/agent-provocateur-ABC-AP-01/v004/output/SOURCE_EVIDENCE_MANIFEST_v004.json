@@ -1,0 +1,19 @@
+{
+  "status": "EXPERIMENTAL / NOT APPROVED",
+  "look": "ABC-AP-01 Coeur de Creme / Claramae Balconette Bra",
+  "source_photographs": [
+    {"file": "reference_original/photo_01_model_front.png", "sha256": "b5daf48a4c9b42ce05cdfe5e6cc96583a062a24e517b582c891f4da6a4a2bb41", "evidence": "OBSERVED"},
+    {"file": "reference_original/photo_02_product_front.png", "sha256": "9b7043ad8d39e4346bc5d55c01fe85d5027a806763233fa75d5e88bfed142347", "evidence": "OBSERVED"},
+    {"file": "reference_original/photo_03_model_threequarter.png", "sha256": "60b779c755372f5f052acd8c7728431cafaab24599869648414e30854f39d2ec", "evidence": "OBSERVED"},
+    {"file": "reference_original/photo_04_model_side.png", "sha256": "215fc73fa4966ab9358525cc1c930b773430d8742d2e6ab37e4bd32e4e54e362", "evidence": "OBSERVED"},
+    {"file": "reference_original/photo_05_product_back.png", "sha256": "6638d0b436281a3e36ecc5b6159af1ba869fa591baebab4c631eedb7b66be921", "evidence": "OBSERVED"}
+  ],
+  "supplied_four_view_reference": {"file": "reference_original/supplied_four_view_reference.png", "evidence": "UNSEEN / TBC as garment source; retained separately"},
+  "four_view_plate": {
+    "file": "generated/four_view_generated_v004_prior.png",
+    "sha256": "676df5475f301f4b8b9a5fa7c3d60cf706f00b473b31f9d38593ec2ebcee8825",
+    "status": "REUSED FROM v003 / NOT NEWLY GENERATED IN v004",
+    "generation_blocker": "Account safety filter rejected new lingerie-reference generation"
+  },
+  "evidence_labels": ["OBSERVED", "INFERRED / TBC", "PROPOSED / TBC", "UNSEEN / TBC", "LAB MUST CONFIRM"]
+}

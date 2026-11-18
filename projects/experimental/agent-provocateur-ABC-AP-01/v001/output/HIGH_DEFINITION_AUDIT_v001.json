@@ -1,0 +1,202 @@
+{
+  "status": "EXPERIMENTAL / NOT APPROVED",
+  "pdf": "/workspace/abc-couture-engine/projects/experimental/agent-provocateur-ABC-AP-01/v001/output/ABC_AP_01_Coeur_de_Creme_EXPERIMENT_v001.pdf",
+  "pdf_sha256": "149a76f103aa66323892066af6c3297177394b7033946d3277ffe4cb0ed6c879",
+  "pages": 6,
+  "all_landscape": true,
+  "cover_index_links": 5,
+  "original_photo_count": 5,
+  "original_reference_photos_embedded": 8,
+  "generated_four_view": false,
+  "text_spans_outside_page": 0,
+  "placements": [
+    {
+      "page": 1,
+      "asset": "reference_original/photo_01_model_front.png",
+      "native_px": [
+        408,
+        342
+      ],
+      "placement_pt": [
+        390.0,
+        326.91
+      ],
+      "effective_ppi": 75.3,
+      "sha256": "9b7043ad8d39e4346bc5d55c01fe85d5027a806763233fa75d5e88bfed142347"
+    },
+    {
+      "page": 2,
+      "asset": "reference_original/supplied_four_view_reference.png",
+      "native_px": [
+        1536,
+        948
+      ],
+      "placement_pt": [
+        1112.94,
+        686.89
+      ],
+      "effective_ppi": 99.4,
+      "sha256": "5ca90961f1af397048c6546b456f3794e36c309c3e3c953d19820ba1431833b3"
+    },
+    {
+      "page": 3,
+      "asset": "reference_original/photo_01_model_front.png",
+      "native_px": [
+        408,
+        342
+      ],
+      "placement_pt": [
+        260.0,
+        217.94
+      ],
+      "effective_ppi": 113.0,
+      "sha256": "9b7043ad8d39e4346bc5d55c01fe85d5027a806763233fa75d5e88bfed142347"
+    },
+    {
+      "page": 5,
+      "asset": "reference_original/photo_02_model_detail.png",
+      "native_px": [
+        513,
+        654
+      ],
+      "placement_pt": [
+        240.0,
+        305.96
+      ],
+      "effective_ppi": 153.9,
+      "sha256": "b5daf48a4c9b42ce05cdfe5e6cc96583a062a24e517b582c891f4da6a4a2bb41"
+    },
+    {
+      "page": 6,
+      "asset": "reference_original/photo_01_model_front.png",
+      "native_px": [
+        408,
+        342
+      ],
+      "placement_pt": [
+        220.0,
+        184.41
+      ],
+      "effective_ppi": 133.5,
+      "sha256": "9b7043ad8d39e4346bc5d55c01fe85d5027a806763233fa75d5e88bfed142347"
+    },
+    {
+      "page": 6,
+      "asset": "reference_original/photo_02_model_detail.png",
+      "native_px": [
+        513,
+        654
+      ],
+      "placement_pt": [
+        220.0,
+        280.47
+      ],
+      "effective_ppi": 167.9,
+      "sha256": "b5daf48a4c9b42ce05cdfe5e6cc96583a062a24e517b582c891f4da6a4a2bb41"
+    },
+    {
+      "page": 6,
+      "asset": "reference_original/photo_03_model_threequarter.png",
+      "native_px": [
+        513,
+        654
+      ],
+      "placement_pt": [
+        220.0,
+        280.47
+      ],
+      "effective_ppi": 167.9,
+      "sha256": "60b779c755372f5f052acd8c7728431cafaab24599869648414e30854f39d2ec"
+    },
+    {
+      "page": 6,
+      "asset": "reference_original/photo_04_product_front.png",
+      "native_px": [
+        513,
+        654
+      ],
+      "placement_pt": [
+        164.72,
+        210.0
+      ],
+      "effective_ppi": 224.2,
+      "sha256": "215fc73fa4966ab9358525cc1c930b773430d8742d2e6ab37e4bd32e4e54e362"
+    },
+    {
+      "page": 6,
+      "asset": "reference_original/photo_05_product_back.png",
+      "native_px": [
+        360,
+        306
+      ],
+      "placement_pt": [
+        247.06,
+        210.0
+      ],
+      "effective_ppi": 104.9,
+      "sha256": "6638d0b436281a3e36ecc5b6159af1ba869fa591baebab4c631eedb7b66be921"
+    }
+  ],
+  "source_manifest": {
+    "assets": [
+      {
+        "path": "reference_original/photo_01_model_front.png",
+        "native_px": [
+          408,
+          342
+        ],
+        "sha256": "9b7043ad8d39e4346bc5d55c01fe85d5027a806763233fa75d5e88bfed142347",
+        "source": "supplied Agent Provocateur PDF page 6, embedded image xref 39"
+      },
+      {
+        "path": "reference_original/photo_02_model_detail.png",
+        "native_px": [
+          513,
+          654
+        ],
+        "sha256": "b5daf48a4c9b42ce05cdfe5e6cc96583a062a24e517b582c891f4da6a4a2bb41",
+        "source": "supplied Agent Provocateur PDF page 6, embedded image xref 25"
+      },
+      {
+        "path": "reference_original/photo_03_model_threequarter.png",
+        "native_px": [
+          513,
+          654
+        ],
+        "sha256": "60b779c755372f5f052acd8c7728431cafaab24599869648414e30854f39d2ec",
+        "source": "supplied Agent Provocateur PDF page 6, embedded image xref 41"
+      },
+      {
+        "path": "reference_original/photo_04_product_front.png",
+        "native_px": [
+          513,
+          654
+        ],
+        "sha256": "215fc73fa4966ab9358525cc1c930b773430d8742d2e6ab37e4bd32e4e54e362",
+        "source": "supplied Agent Provocateur PDF page 6, embedded image xref 43"
+      },
+      {
+        "path": "reference_original/photo_05_product_back.png",
+        "native_px": [
+          360,
+          306
+        ],
+        "sha256": "6638d0b436281a3e36ecc5b6159af1ba869fa591baebab4c631eedb7b66be921",
+        "source": "supplied Agent Provocateur PDF page 6, embedded image xref 45"
+      },
+      {
+        "path": "reference_original/supplied_four_view_reference.png",
+        "native_px": [
+          1536,
+          948
+        ],
+        "sha256": "5ca90961f1af397048c6546b456f3794e36c309c3e3c953d19820ba1431833b3",
+        "source": "supplied reference PDF page 1 embedded four-view artwork; not newly generated"
+      }
+    ],
+    "source_pages": 28,
+    "source_sha256": "a575889c84dd376f76861cd42e806e9d267e5cbb918129502d011d083f01484f"
+  },
+  "visual_fidelity": "PARTIAL / requires direct garment comparison",
+  "production_readiness": false
+}

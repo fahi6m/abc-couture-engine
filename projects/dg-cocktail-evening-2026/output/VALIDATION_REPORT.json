@@ -1,0 +1,25 @@
+{
+  "pdf": "projects/dg-cocktail-evening-2026/output/ABC_Couture_DG_F623MTILME4N0000_Pilot.pdf",
+  "sha256": "eefc18565d961d890f9e7cd841fa714a20dba4851202fd093843a97a4a9e06c9",
+  "integrity": "PASS",
+  "pages": 5,
+  "landscape_all": true,
+  "embedded_images_per_page": [
+    1,
+    1,
+    2,
+    3,
+    6
+  ],
+  "original_reference_count": 6,
+  "generated_illustration_count": 1,
+  "visual_fidelity": "PARTIAL_TBC",
+  "visual_fidelity_notes": [
+    "Front silhouette and one-shoulder direction are reference-supported.",
+    "Side and three-quarter are generated proposals.",
+    "Back is reference-informed but construction remains unseen/TBC."
+  ],
+  "unknown_measurements_fabric_construction": "MARKED_TBC",
+  "source_pdf_pages": 5,
+  "request_slide_count_discrepancy": "User described 10 slides; attached PDF contains 5 pages."
+}

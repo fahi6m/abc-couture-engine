@@ -1,0 +1,16 @@
+{
+  "look": "ABC-AP-01",
+  "title": "Coeur de Creme",
+  "source_pdf_pages": "part 1 pages 1-6",
+  "original_photo_count": 5,
+  "all_original_photo_bytes_preserved": true,
+  "generated_art_embedded": false,
+  "evidence_labels": ["OBSERVED", "INFERRED / TBC", "PROPOSED / TBC", "UNSEEN / TBC", "LAB MUST CONFIRM"],
+  "assets": [
+    {"file": "reference_original/photo_01_model_front.png", "view": "model front", "source_xref": 25},
+    {"file": "reference_original/photo_02_product_front.png", "view": "product front", "source_xref": 39},
+    {"file": "reference_original/photo_03_model_threequarter.png", "view": "model three-quarter", "source_xref": 41},
+    {"file": "reference_original/photo_04_model_side.png", "view": "model side", "source_xref": 43},
+    {"file": "reference_original/photo_05_product_back.png", "view": "product back", "source_xref": 45}
+  ]
+}

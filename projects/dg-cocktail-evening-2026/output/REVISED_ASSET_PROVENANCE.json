@@ -1,0 +1,158 @@
+{
+  "assets": [
+    {
+      "path": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/01_xref_33.jpeg",
+      "kind": "original_pdf_embed",
+      "native_px": [
+        588,
+        750
+      ],
+      "sha256": "e49c1e6164015393fa3be73f53ef37d0d4e1a7fce9e7848164f7e64817a2a221",
+      "status": "OBSERVED",
+      "source": "supplied PDF page 3"
+    },
+    {
+      "path": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/02_xref_34.jpeg",
+      "kind": "original_pdf_embed",
+      "native_px": [
+        588,
+        750
+      ],
+      "sha256": "2596dce096c7e98c99f701ae6458700ab8541cbe254d2c7283b9bf30d6c5aecd",
+      "status": "OBSERVED",
+      "source": "supplied PDF page 3"
+    },
+    {
+      "path": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/03_xref_35.jpeg",
+      "kind": "original_pdf_embed",
+      "native_px": [
+        588,
+        750
+      ],
+      "sha256": "d1d20a88f7fae613aa807b4dbb9ee48add50a5610caefc8a1d854350e839f39e",
+      "status": "OBSERVED",
+      "source": "supplied PDF page 3"
+    },
+    {
+      "path": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/04_xref_36.jpeg",
+      "kind": "original_pdf_embed",
+      "native_px": [
+        588,
+        750
+      ],
+      "sha256": "97a44edc5a750e2489413b770f2502183477180d3b3ad371d073a98af1882f2d",
+      "status": "OBSERVED",
+      "source": "supplied PDF page 3"
+    },
+    {
+      "path": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/05_xref_37.jpeg",
+      "kind": "original_pdf_embed",
+      "native_px": [
+        588,
+        750
+      ],
+      "sha256": "b1a0adafdbe984c95be8efea6cb456e1b1561760da5e4c7c14cb8ebae8af1402",
+      "status": "OBSERVED",
+      "source": "supplied PDF page 3"
+    },
+    {
+      "path": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/06_xref_38.jpeg",
+      "kind": "original_pdf_embed",
+      "native_px": [
+        588,
+        750
+      ],
+      "sha256": "d91a8c784e4ead15869962794ce6f492b4123910fb0791bf4ce8ed02d801314c",
+      "status": "OBSERVED",
+      "source": "supplied PDF page 3"
+    },
+    {
+      "path": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/detail_front.jpeg",
+      "kind": "original_pdf_embed",
+      "native_px": [
+        588,
+        750
+      ],
+      "sha256": "d1d20a88f7fae613aa807b4dbb9ee48add50a5610caefc8a1d854350e839f39e",
+      "status": "OBSERVED",
+      "source": "supplied PDF page 3"
+    },
+    {
+      "path": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/model_back.jpeg",
+      "kind": "original_pdf_embed",
+      "native_px": [
+        588,
+        750
+      ],
+      "sha256": "97a44edc5a750e2489413b770f2502183477180d3b3ad371d073a98af1882f2d",
+      "status": "OBSERVED",
+      "source": "supplied PDF page 3"
+    },
+    {
+      "path": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/model_front.jpeg",
+      "kind": "original_pdf_embed",
+      "native_px": [
+        588,
+        750
+      ],
+      "sha256": "2596dce096c7e98c99f701ae6458700ab8541cbe254d2c7283b9bf30d6c5aecd",
+      "status": "OBSERVED",
+      "source": "supplied PDF page 3"
+    },
+    {
+      "path": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/product_back.jpeg",
+      "kind": "original_pdf_embed",
+      "native_px": [
+        588,
+        750
+      ],
+      "sha256": "b1a0adafdbe984c95be8efea6cb456e1b1561760da5e4c7c14cb8ebae8af1402",
+      "status": "OBSERVED",
+      "source": "supplied PDF page 3"
+    },
+    {
+      "path": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/product_front.jpeg",
+      "kind": "original_pdf_embed",
+      "native_px": [
+        588,
+        750
+      ],
+      "sha256": "e49c1e6164015393fa3be73f53ef37d0d4e1a7fce9e7848164f7e64817a2a221",
+      "status": "OBSERVED",
+      "source": "supplied PDF page 3"
+    },
+    {
+      "path": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/reference/sequin_closeup.jpeg",
+      "kind": "original_pdf_embed",
+      "native_px": [
+        588,
+        750
+      ],
+      "sha256": "d91a8c784e4ead15869962794ce6f492b4123910fb0791bf4ce8ed02d801314c",
+      "status": "OBSERVED",
+      "source": "supplied PDF page 3"
+    },
+    {
+      "path": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/generated/four_view_couture.png",
+      "kind": "account_tool_generated",
+      "native_px": [
+        1536,
+        1024
+      ],
+      "sha256": "15e2a77312ff5be0674b0e98f464bdf4de12001ccc301b84400a6aa4317a094c",
+      "status": "PROPOSED / TBC",
+      "source": "Codex account-level image tool, source PDF page 3 references"
+    },
+    {
+      "path": "/workspace/abc-couture-engine/projects/dg-cocktail-evening-2026/garments/03_F623MTILME4N0000/generated/four_view_couture_revised.png",
+      "kind": "account_tool_generated",
+      "native_px": [
+        1536,
+        1024
+      ],
+      "sha256": "c6eeca718457e8548d1f1768e24f6af43f9394d3fccee9004da055d2f2b4ac49",
+      "status": "PROPOSED / TBC",
+      "source": "Codex account-level image tool, source PDF page 3 references"
+    }
+  ]
+}

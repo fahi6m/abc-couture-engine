@@ -1,0 +1,91 @@
+{
+  "source_sha256": "9b7043ad8d39e4346bc5d55c01fe85d5027a806763233fa75d5e88bfed142347",
+  "source_native_px": [
+    408,
+    342
+  ],
+  "png_px": [
+    3264,
+    2736
+  ],
+  "comparison_source_effective_ppi": 54.4,
+  "new_raster_detail_created": false,
+  "vector_geometry": "manually traced photographic projection; no measurement calibration",
+  "features": [
+    {
+      "id": "E01",
+      "feature": "Outer silhouette",
+      "source_region": "Product front: (9,174)-(398,337); model front",
+      "evidence": "OBSERVED",
+      "limitation": "Projected shape traced; no flattening into a production block."
+    },
+    {
+      "id": "E02",
+      "feature": "Cup mesh and transparency",
+      "source_region": "Product front lower cups; model front and three-quarter",
+      "evidence": "OBSERVED",
+      "limitation": "Black sheer ground; pale display fill is schematic, not opaque lining."
+    },
+    {
+      "id": "E03",
+      "feature": "Curved underwire/cradle",
+      "source_region": "Product front: (25,181)-(195,216), (213,216)-(376,179)",
+      "evidence": "OBSERVED",
+      "limitation": "Continuous U channels connect to gore and underband; wire gauge unknown."
+    },
+    {
+      "id": "E04",
+      "feature": "Vertical cup seams",
+      "source_region": "Product front: (128,194)-(119,311), (279,194)-(287,312)",
+      "evidence": "OBSERVED",
+      "limitation": "Two visible black seam tracks; internal panel construction TBC."
+    },
+    {
+      "id": "E05",
+      "feature": "Centre gore and bow",
+      "source_region": "Product front centre: (182,201)-(225,315)",
+      "evidence": "OBSERVED",
+      "limitation": "Gore connects both cups; bow loops and tails follow visible placement."
+    },
+    {
+      "id": "E06",
+      "feature": "Lace and heart embroidery",
+      "source_region": "Product front: left (23,174)-(160,220); right (247,184)-(379,219)",
+      "evidence": "OBSERVED",
+      "limitation": "Uneven scalloped contour and individually placed heart/leaf outlines; fine repeat TBC."
+    },
+    {
+      "id": "E07",
+      "feature": "Gathered pale ruffle",
+      "source_region": "Product front: (12,198)-(183,246), (222,220)-(393,241)",
+      "evidence": "OBSERVED",
+      "limitation": "Uneven folds follow source distribution; exact fold topology unresolved."
+    },
+    {
+      "id": "E08",
+      "feature": "Shoulder straps and two outer bows",
+      "source_region": "Product front: (20,3)-(40,179), (367,3)-(385,179)",
+      "evidence": "OBSERVED",
+      "limitation": "Straps connect at outer cup peaks; no invented front adjuster."
+    },
+    {
+      "id": "E09",
+      "feature": "Side wings and lower elastic",
+      "source_region": "Product front lower perimeter; model side view",
+      "evidence": "OBSERVED",
+      "limitation": "Wings share edges with cup/cradle. Picot edge drawn as a visual approximation."
+    },
+    {
+      "id": "E10",
+      "feature": "Texture and internal construction",
+      "source_region": "Thread-scale detail not resolved in available 408 x 342 source",
+      "evidence": "PROPOSED / TBC",
+      "limitation": "Hatching indicates transparency only. Fibre, stitch class and all dimensions: LAB MUST CONFIRM."
+    }
+  ],
+  "hashes": {
+    "Claramae_FRONT_RECONSTRUCTION.svg": "511d80b58f17eed60d8f5ed14e4faeca3884a63dac997738a651b08f5ad4436b",
+    "Claramae_FRONT_PREVIEW.png": "1afdaf64677d85c2e1ad3e80231002acb6aae6898c19cb6299af44aa18570604",
+    "Claramae_FRONT_SOURCE_COMPARISON.pdf": "84821ce38c1ed04d83758631be5b8c51b94aa02aa09146780a8a9eca21a5de3e"
+  }
+}
