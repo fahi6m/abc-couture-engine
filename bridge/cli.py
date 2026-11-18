@@ -10,6 +10,8 @@ import json
 import sys
 from pathlib import Path
 
+from .natural_language import select_from_text
+
 from .queue import (
     BridgeError, add_selection, capture_slide, create_codex_job,
     read_json, register_archive, verify_original_media, write_json,
@@ -26,6 +28,9 @@ def run(argv: list[str] | None = None) -> dict:
     sub.add_parser("catalogue", help="List registered Canva archive design IDs")
     sub.add_parser("list", help="List persisted selected product references")
     sub.add_parser("status", help="Summarize all selection states")
+    say = sub.add_parser("say", help="Resolve spoken Bengali/English archive and slide selections")
+    say.add_argument("request", nargs="+", help="Natural-language text (quote phrases with spaces)")
+    say.add_argument("--dry-run", action="store_true", help="Preview matching Canva records without queue changes")
     add = sub.add_parser("add", help="Add one or more pages to persistent selection queue")
     add.add_argument("--design-id", required=True)
     add.add_argument("--pages", required=True, type=int, nargs="+")
@@ -58,6 +63,10 @@ def run(argv: list[str] | None = None) -> dict:
         result = {"total_selections": len(items),
                   "by_status": {status: sum(i["status"] == status for i in items)
                                 for status in sorted(set(i["status"] for i in items))}}
+    elif args.command == "say":
+        result = select_from_text(registry, queue, " ".join(args.request), dry_run=args.dry_run)
+        if result["status"] == "SELECTIONS_RECORDED":
+            write_json(QUEUE, queue)
     elif args.command == "add":
         records = [add_selection(registry, queue,
                                  design_id=args.design_id, page_number=page)
