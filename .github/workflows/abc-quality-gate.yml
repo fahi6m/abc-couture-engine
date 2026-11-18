@@ -2,12 +2,14 @@ name: ABC experimental quality gate
 on:
   push:
     branches: [abc-experimental-quality-gate-v1]
+    paths-ignore:
+      - 'review_deliverables/**'
   workflow_dispatch:
 jobs:
   audit:
     runs-on: ubuntu-latest
     permissions:
-      contents: read
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -43,3 +45,24 @@ jobs:
           path: |
             quality_gate_results/
             review_outputs/
+
+      - name: Publish immutable v005 review package on experimental branch
+        if: github.ref == 'refs/heads/abc-experimental-quality-gate-v1'
+        run: |
+          set -euo pipefail
+          target=review_deliverables/v005
+          mkdir -p "$target/previews"
+          cp review_outputs/ABC_AP01_v005_EVIDENCE_REVIEW_NOT_APPROVED.pdf "$target/"
+          cp review_outputs/ABC_AP01_v005_Review_Package.zip "$target/"
+          cp review_outputs/ABC_AP01_v005_QC.json "$target/"
+          cp review_outputs/ABC_AP01_v005_VISUAL_QC.json "$target/"
+          cp review_outputs/ABC_AP01_v005_Page_Manifest.json "$target/"
+          cp review_outputs/ABC_AP01_v005_View_Manifest.json "$target/"
+          cp review_outputs/previews/*.png "$target/previews/"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add review_deliverables/v005
+          if ! git diff --cached --quiet; then
+            git commit -m "[skip ci] Publish verified AP-01 v005 review and previews"
+            git push origin HEAD:abc-experimental-quality-gate-v1
+          fi
