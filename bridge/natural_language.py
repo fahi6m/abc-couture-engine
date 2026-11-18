@@ -84,11 +84,8 @@ def normalize(text: str) -> str:
         raise BridgeError("A natural-language request is required")
     normalized = unicodedata.normalize("NFKC", text).translate(BENGALI_NUMERALS).translate(ARABIC_NUMERALS)
     for word, number in NUMBER_WORDS.items():
-        # Replace only in a slide-number context, preserving garment names.
-        normalized = re.sub(
-            re.escape(word) + r"\s+(?=(?:নম্বর|নাম্বার|নং|স্লাইড|slide)\b?)",
-            str(number) + " ", normalized, flags=re.I
-        ) if False else normalized
+        # Only translate words immediately before an explicit slide marker;
+        # this avoids conflating collection years and other quantities.
         # Bengali word boundaries do not reliably match script-adjacent suffixes.
         normalized = re.sub(
             r"(?<![\w])" + re.escape(word) +
