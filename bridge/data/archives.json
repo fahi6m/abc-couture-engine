@@ -7,7 +7,11 @@
       "page_count": 80,
       "category": "dresses",
       "reference_type": "canva_presentation",
-      "media_export_connected": false
+      "media_export_connected": false,
+      "brand": "dolce_gabbana",
+      "year": 2026,
+      "verified_by": "canva_design_metadata_2026-11-18",
+      "preferred": true
     },
     "DAHakNlhv2M": {
       "design_id": "DAHakNlhv2M",
@@ -15,7 +19,11 @@
       "page_count": 110,
       "category": "shirts_tops",
       "reference_type": "canva_presentation",
-      "media_export_connected": false
+      "media_export_connected": false,
+      "brand": "dolce_gabbana",
+      "year": 2026,
+      "verified_by": "canva_design_metadata_2026-11-18",
+      "preferred": true
     },
     "DAHakeoO184": {
       "design_id": "DAHakeoO184",
@@ -23,7 +31,11 @@
       "page_count": 209,
       "category": "skirts",
       "reference_type": "canva_presentation",
-      "media_export_connected": false
+      "media_export_connected": false,
+      "brand": "dolce_gabbana",
+      "year": 2026,
+      "verified_by": "canva_design_metadata_2026-11-18",
+      "preferred": true
     },
     "DAHav7Hja-g": {
       "design_id": "DAHav7Hja-g",
@@ -31,7 +43,11 @@
       "page_count": 129,
       "category": "lingerie_bras",
       "reference_type": "canva_presentation",
-      "media_export_connected": false
+      "media_export_connected": false,
+      "brand": "agent_provocateur",
+      "year": 2026,
+      "verified_by": "canva_design_metadata_2026-11-18",
+      "preferred": true
     },
     "DAHaU58nBLg": {
       "design_id": "DAHaU58nBLg",
@@ -39,7 +55,11 @@
       "page_count": 72,
       "category": "nightwear",
       "reference_type": "canva_presentation",
-      "media_export_connected": false
+      "media_export_connected": false,
+      "brand": "agent_provocateur",
+      "year": 2026,
+      "verified_by": "canva_design_metadata_2026-11-18",
+      "preferred": true
     },
     "DAHaTIUl5e4": {
       "design_id": "DAHaTIUl5e4",
@@ -47,7 +67,11 @@
       "page_count": 58,
       "category": "clothing",
       "reference_type": "canva_presentation",
-      "media_export_connected": false
+      "media_export_connected": false,
+      "brand": "agent_provocateur",
+      "year": 2026,
+      "verified_by": "canva_design_metadata_2026-11-18",
+      "preferred": true
     },
     "DAHaWzmJ5yU": {
       "design_id": "DAHaWzmJ5yU",
@@ -55,7 +79,11 @@
       "page_count": 95,
       "category": "swimwear",
       "reference_type": "canva_presentation",
-      "media_export_connected": false
+      "media_export_connected": false,
+      "brand": "agent_provocateur",
+      "year": 2026,
+      "verified_by": "canva_design_metadata_2026-11-18",
+      "preferred": true
     },
     "DAHaj1dG1V4": {
       "design_id": "DAHaj1dG1V4",
@@ -63,7 +91,71 @@
       "page_count": 84,
       "category": "swimwear",
       "reference_type": "canva_presentation",
-      "media_export_connected": false
+      "media_export_connected": false,
+      "brand": "dolce_gabbana",
+      "year": 2026,
+      "verified_by": "canva_design_metadata_2026-11-18",
+      "preferred": true
+    },
+    "DAG3UN1vDCU": {
+      "design_id": "DAG3UN1vDCU",
+      "title": "DRESSES - 2025",
+      "page_count": 111,
+      "brand": "dolce_gabbana",
+      "year": 2025,
+      "category": "dresses",
+      "reference_type": "canva_presentation",
+      "media_export_connected": false,
+      "verified_by": "canva_cover_and_design_metadata_2026-11-18",
+      "preferred": true
+    },
+    "DAG3p2lh9mE": {
+      "design_id": "DAG3p2lh9mE",
+      "title": "BIKINIS - 2025",
+      "page_count": 25,
+      "brand": "dolce_gabbana",
+      "year": 2025,
+      "category": "bikinis",
+      "reference_type": "canva_presentation",
+      "media_export_connected": false,
+      "verified_by": "canva_cover_and_design_metadata_2026-11-18",
+      "preferred": true
+    },
+    "DAG3sTYCwx4": {
+      "design_id": "DAG3sTYCwx4",
+      "title": "BIKINIS - 2025",
+      "page_count": 33,
+      "brand": "agent_provocateur",
+      "year": 2025,
+      "category": "bikinis",
+      "reference_type": "canva_presentation",
+      "media_export_connected": false,
+      "verified_by": "canva_cover_and_design_metadata_2026-11-18",
+      "preferred": true
+    },
+    "DAG9UrhqLVk": {
+      "design_id": "DAG9UrhqLVk",
+      "title": "MAISON - KNITWEAR - 2026",
+      "page_count": 15,
+      "brand": "maison_margiela",
+      "year": 2026,
+      "category": "knitwear",
+      "reference_type": "canva_presentation",
+      "media_export_connected": false,
+      "verified_by": "canva_cover_and_design_metadata_2026-11-18",
+      "preferred": true
+    },
+    "DAHbPj1HJTU": {
+      "design_id": "DAHbPj1HJTU",
+      "title": "PROJECT 26 — Valentino — Knitwear — UAE",
+      "page_count": 39,
+      "brand": "valentino",
+      "year": 2026,
+      "category": "knitwear",
+      "reference_type": "canva_presentation",
+      "media_export_connected": false,
+      "verified_by": "canva_cover_and_design_metadata_2026-11-18",
+      "preferred": true
     }
   }
 }
