@@ -99,3 +99,44 @@ A passing **file checksum check means the received file bytes match their record
 ## Safety and preservation
 
 Preserve source Canva presentations without editing; no paid APIs, unknown browser scripts or access tokens. If the repo branch moves, re-read the current queue and use current GitHub blob SHA when updating so concurrent selections are not lost. Design/page ID uniquely identify reference selections; if an existing Canva slide is edited, explicitly version/revalidate its source metadata before relying on it for a dossier.
+
+## Codex-এ এখন সরাসরি সাধারণ ভাষায় কী বলতে পারবেন
+
+আপনার Existing Codex Task যদি Latest Experimental Branch ব্যবহার করে, তাকে লিখুন:
+
+```text
+Canva থেকে Dolce & Gabbana 2025 Dresses-এর ৭ নম্বর Slide নাও।
+```
+
+অথবা:
+
+```text
+Canva থেকে D&G 2025 Dresses Slide 7 এবং Agent Provocateur 2025 Bikinis Slide 5 আমার ABC Queue-তে যোগ করো।
+```
+
+Codex-এর জন্য `bridge/natural_language.py` এবং `python -m bridge.cli say` যোগ হয়েছে। এগুলো **সরাসরি Canva Login না করে** GitHub-এ Verified Brand/Year/Category/Slide Index মিলিয়ে সঠিক Reference ID খুঁজে বের করে Queue-তে লিখতে পারে। ভুল বছর বা Brand হলে অন্য Collection-এর Slide কখনও অনুমান করে নেবে না।
+
+### Verified Year-specific collection examples
+
+- **D&G Dresses 2025:** `DAG3UN1vDCU`, 111 pages; Canva Cover: DOLCE & GABBANA / DRESSES - 2025
+- **D&G Dresses 2026:** `DAHXbMwp7YM`, 80 pages
+- **D&G Bikinis 2025:** `DAG3p2lh9mE`, 25 pages; Canva Cover: DOLCE & GABBANA / BIKINIS - 2025
+- **Agent Provocateur Bikinis 2025:** `DAG3sTYCwx4`, 33 pages; Canva Cover: AGENT PROVOCATUR / BIKINIS - 2025 (source spelling)
+- **Maison Margiela Knitwear 2026:** `DAG9UrhqLVk`, 15 pages; Canva Cover: MAISON MARGIELA / KNITWEAR - 2026
+- **Valentino Knitwear 2026:** `DAHbPj1HJTU`, 39 pages
+
+For **2022 / 2023 / 2024**, we did not confirm a matching D&G dresses collection. The selector returns `archive_not_indexed`, not an invented slide.
+
+### Official Canva export adapter (requires one-time authorization outside this chat)
+
+Canva's **official Canva Connect REST API** supports exporting specific presentation pages as `pptx` (and PDF/PNG). To enable the workflow inside Codex Cloud, the environment must be separately authorized through the supported Canva OAuth app flow. The connected Canva app in this ChatGPT chat does **not** transfer its permissions/tokens to Codex.
+
+After a securely provisioned `CANVA_ACCESS_TOKEN` is available **as an environment secret**, not in a GitHub source file:
+
+```bash
+python -m bridge.cli canva-export --design-id DAG3UN1vDCU --pages 7 --output-dir bridge/working/DG_2025_DRESSES_P007
+```
+
+The resulting `reference-export.pptx`, `reference-manifest.json`, and extracted media in `embedded_media/` remain **source-export candidates**, not certified source-original uploads. The importer records actual pixel dimensions, file SHA-256 and slide text, verifies PPTX container validity, and rejects suspicious endpoints. It never accepts a 200-pixel Canva Thumbnail as native full-resolution reference. A licensed Canva subscription alone does not automatically grant a developer-app OAuth session.
+
+**Production/Full Automation Status (2026-11-18):** Natural-language archive index, deduped queue, and offline mock-tested export adapter are implemented. Live Canva OAuth is **not yet provisioned** in Codex; actual image export and cross-session storage of media are still pending. The authorized export and the full ABC dossier have NOT run.
