@@ -1,0 +1,152 @@
+[
+  {
+    "page": 1,
+    "type": "cover",
+    "look_id": "ABC-AP-01",
+    "page_size_pt": [
+      1190.55,
+      841.89
+    ],
+    "source": "v004 immutable"
+  },
+  {
+    "page": 2,
+    "type": "fashion_illustration",
+    "look_id": "ABC-AP-01",
+    "page_size_pt": [
+      1190.55,
+      841.89
+    ],
+    "source": "v004 immutable"
+  },
+  {
+    "page": 3,
+    "type": "construction_details",
+    "look_id": "ABC-AP-01",
+    "page_size_pt": [
+      1190.55,
+      841.89
+    ],
+    "source": "v004 immutable"
+  },
+  {
+    "page": 4,
+    "type": "technical_drawing",
+    "look_id": "ABC-AP-01",
+    "page_size_pt": [
+      1190.55,
+      841.89
+    ],
+    "source": "v004 immutable"
+  },
+  {
+    "page": 5,
+    "type": "construction_details",
+    "look_id": "ABC-AP-01",
+    "page_size_pt": [
+      1190.55,
+      841.89
+    ],
+    "source": "v004 immutable"
+  },
+  {
+    "page": 6,
+    "type": "construction_details",
+    "look_id": "ABC-AP-01",
+    "page_size_pt": [
+      1190.55,
+      841.89
+    ],
+    "source": "v004 immutable"
+  },
+  {
+    "page": 7,
+    "type": "construction_details",
+    "look_id": "ABC-AP-01",
+    "page_size_pt": [
+      1190.55,
+      841.89
+    ],
+    "source": "v004 immutable"
+  },
+  {
+    "page": 8,
+    "type": "construction_details",
+    "look_id": "ABC-AP-01",
+    "page_size_pt": [
+      1190.55,
+      841.89
+    ],
+    "source": "v004 immutable"
+  },
+  {
+    "page": 9,
+    "type": "construction_details",
+    "look_id": "ABC-AP-01",
+    "page_size_pt": [
+      1190.55,
+      841.89
+    ],
+    "source": "v004 immutable"
+  },
+  {
+    "page": 10,
+    "type": "original_references",
+    "look_id": "ABC-AP-01",
+    "page_size_pt": [
+      1190.55,
+      841.89
+    ],
+    "source": "v004 immutable"
+  },
+  {
+    "page": 11,
+    "type": "original_references",
+    "look_id": "ABC-AP-01",
+    "page_size_pt": [
+      1190.55,
+      841.89
+    ],
+    "source": "v005 supplemental"
+  },
+  {
+    "page": 12,
+    "type": "technical_drawing",
+    "look_id": "ABC-AP-01",
+    "page_size_pt": [
+      1190.55,
+      841.89
+    ],
+    "source": "v005 supplemental"
+  },
+  {
+    "page": 13,
+    "type": "construction_details",
+    "look_id": "ABC-AP-01",
+    "page_size_pt": [
+      1190.55,
+      841.89
+    ],
+    "source": "v005 supplemental"
+  },
+  {
+    "page": 14,
+    "type": "construction_details",
+    "look_id": "ABC-AP-01",
+    "page_size_pt": [
+      1190.55,
+      841.89
+    ],
+    "source": "v005 supplemental"
+  },
+  {
+    "page": 15,
+    "type": "construction_details",
+    "look_id": "ABC-AP-01",
+    "page_size_pt": [
+      1190.55,
+      841.89
+    ],
+    "source": "v005 supplemental"
+  }
+]

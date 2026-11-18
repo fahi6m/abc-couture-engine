@@ -1,0 +1,28 @@
+{
+  "ABC-AP-01": {
+    "front": {
+      "source": "projects/experimental/agent-provocateur-ABC-AP-01/v004/reference_original/photo_02_product_front.png",
+      "sha256": "9b7043ad8d39e4346bc5d55c01fe85d5027a806763233fa75d5e88bfed142347",
+      "evidence_state": "OBSERVED",
+      "representation": "ORIGINAL PHOTO / NOT AN ILLUSTRATION"
+    },
+    "true_side": {
+      "source": "projects/experimental/agent-provocateur-ABC-AP-01/v004/reference_original/photo_04_model_side.png",
+      "sha256": "215fc73fa4966ab9358525cc1c930b773430d8742d2e6ab37e4bd32e4e54e362",
+      "evidence_state": "OBSERVED",
+      "representation": "ORIGINAL PHOTO / NOT AN ILLUSTRATION"
+    },
+    "three_quarter": {
+      "source": "projects/experimental/agent-provocateur-ABC-AP-01/v004/reference_original/photo_03_model_threequarter.png",
+      "sha256": "60b779c755372f5f052acd8c7728431cafaab24599869648414e30854f39d2ec",
+      "evidence_state": "OBSERVED",
+      "representation": "ORIGINAL PHOTO / NOT AN ILLUSTRATION"
+    },
+    "back": {
+      "source": "projects/experimental/agent-provocateur-ABC-AP-01/v004/reference_original/photo_05_product_back.png",
+      "sha256": "6638d0b436281a3e36ecc5b6159af1ba869fa591baebab4c631eedb7b66be921",
+      "evidence_state": "OBSERVED",
+      "representation": "ORIGINAL PHOTO / NOT AN ILLUSTRATION"
+    }
+  }
+}

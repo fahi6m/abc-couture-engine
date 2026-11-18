@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "scope": "SUPPLEMENTAL_PAGE_VISUAL_RENDER_AND_BOUNDS_ONLY",
+  "independent_couture_fidelity_approved": false,
+  "production_ready": false,
+  "findings": [
+    {
+      "page": 11,
+      "preview_png": "previews/AP01_v005_Page_11.png",
+      "preview_sha256": "c5c4afa410c6ea72860d239a172295bb532794583780e96f7ad2448a439a4e1b",
+      "rendered_px": [
+        858,
+        607
+      ],
+      "nonwhite_coverage": 0.5225,
+      "text_span_count": 25,
+      "text_outside_page": [],
+      "image_xrefs": 4
+    },
+    {
+      "page": 12,
+      "preview_png": "previews/AP01_v005_Page_12.png",
+      "preview_sha256": "63ecf86c75509dd697229afce346c91ad38da92872c3f9ebe5ceec2bf9c8d4d2",
+      "rendered_px": [
+        858,
+        607
+      ],
+      "nonwhite_coverage": 0.5454,
+      "text_span_count": 34,
+      "text_outside_page": [],
+      "image_xrefs": 2
+    },
+    {
+      "page": 13,
+      "preview_png": "previews/AP01_v005_Page_13.png",
+      "preview_sha256": "3c6a31d35af5d7ce8b1672327c219208a8462236520dea550b7513252c69801f",
+      "rendered_px": [
+        858,
+        607
+      ],
+      "nonwhite_coverage": 0.3309,
+      "text_span_count": 37,
+      "text_outside_page": [],
+      "image_xrefs": 0
+    },
+    {
+      "page": 14,
+      "preview_png": "previews/AP01_v005_Page_14.png",
+      "preview_sha256": "f91c76a8a25d4127ad2ecc2733ef9666aa63da2a2fe66b550e50f9e279f0834a",
+      "rendered_px": [
+        858,
+        607
+      ],
+      "nonwhite_coverage": 0.3292,
+      "text_span_count": 79,
+      "text_outside_page": [],
+      "image_xrefs": 0
+    },
+    {
+      "page": 15,
+      "preview_png": "previews/AP01_v005_Page_15.png",
+      "preview_sha256": "d9bc597a1eb8196a7e9499a18c7d9ddde361e96f44dbc016ac5ea090b93ce4cc",
+      "rendered_px": [
+        858,
+        607
+      ],
+      "nonwhite_coverage": 0.5557,
+      "text_span_count": 27,
+      "text_outside_page": [],
+      "image_xrefs": 0
+    }
+  ],
+  "violations": []
+}

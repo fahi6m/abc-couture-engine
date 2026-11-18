@@ -1,0 +1,195 @@
+{
+  "status": "PARTIAL",
+  "pdf": "review_outputs/ABC_AP01_v005_EVIDENCE_REVIEW_NOT_APPROVED.pdf",
+  "pages": 15,
+  "issues": [],
+  "visual_fidelity": "NOT_VERIFIED",
+  "protocol_completeness": "STRUCTURAL_PASS",
+  "human_review_supplied": false,
+  "source_v004_sha256": "3811024fe57c9632344fbeba148f16770e4f43bf78749b834d07f736fddd2211",
+  "source_checksums_verified": 5,
+  "v005_sha256": "25805d173166d48c1706a15ac2d2c48cc5d9cfac3401e1363773632ccdcd5bf7",
+  "page_count_expected": 15,
+  "four_view_illustration_verified": false,
+  "pattern_cutting_ready": false,
+  "release_decision": "NOT APPROVED / USER REVIEW REQUIRED",
+  "protocol_18_sections": [
+    {
+      "section_id": 1,
+      "source_title_it": "OBIETTIVO DEL PROTOCOLLO ABC",
+      "status": "PASS",
+      "evidence_note": "Identity AP-01; source verified"
+    },
+    {
+      "section_id": 2,
+      "source_title_it": "QUANTE PAGINE DEVI GENERARE",
+      "status": "PASS",
+      "evidence_note": "15 A3 landscape pages"
+    },
+    {
+      "section_id": 3,
+      "source_title_it": "SEQUENZA DEL PDF",
+      "status": "PASS",
+      "evidence_note": "Original four boards + supplements"
+    },
+    {
+      "section_id": 4,
+      "source_title_it": "COPERTINA VISIVA OBBLIGATORIA",
+      "status": "PASS",
+      "evidence_note": "Original cover preserved"
+    },
+    {
+      "section_id": 5,
+      "source_title_it": "TAVOLA 1 — ILLUSTRAZIONE COUTURE COMPLETA",
+      "status": "BLOCKED",
+      "evidence_note": "New four-view illustrated plate unavailable"
+    },
+    {
+      "section_id": 6,
+      "source_title_it": "TAVOLA 2 — DISEGNI TECNICI, CARTAMODELLO E MATERIALI",
+      "status": "PARTIAL",
+      "evidence_note": "Flats and proposed pattern only"
+    },
+    {
+      "section_id": 7,
+      "source_title_it": "TAVOLA 3 — LAVORAZIONI, COSTRUZIONE E ACCESSORI",
+      "status": "PARTIAL",
+      "evidence_note": "Construction schematic; internal TBC"
+    },
+    {
+      "section_id": 8,
+      "source_title_it": "TAVOLA 4 — IMMAGINI ORIGINALI E CONFRONTO",
+      "status": "PASS",
+      "evidence_note": "Original image atlas + sources"
+    },
+    {
+      "section_id": 9,
+      "source_title_it": "TAVOLE SUPPLEMENTARI",
+      "status": "PASS",
+      "evidence_note": "Additional review and trace sheets"
+    },
+    {
+      "section_id": 10,
+      "source_title_it": "FEDELTÀ AL CAPO ORIGINALE",
+      "status": "PARTIAL",
+      "evidence_note": "Garment fidelity not confirmed"
+    },
+    {
+      "section_id": 11,
+      "source_title_it": "MODELLA E STILE DEL DISEGNO",
+      "status": "PARTIAL",
+      "evidence_note": "Prior plate style reused; no new illustration"
+    },
+    {
+      "section_id": 12,
+      "source_title_it": "TRASPARENZE E STRATI DI COPERTURA",
+      "status": "PARTIAL",
+      "evidence_note": "Sheer layers visually interpreted"
+    },
+    {
+      "section_id": 13,
+      "source_title_it": "TESSUTI, PIZZI, RICAMI E STAMPE",
+      "status": "PARTIAL",
+      "evidence_note": "Textile composition and stitch unknown"
+    },
+    {
+      "section_id": 14,
+      "source_title_it": "SCARPE E ACCESSORI",
+      "status": "PARTIAL",
+      "evidence_note": "Model styling clearly separated"
+    },
+    {
+      "section_id": 15,
+      "source_title_it": "REGISTRO TESSUTI, MATERIALI E COLORI",
+      "status": "PARTIAL",
+      "evidence_note": "Stable material codes; lab fields TBC"
+    },
+    {
+      "section_id": 16,
+      "source_title_it": "COSTRUZIONE, MISURE E DATI DA CONFERMARE",
+      "status": "BLOCKED",
+      "evidence_note": "Dimensions/grading/physical fit unavailable"
+    },
+    {
+      "section_id": 17,
+      "source_title_it": "ALTISSIMA DEFINIZIONE E IMPAGINAZIONE",
+      "status": "PARTIAL",
+      "evidence_note": "A3 geometry yes; image PPI below 300"
+    },
+    {
+      "section_id": 18,
+      "source_title_it": "CONTROLLO FINALE E CONSEGNA",
+      "status": "BLOCKED",
+      "evidence_note": "Not production- or user-approved"
+    }
+  ],
+  "source_placements": [
+    {
+      "page": 11,
+      "file": "reference_original/photo_02_product_front.png",
+      "label": "FRONT / PRODUCT",
+      "sha256": "9b7043ad8d39e4346bc5d55c01fe85d5027a806763233fa75d5e88bfed142347",
+      "native_px": [
+        408,
+        342
+      ],
+      "effective_ppi": 125.0
+    },
+    {
+      "page": 11,
+      "file": "reference_original/photo_04_model_side.png",
+      "label": "TRUE SIDE / WORN",
+      "sha256": "215fc73fa4966ab9358525cc1c930b773430d8742d2e6ab37e4bd32e4e54e362",
+      "native_px": [
+        513,
+        654
+      ],
+      "effective_ppi": 157.2
+    },
+    {
+      "page": 11,
+      "file": "reference_original/photo_03_model_threequarter.png",
+      "label": "THREE-QUARTER / WORN",
+      "sha256": "60b779c755372f5f052acd8c7728431cafaab24599869648414e30854f39d2ec",
+      "native_px": [
+        513,
+        654
+      ],
+      "effective_ppi": 157.2
+    },
+    {
+      "page": 11,
+      "file": "reference_original/photo_05_product_back.png",
+      "label": "BACK / PRODUCT",
+      "sha256": "6638d0b436281a3e36ecc5b6159af1ba869fa591baebab4c631eedb7b66be921",
+      "native_px": [
+        360,
+        306
+      ],
+      "effective_ppi": 110.3
+    },
+    {
+      "page": 12,
+      "file": "reference_original/photo_02_product_front.png",
+      "label": "front original",
+      "sha256": "9b7043ad8d39e4346bc5d55c01fe85d5027a806763233fa75d5e88bfed142347",
+      "native_px": [
+        408,
+        342
+      ],
+      "effective_ppi": 82.4
+    },
+    {
+      "page": 12,
+      "file": "reference_original/photo_05_product_back.png",
+      "label": "back original",
+      "sha256": "6638d0b436281a3e36ecc5b6159af1ba869fa591baebab4c631eedb7b66be921",
+      "native_px": [
+        360,
+        306
+      ],
+      "effective_ppi": 73.7
+    }
+  ],
+  "placed_sources_below_300ppi": 6
+}
