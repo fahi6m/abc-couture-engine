@@ -30,8 +30,14 @@ jobs:
           PY
       - name: Recover original AP-01 evidence manifests and audit
         run: python -m engine.ap01_evidence_recovery --output-dir quality_gate_results
+      - name: Build v005 source-constrained review PDF
+        run: python -m engine.ap01_v005_review --output-dir review_outputs
+      - name: Verify v005 visual preservation and provenance
+        run: python -m pytest -q tests/test_ap01_v005_review.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: abc-quality-gate-results
-          path: quality_gate_results/
+          path: |
+            quality_gate_results/
+            review_outputs/
