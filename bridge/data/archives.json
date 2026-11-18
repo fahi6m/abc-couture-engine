@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "archives": {
+    "DAHXbMwp7YM": {
+      "design_id": "DAHXbMwp7YM",
+      "title": "D&G - DRESSES ONLINE  - 2026",
+      "page_count": 80,
+      "category": "dresses",
+      "reference_type": "canva_presentation",
+      "media_export_connected": false
+    },
+    "DAHakNlhv2M": {
+      "design_id": "DAHakNlhv2M",
+      "title": "D&G - T-Shirts and Sweatshirts — 2026 - ONLINE",
+      "page_count": 110,
+      "category": "shirts_tops",
+      "reference_type": "canva_presentation",
+      "media_export_connected": false
+    },
+    "DAHakeoO184": {
+      "design_id": "DAHakeoO184",
+      "title": "DG - SKIRTS - 2026 - ONLINE",
+      "page_count": 209,
+      "category": "skirts",
+      "reference_type": "canva_presentation",
+      "media_export_connected": false
+    },
+    "DAHav7Hja-g": {
+      "design_id": "DAHav7Hja-g",
+      "title": "AP - BRA'S - 2026 -ONLINE",
+      "page_count": 129,
+      "category": "lingerie_bras",
+      "reference_type": "canva_presentation",
+      "media_export_connected": false
+    },
+    "DAHaU58nBLg": {
+      "design_id": "DAHaU58nBLg",
+      "title": "AP- Nightwear - 2026 Online",
+      "page_count": 72,
+      "category": "nightwear",
+      "reference_type": "canva_presentation",
+      "media_export_connected": false
+    },
+    "DAHaTIUl5e4": {
+      "design_id": "DAHaTIUl5e4",
+      "title": "AP- Clothing -2026 Online",
+      "page_count": 58,
+      "category": "clothing",
+      "reference_type": "canva_presentation",
+      "media_export_connected": false
+    },
+    "DAHaWzmJ5yU": {
+      "design_id": "DAHaWzmJ5yU",
+      "title": "AP - Swimwear - 2026 Online",
+      "page_count": 95,
+      "category": "swimwear",
+      "reference_type": "canva_presentation",
+      "media_export_connected": false
+    },
+    "DAHaj1dG1V4": {
+      "design_id": "DAHaj1dG1V4",
+      "title": "D&G-SWIMWEAR — 2026 - ONLINE",
+      "page_count": 84,
+      "category": "swimwear",
+      "reference_type": "canva_presentation",
+      "media_export_connected": false
+    }
+  }
+}
