@@ -273,7 +273,7 @@ def build_review(destination):
     supplemental=destination/"ABC_AP01_v005_supplemental.pdf"
     target=destination/"ABC_AP01_v005_EVIDENCE_REVIEW_NOT_APPROVED.pdf"
     placements=[]
-    c=Canvas(str(supplemental),pagesize=PAGE,pageCompression=1)
+    c=Canvas(str(supplemental),pagesize=PAGE,pageCompression=1,invariant=1)
     c.setTitle("ABC AP-01 v005 | source evidence review | NOT APPROVED")
     atlas(c,placements)
     geometry(c,placements)
@@ -317,7 +317,11 @@ def build_review(destination):
     })
     write_audit(report,destination/"ABC_AP01_v005_QC.json")
     (destination/"ABC_AP01_v005_Page_Manifest.json").write_text(json.dumps(pages,indent=2)+"\n")
-    (destination/"ABC_AP01_v005_View_Manifest.json").write_text(json.dumps({"ABC-AP-01":view_manifest},indent=2)+"\n")
+        # The published manifest is portable; the in-process audit above uses absolute paths.
+    repo_root=Path(__file__).resolve().parents[1]
+    portable_views={slot:{**entry,"source":str(Path(entry["source"]).relative_to(repo_root))}
+                    for slot,entry in view_manifest.items()}
+    (destination/"ABC_AP01_v005_View_Manifest.json").write_text(json.dumps({"ABC-AP-01":portable_views},indent=2)+"\n")
     return report
 
 
