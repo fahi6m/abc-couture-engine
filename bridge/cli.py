@@ -11,6 +11,7 @@ import sys
 from pathlib import Path
 
 from .natural_language import select_from_text
+from .canva_export import export_selected_slides
 
 from .queue import (
     BridgeError, add_selection, capture_slide, create_codex_job,
@@ -31,6 +32,10 @@ def run(argv: list[str] | None = None) -> dict:
     say = sub.add_parser("say", help="Resolve spoken Bengali/English archive and slide selections")
     say.add_argument("request", nargs="+", help="Natural-language text (quote phrases with spaces)")
     say.add_argument("--dry-run", action="store_true", help="Preview matching Canva records without queue changes")
+    export = sub.add_parser("canva-export", help="Official OAuth export of selected Canva presentation slides")
+    export.add_argument("--design-id", required=True)
+    export.add_argument("--pages", required=True, type=int, nargs="+")
+    export.add_argument("--output-dir", required=True, type=Path)
     add = sub.add_parser("add", help="Add one or more pages to persistent selection queue")
     add.add_argument("--design-id", required=True)
     add.add_argument("--pages", required=True, type=int, nargs="+")
@@ -63,6 +68,16 @@ def run(argv: list[str] | None = None) -> dict:
         result = {"total_selections": len(items),
                   "by_status": {status: sum(i["status"] == status for i in items)
                                 for status in sorted(set(i["status"] for i in items))}}
+    elif args.command == "canva-export":
+        archive = registry.get("archives", {}).get(args.design_id)
+        if not archive:
+            raise BridgeError("Canva archive not registered")
+        if any(page < 1 or page > archive["page_count"] for page in args.pages):
+            raise BridgeError("Page outside registered Canva archive")
+        manifest = export_selected_slides(args.design_id, args.pages, args.output_dir)
+        result = {"export": manifest,
+                  "output_dir": str(args.output_dir),
+                  "production_ready": False}
     elif args.command == "say":
         result = select_from_text(registry, queue, " ".join(args.request), dry_run=args.dry_run)
         if result["status"] == "SELECTIONS_RECORDED":
