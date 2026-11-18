@@ -21,6 +21,11 @@ jobs:
         run: python -m pytest -q tests/test_quality_gate_experimental.py
       - name: Verify original protocol preserved and universal starter is additive
         run: python -m pytest -q tests/test_universal_abc_start.py
+      - name: Verify Canva catalogue, multi-day queue and original-media fail-closed gate
+        run: |
+          python -m pytest -q tests/test_canva_bridge.py
+          python -m bridge.cli catalogue > /dev/null
+          python -m bridge.cli status
       - name: Audit existing AP-01 v004 trial (fail closed)
         run: |
           python - <<'PY'
