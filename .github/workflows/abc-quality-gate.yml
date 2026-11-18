@@ -28,7 +28,7 @@ jobs:
           print(json.dumps(report, indent=2))
           assert report['status'] != 'PASS', 'Must not automatically approve couture fidelity'
           PY
-      - uses: actions/upload-artifact@v4
+      - name: Recover original AP-01 evidence manifests and audit\n        run: python -m engine.ap01_evidence_recovery --output-dir quality_gate_results\n      - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: abc-quality-gate-results
