@@ -25,6 +25,8 @@ def test_pdf_start_fixed_reference_and_separate_dossiers(tmp_path):
         assert len(doc)==21
     with zipfile.ZipFile(result["zip"]) as z:
         assert z.testzip() is None
+        assert len([name for name in z.namelist()
+                    if name.startswith("ABC-SRC-") and name.endswith("_REVIEW_NOT_APPROVED.pdf")]) == 5
 
 
 def test_image_folder_and_one_pptx_slide(tmp_path):
