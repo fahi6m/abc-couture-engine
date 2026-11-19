@@ -1,0 +1,25 @@
+name: ABC START — Chat Attachment Handoff
+on:
+  push:
+    branches: [fix/abc-start-chat-attachments-20261119]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  integration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install verified dependencies
+        run: python -m pip install 'PyMuPDF>=1.23,<2' 'Pillow>=10' 'reportlab>=4' 'jsonschema>=4.20' 'python-pptx>=1' 'pytest>=8'
+      - name: Verify immutable ABC protocol and current queue
+        run: python -m pytest -q tests/test_universal_abc_start.py tests/test_abc_readiness.py tests/test_canva_bridge.py
+      - name: Test source routing and chat attachment bridge
+        run: python -m pytest -q tests/test_abc_source_handoff.py tests/test_abc_start_entry.py tests/test_abc_chat_handoff.py
+      - name: Compile source
+        run: python -m compileall -q engine bridge tests
