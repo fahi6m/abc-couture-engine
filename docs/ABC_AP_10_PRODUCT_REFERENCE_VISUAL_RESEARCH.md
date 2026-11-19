@@ -8,6 +8,16 @@
 2. **Permanent in-repository visual corpus:** `references/approved/ABC_AP_10_Product_Visual_Part_01_Pages_01-28.pdf` and `references/approved/ABC_AP_10_Product_Visual_Part_02_Pages_29-53.pdf`. They preserve the **exact preexisting Git binary blobs** without recompression or alteration, 28 + 25 = **53 landscape A3 pages**, containing 10 looks. The uploaded 6-page A4 document follows the same **Claramae AP-01 six-board content** as the first six pages of this A3 library; the documents are **not byte-identical** and have different page sizes. The uploaded six-page original is fingerprinted in the JSON contract; the canonical A3 copy is in Git.
 3. **Unchanged higher authority:** `protocol/source/ABC_Protocol_original.pdf` (18 Italian sections). The repository artwork locks continue to govern any approved illustration asset.
 
+**Verifiable exact-byte backup of the user-uploaded six-page A4 file (private Google Drive):** https://drive.google.com/file/d/1cuM_Uf9x-JUC5t3MGOd6Opm92vZHJG0M/view . Do not claim this Google Drive file was committed byte-for-byte into Git. The in-repository A3 first-six-page equivalent is the canonical default visual guide.
+
+**Optional one-file 53-page A3 compilation (from immutable in-repository parts):**
+
+```bash
+python -m engine.abc_visual_reference --assemble "outputs/reference/ABC_AP_10_PRODUCTS_FULL_REFERENCE_A3.pdf"
+```
+
+This creates an output **reference**, not the current garment source or a completed dossier. Check the returned SHA-256 and audit result. The source reference part files are never overwritten.
+
 ## Six-page exemplar: page-by-page, based on the actual six-page PDF
 
 | Ref page | Observed visual structure | What a new garment dossier must carry over |
