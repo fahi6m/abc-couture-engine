@@ -145,15 +145,56 @@ def validate_corpus(root: Path = ROOT) -> dict:
     }
 
 
+
+def assemble_corpus(destination: Path, root: Path = ROOT) -> dict:
+    """Build ONE on-demand A3 53-page PDF from the permanent, verified two parts.
+
+    Original Git reference files remain immutable. The combined PDF is a new
+    convenient output with its own checksum, not claimed byte-identical to
+    any historical or user-uploaded file.
+    """
+    report = validate_corpus(root)
+    root = Path(root).resolve()
+    destination = Path(destination).expanduser().resolve()
+    if destination.exists():
+        raise VisualReferenceError("ABC_REFERENCE_MERGE_REFUSES_TO_OVERWRITE")
+    sources = [root / item["file"] for item in report["parts"]]
+    if any(destination == source or destination.is_relative_to(source) for source in sources):
+        raise VisualReferenceError("ABC_REFERENCE_MERGE_INVALID_DESTINATION")
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    merged = fitz.open()
+    try:
+        for source in sources:
+            with fitz.open(source) as part:
+                merged.insert_pdf(part)
+        if len(merged) != 53:
+            raise VisualReferenceError("ABC_REFERENCE_MERGE_WRONG_PAGE_COUNT")
+        merged.save(destination, garbage=4, deflate=True)
+    finally:
+        merged.close()
+    with fitz.open(destination) as final:
+        if len(final) != 53:
+            raise VisualReferenceError("ABC_REFERENCE_MERGE_OUTPUT_FAILED")
+    return {
+        "status": "COMBINED_REFERENCE_CREATED_NOT_DOSSIER",
+        "file": str(destination),
+        "pages": 53,
+        "sha256": hash_file(destination),
+        "original_parts_unchanged": True,
+    }
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(
         description="Verify fixed 10-product ABC AP visual corpus (not final dossier certification)"
     )
     parser.add_argument("--root",type=Path,default=ROOT)
     parser.add_argument("--output",type=Path,default=None)
+    parser.add_argument("--assemble",type=Path,default=None,
+                        help="Create one standalone 53-page A3 reference PDF from verified immutable parts")
     args=parser.parse_args()
     try:
-        report=validate_corpus(args.root)
+        report=assemble_corpus(args.assemble,args.root) if args.assemble else validate_corpus(args.root)
     except (VisualReferenceError, OSError, KeyError, TypeError) as exc:
         report={"status":"BLOCKED","reason":str(exc)}
     data=json.dumps(report,indent=2,ensure_ascii=False)+"\n"
@@ -161,7 +202,7 @@ def main() -> int:
     if args.output:
         args.output.parent.mkdir(parents=True,exist_ok=True)
         args.output.write_text(data,encoding="utf-8")
-    return 0 if report["status"].startswith("REFERENCE_CORPUS_VALIDATED") else 2
+    return 0 if report["status"].startswith(("REFERENCE_CORPUS_VALIDATED", "COMBINED_REFERENCE_CREATED")) else 2
 
 
 if __name__=="__main__":
