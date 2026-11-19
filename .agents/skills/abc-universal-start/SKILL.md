@@ -22,6 +22,12 @@ Accept short user messages such as:
 
 The user should not need to write Python commands, restate the whole 18-section protocol, select internal pipelines, or approve routine steps.
 
+## Current-message attachment transport
+
+For each `ABC START`, inspect the current user message's attachment metadata and materialize its actual PDF, PPTX, PNG, JPEG, or WebP bytes through the available authorized attachment tool. The newly attached file is the current product content authority. The fixed archive PDF is an input-format example only; never substitute its products, old workspace PDFs, Canva thumbnails, or earlier looks for the current message.
+
+When the current attachment has a real local path, create a schema-version-1 manifest containing that exact path and its measured SHA-256, then pass it via `ABC_CURRENT_ATTACHMENT_MANIFEST` to `python -m engine.abc_start`. The engine verifies and preserves source bytes. An explicit `--source` remains available for an already materialized file. If the current message contains only an inline visual without accessible bytes, continue source-grounded analysis where possible and report the source-byte gate as blocked; do not auto-select a historical file merely because it is present in `/tmp`.
+
 ## Autonomous execution
 
 1. Read actual supplied references and identify category and look grouping, style/name, front/back/side evidence, materials, closures, and known versus unknown properties. Do not claim inaccessible website items as collected.

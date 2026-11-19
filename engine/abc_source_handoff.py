@@ -54,8 +54,18 @@ def source_image(page: fitz.Page, root: Path, asset: dict, rect: fitz.Rect) -> N
         raise ValueError("SOURCE_IMAGE_CHECKSUM_MISMATCH")
     with Image.open(path) as image:
         image.verify()
+    display = path
+    if asset.get("display_relative_path"):
+        candidate = (root / asset["display_relative_path"]).resolve()
+        if not candidate.is_relative_to(root.resolve()) or not candidate.is_file():
+            raise ValueError("SOURCE_DISPLAY_IMAGE_MISSING_OR_UNSAFE")
+        if digest(candidate) != asset.get("display_sha256"):
+            raise ValueError("SOURCE_DISPLAY_IMAGE_CHECKSUM_MISMATCH")
+        with Image.open(candidate) as image:
+            image.verify()
+        display = candidate
     page.draw_rect(rect, color=(.7, .7, .7), width=.6)
-    page.insert_image(rect, filename=str(path), keep_proportion=True)
+    page.insert_image(rect, filename=str(display), keep_proportion=True)
 
 
 def make_pdf(manifest: dict, evidence: Path, target: Path) -> int:

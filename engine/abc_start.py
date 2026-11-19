@@ -269,6 +269,10 @@ def run(source: str | Path | None, output: str | Path, *,
         selection_id: str | None = None, input_dir: Path | None = None,
         attachment_manifest: Path | None = None) -> dict:
     entry = _existing_selection(selection_id) if selection_id else None
+    if source is None and attachment_manifest is None:
+        current_manifest = os.environ.get("ABC_CURRENT_ATTACHMENT_MANIFEST")
+        if current_manifest:
+            attachment_manifest = Path(current_manifest)
     if attachment_manifest is not None:
         if source is not None:
             raise InputError("Specify either --source or --attachment-manifest, not both")
@@ -390,7 +394,7 @@ def main() -> int:
     p.add_argument("--source", type=Path, default=None, help="Attached source file or image folder")
     p.add_argument("--input-dir", type=Path, default=None, help="Find source automatically here")
     p.add_argument("--attachment-manifest", type=Path, default=None,
-                   help="JSON list of real accessible chat attachment files; verify hashes first")
+                   help="Current-message JSON of accessible files; also read from ABC_CURRENT_ATTACHMENT_MANIFEST")
     p.add_argument("--selection-id", default=None, help="Known persistent Canva selection")
     p.add_argument("--output", type=Path, default=Path("outputs/abc-start"))
     a = p.parse_args()

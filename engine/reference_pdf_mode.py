@@ -9,11 +9,13 @@ from __future__ import annotations
 import argparse
 import csv
 import hashlib
+import io
 import json
 import re
 from pathlib import Path
 
 import fitz
+from PIL import Image
 
 EXPECTED_REFERENCE_SHA256 = "973339ab430f23646b6554dff4a4f8f37076f74221eb6c7813df8f9b97a321a7"
 MIN_ABS_PAGE_SIZE = 100
@@ -36,8 +38,16 @@ def classify_page(page: fitz.Page) -> dict:
     head = raw_lines[:price_index] if price_index is not None else raw_lines[:12]
     category_line = next((line for line in head if " / " in line and "PROJECT" not in line.upper()), None)
     category_index = head.index(category_line) if category_line else -1
-    brand = head[1] if len(head) > 1 and ARCHIVE_LABEL.search(head[0]) else "TBC"
-    title_parts = head[category_index+1:] if category_index >= 0 else head[2:]
+    archive_format = bool(head and ARCHIVE_LABEL.search(head[0]))
+    brand = head[1] if len(head) > 1 and archive_format else "TBC"
+    if category_index >= 0:
+        title_parts = head[category_index+1:]
+    elif archive_format:
+        title_parts = head[2:]
+    else:
+        # A product-only PDF commonly begins with its actual product name,
+        # followed by price and SKU. Do not skip that first line.
+        title_parts = head[:1]
     if not price:
         title_parts = title_parts[:2]
     name = " ".join(title_parts).strip() or "UNIDENTIFIED — TBC"
@@ -45,13 +55,17 @@ def classify_page(page: fitz.Page) -> dict:
                 if SKU_PATTERN.fullmatch(x) and not x.isdigit()), None)
     if sku:
         sku_index = raw_lines.index(sku, (price_index or 0)+1)
-        variant = raw_lines[sku_index+1] if sku_index+1 < len(raw_lines) else None
+        candidate = raw_lines[sku_index+1] if sku_index+1 < len(raw_lines) else None
+        # The next line may be a full description, not a colour variant.
+        variant = (candidate if candidate and len(candidate) <= 32
+                   and len(candidate.split()) <= 4 and not re.search(r"[.!?]", candidate)
+                   else None)
     else:
         variant = None
     return {
         "name": name,
         "brand": brand,
-        "category_source": category_line or "TBC",
+        "category_source": category_line or ("Bra (product title)" if re.search(r"\bbra\b", name, re.I) else "TBC"),
         "sku": sku,
         "variant": variant if variant and not variant.lower().startswith(("official", "project")) else None,
         "currency": price.group(1).upper() if price else None,
@@ -120,6 +134,7 @@ def process_pdf(pdf_path: str | Path, output_dir: str | Path, *,
             product["page_numbers"].append(i+1)
             images = []
             seen_xref = set()
+            masks = {entry[0]: entry[1] for entry in page.get_images(full=True) if entry[1]}
             for item in page.get_image_info(xrefs=True):
                 xref = item.get("xref", 0)
                 if not xref or xref in seen_xref:
@@ -137,6 +152,25 @@ def process_pdf(pdf_path: str | Path, output_dir: str | Path, *,
                     "source_kind": "PDF_EMBEDDED_IMAGE_NOT_VERIFIED_WEBSITE_MASTER",
                     "placements": [],
                 }
+                smask_xref = masks.get(xref)
+                if smask_xref:
+                    mask_record = pdf.extract_image(smask_xref)
+                    mask_raw = mask_record["image"]
+                    with Image.open(io.BytesIO(raw)) as base_image, Image.open(io.BytesIO(mask_raw)) as mask_image:
+                        rgba = base_image.convert("RGBA")
+                        mask = mask_image.convert("L")
+                        if mask.size != rgba.size:
+                            raise ValueError("PDF soft mask dimensions do not match source image")
+                        rgba.putalpha(mask)
+                        encoded = io.BytesIO()
+                        rgba.save(encoded, format="PNG")
+                    image_record["soft_mask_xref"] = smask_xref
+                    image_record["soft_mask_sha256"] = sha256_bytes(mask_raw)
+                    image_record["soft_mask_extension"] = mask_record.get("ext", "bin").lower()
+                    image_record["_mask_content"] = mask_raw
+                    image_record["display_sha256"] = sha256_bytes(encoded.getvalue())
+                    image_record["_display_content"] = encoded.getvalue()
+                    image_record["display_provenance"] = "RECONSTRUCTED_FROM_PDF_IMAGE_AND_SOFT_MASK; ORIGINAL_STREAMS_PRESERVED"
                 for rect in page.get_image_rects(xref):
                     image_record["placements"].append([round(float(n),2) for n in rect])
                 extension = extracted.get("ext","bin").lower()
@@ -170,6 +204,17 @@ def process_pdf(pdf_path: str | Path, output_dir: str | Path, *,
             photo["relative_path"] = target.relative_to(out).as_posix()
             if sha256_bytes(target.read_bytes()) != photo["sha256"]:
                 raise ValueError("Exported source image checksum mismatch")
+            if "_mask_content" in photo:
+                mask = folder / (target.stem + "_soft_mask." + photo["soft_mask_extension"])
+                mask.write_bytes(photo.pop("_mask_content"))
+                if sha256_bytes(mask.read_bytes()) != photo["soft_mask_sha256"]:
+                    raise ValueError("PDF soft mask checksum mismatch")
+                photo["soft_mask_relative_path"] = mask.relative_to(out).as_posix()
+                display = folder / (target.stem + "_display_rgba.png")
+                display.write_bytes(photo.pop("_display_content"))
+                if sha256_bytes(display.read_bytes()) != photo["display_sha256"]:
+                    raise ValueError("PDF reconstructed display checksum mismatch")
+                photo["display_relative_path"] = display.relative_to(out).as_posix()
     manifest = {
         "schema_version":1, "mode":"ABC_REFERENCE_PDF_MODE",
         "source_pdf_name":src.name, "source_pdf_sha256":digest,
