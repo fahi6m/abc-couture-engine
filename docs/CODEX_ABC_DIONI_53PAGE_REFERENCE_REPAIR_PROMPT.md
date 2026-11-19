@@ -8,6 +8,7 @@
 - Read newly merged: `references/approved/ABC_AP_10_PRODUCT_VISUAL_CONTRACT.json`, `docs/ABC_AP_10_PRODUCT_REFERENCE_VISUAL_RESEARCH.md`, `engine/abc_visual_reference.py`.
 - Read actual canonical A3 visual corpus parts in `references/approved/` (28 pages + 25 pages = 53 pages, ten looks).
 - Check `python -m engine.abc_visual_reference` and CI. Refuse production if corrupt references are detected.
+- To obtain ONE combined master visual PDF without reattaching anything: `python -m engine.abc_visual_reference --assemble outputs/reference/ABC_AP_10_PRODUCTS_FULL_REFERENCE_A3.pdf`. The owner-uploaded exact six-page A4 Claramae variant was also preserved (separate from the Git A3 reference) in their private Drive: `https://drive.google.com/file/d/1cuM_Uf9x-JUC5t3MGOd6Opm92vZHJG0M/view?usp=drivesdk`.
 - Most important user-uploaded Claramae example is **ABC-AP-01 pages 1–6** of this full reference, including the four-view illustration, technical flats, workmanship close-ups, numbered pattern pieces and original photo board.
 - Follow the unmodified original Italian ABC Protocol `protocol/source/ABC_Protocol_original.pdf` and all 18 sections. The PDF reference controls visual depth and layout, **not** Dioni garment identity or exact construction facts. `config/artwork_locks.json` remains immutable. No new engine or competing workflow.
 
