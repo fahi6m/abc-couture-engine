@@ -348,11 +348,23 @@ def run(source: str | Path | None, output: str | Path, *,
     # Every output additionally contains a one-look PDF with its own accurate
     # cover and index. The combined review stays available for multi-look inputs.
     evidence = out / "evidence"
+    individual_pdfs = []
     for product in manifest["products"]:
         leaf = out / (product["look_id"] + "_" +
                       _safe(product["product_identity"].get("name")) +
                       "_REVIEW_NOT_APPROVED.pdf")
         make_pdf({"products": [product]}, evidence, leaf)
+        individual_pdfs.append(leaf)
+    # Individual product PDF outputs belong in the archived deliverable too,
+    # even when the original PDF handoff created its ZIP earlier.
+    delivery_zip = out / "ABC_Source_Review_NOT_APPROVED.zip"
+    with zipfile.ZipFile(delivery_zip, "a", allowZip64=True,
+                         compression=zipfile.ZIP_DEFLATED) as archive:
+        for pdf in individual_pdfs:
+            archive.write(pdf, pdf.relative_to(out).as_posix())
+    with zipfile.ZipFile(delivery_zip) as archive:
+        if archive.testzip() is not None:
+            raise InputError("Final ZIP integrity check failed")
     return {
         "status": "SOURCE_REVIEW_CREATED_NOT_FINAL",
         "input": str(src),
