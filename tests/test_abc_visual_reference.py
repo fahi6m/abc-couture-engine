@@ -8,7 +8,7 @@ from pathlib import Path
 import fitz
 import pytest
 
-from engine.abc_visual_reference import ROOT, CONTRACT, VisualReferenceError, validate_corpus
+from engine.abc_visual_reference import ROOT, CONTRACT, VisualReferenceError, validate_corpus, assemble_corpus
 
 def test_permanent_53_pages_ten_looks_reference():
     result=validate_corpus(ROOT)
@@ -58,3 +58,20 @@ def test_reference_is_not_a_final_dossier():
     result=validate_corpus(ROOT)
     assert result["status"].endswith("NOT_DOSSIER_APPROVED")
     assert "NOT automatically verified" in result["limitations"]
+
+def test_on_demand_single_53_page_a3_reference_without_source_rewrite(tmp_path):
+    destination=tmp_path/"ABC_AP_10_PRODUCTS_FULL_REFERENCE_A3.pdf"
+    original=validate_corpus(ROOT)
+    combined=assemble_corpus(destination,ROOT)
+    assert combined["status"]=="COMBINED_REFERENCE_CREATED_NOT_DOSSIER"
+    assert combined["pages"]==53
+    assert combined["original_parts_unchanged"] is True
+    assert combined["sha256"]==hashlib.sha256(destination.read_bytes()).hexdigest()
+    with fitz.open(destination) as doc:
+        assert len(doc)==53
+        assert "ABC-AP-01" in doc[0].get_text()
+        assert "ABC-AP-10" in doc[-1].get_text()
+        assert all(abs(p.rect.width-1190.55)<3 and abs(p.rect.height-841.89)<3 for p in doc)
+    assert original["parts"]==validate_corpus(ROOT)["parts"]
+    with pytest.raises(VisualReferenceError,match="OVERWRITE"):
+        assemble_corpus(destination,ROOT)
