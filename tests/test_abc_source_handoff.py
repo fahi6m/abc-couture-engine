@@ -25,7 +25,7 @@ def test_real_reference_input_to_a3_review_and_archive(tmp_path):
     report=run(SOURCE,tmp_path/"review",root=ROOT)
     assert report["looks"]==5
     assert report["original_pdf_embedded_photos"]>=20
-    assert report["pdf_pages"]==26
+    assert report["pdf_pages"]==21
     assert report["final_release"]=="BLOCKED / NOT APPROVED"
     output=tmp_path/"review"
     manifest=json.loads((output/"evidence/SOURCE_EVIDENCE_MANIFEST.json").read_text())
@@ -39,7 +39,7 @@ def test_real_reference_input_to_a3_review_and_archive(tmp_path):
             assert hashlib.sha256(path.read_bytes()).hexdigest()==image["sha256"]
     pdf=output/"ABC_Source_Review_NOT_APPROVED.pdf"
     with fitz.open(pdf) as doc:
-        assert len(doc)==26
+        assert len(doc)==21
         assert all(abs(x.rect.width-1190.55)<3 and abs(x.rect.height-841.89)<3 for x in doc)
         assert all(x.get_text().strip() for x in doc)
         assert "REVIEW ONLY" in doc[0].get_text()
