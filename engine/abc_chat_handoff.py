@@ -53,7 +53,7 @@ def resolve_attachment_manifest(manifest_file: Path) -> Path:
     except (OSError, ValueError) as exc:
         raise ChatSourceError("Unreadable chat attachment manifest") from exc
     rows = manifest.get("attachments") if isinstance(manifest, dict) else None
-    if manifest.get("schema_version") != 1 or not isinstance(rows, list) or not rows:
+    if not isinstance(manifest, dict) or manifest.get("schema_version") != 1 or not isinstance(rows, list) or not rows:
         raise ChatSourceError("Manifest must declare at least one real attachment")
     if len(rows) > 100:
         raise ChatSourceError("Too many chat attachments; use a grouped source archive")
