@@ -100,3 +100,37 @@ def audit_release(pdf_path, *, source_files=(), expected_sha256=None,
     if not owner_approval:
         findings.append("OWNER_ABC_FINAL_APPROVAL_NOT_RECEIVED")
     return result
+
+
+def main(argv=None):
+    """CLI for Codex cloud tasks. Write real review JSON; block false release."""
+    import argparse
+    import json
+    parser=argparse.ArgumentParser(description="ABC source-fidelity review gate (not an automatic approval)")
+    parser.add_argument("pdf",type=Path)
+    parser.add_argument("--source-file",type=Path,action="append",default=[])
+    parser.add_argument("--compliance",type=Path)
+    parser.add_argument("--view-reviews",type=Path)
+    parser.add_argument("--feature-reviews",type=Path)
+    parser.add_argument("--artwork-lock-verified",action="store_true")
+    parser.add_argument("--output",type=Path,required=True)
+    args=parser.parse_args(argv)
+    def read_if(path,default=None):
+        return json.loads(path.read_text(encoding="utf-8")) if path else default
+    report=audit_release(
+        args.pdf,source_files=args.source_file,
+        compliance=read_if(args.compliance),
+        view_reviews=read_if(args.view_reviews),
+        feature_reviews=read_if(args.feature_reviews),
+        artwork_lock_verified=args.artwork_lock_verified,
+        owner_approval=False,
+    )
+    args.output.parent.mkdir(parents=True,exist_ok=True)
+    args.output.write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\\n",encoding="utf-8")
+    print(json.dumps({"release":report["release"],"production_ready":report["production_ready"],
+                      "issues":report["issues"],"report":str(args.output)},ensure_ascii=False,indent=2))
+    return 0 if not report["issues"] else 2
+
+
+if __name__=="__main__":
+    raise SystemExit(main())
