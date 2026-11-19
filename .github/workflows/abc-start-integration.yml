@@ -1,0 +1,37 @@
+name: ABC START — One-Command Intake Integration
+on:
+  push:
+    branches: [feat/abc-start-single-command-20261119]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  integration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install PDF, slide and test dependencies
+        run: python -m pip install 'PyMuPDF>=1.23,<2' 'Pillow>=10' 'reportlab>=4' 'jsonschema>=4.20' 'python-pptx>=1' 'pytest>=8'
+      - name: Compile engine and tests
+        run: python -m compileall -q engine bridge tests
+      - name: Preserve original ABC protocol and existing Canva selection queue
+        run: python -m pytest -q tests/test_universal_abc_start.py tests/test_abc_readiness.py tests/test_canva_bridge.py
+      - name: Test ABC START on actual 5-page PDF, photos and PPTX
+        run: python -m pytest -q tests/test_abc_source_handoff.py tests/test_abc_start_entry.py
+      - name: Produce real demonstration A3 PDF with fixed input only
+        run: |
+          python -m engine.abc_start --source references/fixed/ABC_ARCHIVE_INPUT_5PAGE_REFERENCE.pdf --output /tmp/abc-start-validated
+          mkdir -p sample
+          cp /tmp/abc-start-validated/ABC_Source_Review_NOT_APPROVED.pdf sample/
+          cp /tmp/abc-start-validated/ABC_Source_Review_NOT_APPROVED.zip sample/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ABC-START-Source-Review-Not-Final
+          path: sample/
+          retention-days: 7
