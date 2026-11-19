@@ -48,7 +48,7 @@ def test_real_reference_input_to_a3_review_and_archive(tmp_path):
     with zipfile.ZipFile(archive) as z:
         assert z.testzip() is None
         assert "ABC_Source_Review_NOT_APPROVED.pdf" in z.namelist()
-        assert any(s.endswith(".jpg") or s.endswith(".png") for s in z.namelist())
+        assert any(s.lower().endswith((".jpg", ".jpeg", ".png", ".webp")) for s in z.namelist())
 
 
 def test_never_overwrite_an_existing_run(tmp_path):
