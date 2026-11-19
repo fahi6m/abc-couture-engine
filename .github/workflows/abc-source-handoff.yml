@@ -1,0 +1,45 @@
+name: ABC Existing Engine — Source Handoff Regression
+
+on:
+  push:
+    branches: [fix/abc-reference-to-dossier-20261119]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  handoff:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install approved offline dependencies
+        run: python -m pip install PyMuPDF Pillow reportlab jsonschema pytest
+      - name: Compile existing and additive modules
+        run: python -m compileall -q engine bridge tests
+      - name: Verify original protocol source and permanent intake contract
+        run: python -m pytest -q tests/test_universal_abc_start.py
+      - name: Verify selected Canva queue and ABC readiness remain intact
+        run: python -m pytest -q tests/test_abc_readiness.py tests/test_canva_bridge.py
+      - name: Verify real 5-page input produces source-backed A3 review, not false approval
+        run: python -m pytest -q tests/test_abc_source_handoff.py
+      - name: Produce actual inspectable review PDF and archive as workflow artifacts
+        run: |
+          python -m engine.abc_source_handoff \
+            --source references/fixed/ABC_ARCHIVE_INPUT_5PAGE_REFERENCE.pdf \
+            --output /tmp/abc-review-delivery
+          mkdir -p sample_review
+          cp /tmp/abc-review-delivery/ABC_Source_Review_NOT_APPROVED.pdf sample_review/
+          cp /tmp/abc-review-delivery/ABC_Source_Review_NOT_APPROVED.zip sample_review/
+          cp /tmp/abc-review-delivery/ABC_Source_QC.json sample_review/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: abc-fixed-reference-review-not-approved
+          path: sample_review/
+          retention-days: 7
