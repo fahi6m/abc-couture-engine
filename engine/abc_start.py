@@ -26,6 +26,7 @@ from PIL import Image
 
 from .abc_source_handoff import PROTOCOL_SHA, digest, make_pdf, run as run_source_pdf
 from .abc_chat_handoff import resolve_attachment_manifest, ChatSourceError
+from .abc_visual_reference import validate_corpus, VisualReferenceError
 
 ROOT = Path(__file__).resolve().parents[1]
 FORMATS = {".pdf", ".pptx", ".png", ".jpg", ".jpeg", ".webp"}
@@ -300,6 +301,9 @@ def run(source: str | Path | None, output: str | Path, *,
     protocol = ROOT / "protocol/source/ABC_Protocol_original.pdf"
     if not protocol.is_file() or digest(protocol) != PROTOCOL_SHA:
         raise InputError("Unchanged authoritative Italian ABC Protocol missing or altered")
+    # One immutable reference library for all new products, never the product source.
+    # Guard against missing/corrupt visual examples before any new output is created.
+    validate_corpus(ROOT)
     if src.is_file() and src.suffix.lower() == ".pdf":
         report = run_source_pdf(src, out, root=ROOT)
         manifest_path = out / "evidence/SOURCE_EVIDENCE_MANIFEST.json"

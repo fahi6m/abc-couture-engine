@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "reference_id": "ABC_AP_10_PRODUCT_VISUAL_CORPUS_V1",
+  "scope": "Visual design reference and source/tech evidence examples only; not current product source or production approval.",
+  "authorities": {
+    "content": "The actual newly attached garment PDF/PPTX/photos or authenticated export only.",
+    "protocol": "protocol/source/ABC_Protocol_original.pdf",
+    "illustration_style": "config/artwork_locks.json and the first approved four-view black-dress plate",
+    "visual_reference": "This 53-page ABC AP reference corpus; exemplar boards distinguish from partial examples."
+  },
+  "full_corpus": {
+    "pages": 53,
+    "format": "ISO A3 landscape",
+    "page_dimensions_pt": [
+      1190.55,
+      841.89
+    ],
+    "parts": [
+      {
+        "path": "references/approved/ABC_AP_10_Product_Visual_Part_01_Pages_01-28.pdf",
+        "pages": 28,
+        "sha256": "a575889c84dd376f76861cd42e806e9d267e5cbb918129502d011d083f01484f"
+      },
+      {
+        "path": "references/approved/ABC_AP_10_Product_Visual_Part_02_Pages_29-53.pdf",
+        "pages": 25,
+        "sha256": "5714805e7ee93d28c0820ea00e46118be57e34d10192b3ef622478f89717772a"
+      }
+    ]
+  },
+  "user_supplied_six_page_pdf": {
+    "filename": "ABC_Agent_Provocateur_10_Products_PARTIAL(1).pdf",
+    "sha256": "0f9c56d62a5f83cfb6b28271c576b251df9cb8ba9f06d337ad4f12d81d37ec39",
+    "pages": 6,
+    "format": "A4 landscape",
+    "page_dimensions_pt": [
+      841.89,
+      595.28
+    ],
+    "content": "ABC-AP-01 Coeur de Creme / Claramae Balconette Bra, six-page exemplar.",
+    "repository_equivalent_visual_content": "The first six A3 pages of the approved 53-page corpus. NOT the same file bytes or physical page size; do not claim an exact-byte copy of the user-uploaded A4 PDF was committed.",
+    "role": "Preferred detailed visual reference; permanent use of in-repo A3 counterpart."
+  },
+  "looks": [
+    {
+      "id": "ABC-AP-01",
+      "title": "Coeur de Creme",
+      "product": "Claramae Balconette Bra",
+      "pages": [
+        1,
+        6
+      ],
+      "reference_state": "FULL_EXEMPLAR",
+      "page_roles": [
+        "four_view_couture",
+        "design_materials_flats",
+        "workmanship_detail",
+        "pattern_assembly",
+        "atelier_register",
+        "original_photographs"
+      ],
+      "notes": "Best exemplar. Full four figure board, garment front/back, component breakdown, close-ups, unscaled cutting pieces, verification register, 5 original photographs."
+    },
+    {
+      "id": "ABC-AP-02",
+      "title": "Coeur Ouvert",
+      "product": "Claramae Ouvert",
+      "pages": [
+        7,
+        11
+      ],
+      "reference_state": "PARTIAL",
+      "notes": "PARTIAL GENERATED SET explicitly printed; cannot serve as evidence of complete illustration and technical work."
+    },
+    {
+      "id": "ABC-AP-03",
+      "title": "Rubans de Creme",
+      "product": "Claramae Suspender",
+      "pages": [
+        12,
+        17
+      ],
+      "reference_state": "FULL_APPEARING_EXEMPLAR",
+      "notes": "Six-page technical/visual sequence; verify garment fidelity before reuse."
+    },
+    {
+      "id": "ABC-AP-04",
+      "title": "Coeur Leger",
+      "product": "Claramae Thong",
+      "pages": [
+        18,
+        22
+      ],
+      "reference_state": "PARTIAL",
+      "notes": "Explicit PARTIAL GENERATED SET; some views present but not proof all boards."
+    },
+    {
+      "id": "ABC-AP-05",
+      "title": "Crinoline Ivoire",
+      "product": "Claramae Mini Skirt",
+      "pages": [
+        23,
+        28
+      ],
+      "reference_state": "FULL_APPEARING_EXEMPLAR",
+      "notes": "Six-page complete-looking garment sequence; check fidelity manually."
+    },
+    {
+      "id": "ABC-AP-06",
+      "title": "Dentelle Nocturne",
+      "product": "Delphina High Neck Bra",
+      "pages": [
+        29,
+        33
+      ],
+      "reference_state": "PARTIAL",
+      "notes": "UNAVAILABLE GENERATED SHEETS; reference images and some technical material only."
+    },
+    {
+      "id": "ABC-AP-07",
+      "title": "Corolle Noire",
+      "product": "Delphina Ouvert",
+      "pages": [
+        34,
+        38
+      ],
+      "reference_state": "PARTIAL",
+      "notes": "UNAVAILABLE GENERATED SHEETS; do not treat as finished exemplar."
+    },
+    {
+      "id": "ABC-AP-08",
+      "title": "Liens de Minuit",
+      "product": "Delphina Suspender",
+      "pages": [
+        39,
+        43
+      ],
+      "reference_state": "PARTIAL",
+      "notes": "Includes proposed unscaled cutting relationships on global page 41, still explicitly incomplete."
+    },
+    {
+      "id": "ABC-AP-09",
+      "title": "Fleur Nocturne",
+      "product": "Delphina Thong",
+      "pages": [
+        44,
+        48
+      ],
+      "reference_state": "PARTIAL",
+      "notes": "UNAVAILABLE GENERATED SHEETS; original source images can teach placement but not complete output."
+    },
+    {
+      "id": "ABC-AP-10",
+      "title": "Ruff de Minuit",
+      "product": "Mindie High Neck Bra and Choker",
+      "pages": [
+        49,
+        53
+      ],
+      "reference_state": "PARTIAL",
+      "notes": "UNAVAILABLE GENERATED SHEETS; not a release example."
+    }
+  ],
+  "six_page_exemplar_layout": [
+    {
+      "page": 1,
+      "role": "four_view_couture",
+      "details": "One premium white landscape board with exactly four full-length adult same-model illustrations, front / true side profile / three-quarter / back, same scale; source-faithful garment, visible footwear; captions."
+    },
+    {
+      "page": 2,
+      "role": "design_materials_flats",
+      "details": "Large separately drawn garment front/back technical views; component breakdown; enlarged decorative/material studies; fabric-trim-colour register and added-styling separation; original source image small and labelled."
+    },
+    {
+      "page": 3,
+      "role": "workmanship_detail",
+      "details": "Garment front/back workmanship drawings and large technical callouts: lace motif, bows, adjustable hardware, underwire/seam section, hook-eye closure, fabric swatches; diagrams labelled observed/proposed."
+    },
+    {
+      "page": 4,
+      "role": "pattern_assembly",
+      "details": "Numbered two-dimensional cut-piece shapes (not the garment silhouette alone), cut/stitched line, notches, stretch/grain, assembly stages, layer sections, POM TBC table and fit/QC checklist; unscaled proposed."
+    },
+    {
+      "page": 5,
+      "role": "atelier_register",
+      "details": "Materials and colour verification, source evidence versus inference, construction verification checkpoints and TBC fields; never invent fibre percentages/Pantone."
+    },
+    {
+      "page": 6,
+      "role": "original_photographs",
+      "details": "All five unchanged Claramae original product/model images with accurate labels, aspect ratios, no generated-image substitution."
+    }
+  ],
+  "dioni_repair_controls": {
+    "product": "Dioni Plunge Underwired Bra",
+    "sku": "APM0328340340",
+    "colour": "Petrol",
+    "existing_review": "First two pages conditionally retained as user says 'kind of good'; pages 3+ must be rebuilt from source evidence and reference structure, not re-skinned generic technical filler.",
+    "source_photos": "Get actual image bytes and hash-verify six product images from the user-designated Dioni source; source URLs/Canva media IDs alone are not download proof.",
+    "do_not_copy": "Claramae bra, thong, styling, garment identity, decoration, designs or drawings into Dioni. Use examples solely for editorial layout/technical depth.",
+    "style_note": "No beige mini-skirt or extra garment interpreted as an original Dioni item; optional covering/styling explicitly ADDED STYLING and physically separate.",
+    "owner_review": "No automatic APPROVED: illustration visual fidelity and technically unsupported cuts must be reviewed."
+  },
+  "structural_minimum": {
+    "orientation": "A3 landscape; image capture reference A4 derivative remains an example, not output page-size authority",
+    "mandatory_protocol_sections": 18,
+    "views": [
+      "FRONT",
+      "TRUE SIDE / PROFILE",
+      "THREE-QUARTER",
+      "BACK"
+    ],
+    "required_evidence_states": [
+      "OBSERVED",
+      "INFERRED / TBC",
+      "PROPOSED / TBC",
+      "UNSEEN / TBC",
+      "LAB MUST CONFIRM"
+    ],
+    "required_boards": [
+      "photo_cover",
+      "four_view_couture",
+      "technical_flats_patterns_materials",
+      "construction_details",
+      "original_photographs"
+    ],
+    "extra_registers": [
+      "fabric_trim_colour",
+      "atelier_verification",
+      "points_of_measure",
+      "assembly_steps",
+      "source_image_manifest",
+      "18_section_qc"
+    ],
+    "anti_filler": "No generic tables, black boxes, clipped words, ungrounded material statistics or faux editable pattern annotations. An inability to draw is a BLOCKED ARTWORK stage."
+  }
+}
