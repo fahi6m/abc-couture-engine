@@ -25,6 +25,7 @@ import fitz
 from PIL import Image
 
 from .abc_source_handoff import PROTOCOL_SHA, digest, make_pdf, run as run_source_pdf
+from .abc_chat_handoff import resolve_attachment_manifest, ChatSourceError
 
 ROOT = Path(__file__).resolve().parents[1]
 FORMATS = {".pdf", ".pptx", ".png", ".jpg", ".jpeg", ".webp"}
@@ -265,8 +266,13 @@ def _existing_selection(selection: str) -> dict:
 
 
 def run(source: str | Path | None, output: str | Path, *,
-        selection_id: str | None = None, input_dir: Path | None = None) -> dict:
+        selection_id: str | None = None, input_dir: Path | None = None,
+        attachment_manifest: Path | None = None) -> dict:
     entry = _existing_selection(selection_id) if selection_id else None
+    if attachment_manifest is not None:
+        if source is not None:
+            raise InputError("Specify either --source or --attachment-manifest, not both")
+        source = resolve_attachment_manifest(attachment_manifest)
     if source is None:
         try:
             source = find_source(input_dir=input_dir)
@@ -383,14 +389,17 @@ def main() -> int:
     p = argparse.ArgumentParser(description="ABC START: source PDF/PPTX or photos -> A3 source-backed review.")
     p.add_argument("--source", type=Path, default=None, help="Attached source file or image folder")
     p.add_argument("--input-dir", type=Path, default=None, help="Find source automatically here")
+    p.add_argument("--attachment-manifest", type=Path, default=None,
+                   help="JSON list of real accessible chat attachment files; verify hashes first")
     p.add_argument("--selection-id", default=None, help="Known persistent Canva selection")
     p.add_argument("--output", type=Path, default=Path("outputs/abc-start"))
     a = p.parse_args()
     try:
-        result = run(a.source, a.output, selection_id=a.selection_id, input_dir=a.input_dir)
+        result = run(a.source, a.output, selection_id=a.selection_id,
+                     input_dir=a.input_dir, attachment_manifest=a.attachment_manifest)
         print(json.dumps(result, indent=2))
         return 2 if result["status"].startswith("BLOCKED") else 0
-    except (InputError, FileExistsError, ValueError, OSError, zipfile.BadZipFile) as exc:
+    except (InputError, ChatSourceError, FileExistsError, ValueError, OSError, zipfile.BadZipFile) as exc:
         print(json.dumps({"status": "BLOCKED", "reason": str(exc)}, ensure_ascii=False))
         return 2
 
