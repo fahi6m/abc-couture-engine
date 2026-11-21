@@ -69,8 +69,14 @@ def _check_svg(path: Path) -> fitz.Document:
         raise DossierAssemblyError("External/entity SVG definitions prohibited")
     # PyMuPDF renders source SVG vectors as a PDF page without raster flattening.
     try:
-        doc = fitz.open(stream=raw, filetype="svg")
+        svg = fitz.open(stream=raw, filetype="svg")
+        try:
+            # show_pdf_page requires an actual PDF. Preserve SVG paths as vectors.
+            doc = fitz.open(stream=svg.convert_to_pdf(), filetype="pdf")
+        finally:
+            svg.close()
         if len(doc) != 1:
+            doc.close()
             raise DossierAssemblyError("Each SVG pattern must contain one canvas")
     except Exception as exc:
         raise DossierAssemblyError("SVG conversion failed: " + path.name) from exc
