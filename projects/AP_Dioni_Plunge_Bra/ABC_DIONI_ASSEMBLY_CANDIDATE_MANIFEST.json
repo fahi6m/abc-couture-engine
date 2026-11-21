@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "release_state": "CANDIDATE_REVIEW",
+  "look_id": "ABC-AP-DIONI-01",
+  "product": {
+    "brand": "Agent Provocateur",
+    "name": "Dioni Plunge Underwired Bra",
+    "sku": "APM0328340340",
+    "colour": "Petrol",
+    "year": 2026
+  },
+  "structural_reference_sha256": "0f9c56d62a5f83cfb6b28271c576b251df9cb8ba9f06d337ad4f12d81d37ec39",
+  "protocol_sha256": "ecfa09248b1a90356d8e48c1c1e93df8cfd6ea2bff700806e98663c4af28d9f4",
+  "four_view": "repair_v2/baseline/Dioni_Four_View_Couture_Illustration_Study.png",
+  "technical_flats": "repair_v2/artwork/DIONI_front_back_technical_candidate.png",
+  "workmanship": "repair_v2/artwork/DIONI_construction_studies_candidate.png",
+  "patterns": [
+    "repair_v2/patterns/P01.svg",
+    "repair_v2/patterns/P02.svg",
+    "repair_v2/patterns/P03.svg",
+    "repair_v2/patterns/P04.svg",
+    "repair_v2/patterns/P05.svg",
+    "repair_v2/patterns/P06.svg",
+    "repair_v2/patterns/P07.svg"
+  ],
+  "materials_register": "repair_v2/fabric_trim_colour_register_v2.json",
+  "product_specification": "repair_v2/product_specification_chart_v2.json",
+  "source_images": [
+    {
+      "path": "repair_v1/source_originals/apm0328340340_ecom_01.jpg",
+      "sha256": "49a5d8c3567d0a9b070513347880f8ff9bc4b943602ab3435b9c2ba729332482"
+    },
+    {
+      "path": "repair_v1/source_originals/apm0267340340_hero_02_1.jpg",
+      "sha256": "b2d7d4554eb537b4fd4410b567f24330baecb1bb7dbf806d540f62aee7ce45e7"
+    },
+    {
+      "path": "repair_v1/source_originals/apm0328340340_ecom_02.jpg",
+      "sha256": "6860735fe3d1f760e29d9d1619f0824983bc467af490bdd214a34ba98788873a"
+    },
+    {
+      "path": "repair_v1/source_originals/apm0328340340_ecom_03.jpg",
+      "sha256": "63373d78b34fea31d26ea8b93e6374c298f9eb6ba1b945d724447beccda98007"
+    },
+    {
+      "path": "repair_v1/source_originals/apm0328340340_flatshot_front.png",
+      "sha256": "6c10b645c321a6fe9bdda5f00f65f7c264bdb67502f01517fd6543e240bd64e2"
+    },
+    {
+      "path": "repair_v1/source_originals/apm0328340340_flatshot_back.png",
+      "sha256": "76c99a4debc674b681c19c67a41c9154f8c8f06209405e7f2ed6bccb912e8007"
+    }
+  ],
+  "artwork_provenance": {
+    "four_view": "REUSED_EXISTING_DIONI_STUDY_NOT_NEWLY_GENERATED",
+    "technical_flats": "DIONI_CANDIDATE_REQUIRES_SOURCE_FIDELITY_REVIEW",
+    "workmanship": "DIONI_CANDIDATE_UNVERIFIED_HIDDEN_GEOMETRY"
+  },
+  "visual_fidelity_review": "PENDING_OWNER_AND_ATELIER",
+  "existing_18_section_audit": "repair_v2/ABC_18_SECTION_COMPLIANCE_v2.json"
+}
