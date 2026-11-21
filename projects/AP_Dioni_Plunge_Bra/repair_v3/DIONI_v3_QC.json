@@ -1,0 +1,15 @@
+{
+  "state": "REVIEW_NOT_APPROVED",
+  "pages": 12,
+  "first_two_pages": "preserved from recovered 10-page baseline via v2",
+  "new_assembly_page": 7,
+  "assembly_status": "PROPOSED / TBC",
+  "pom_values": "all TBC",
+  "original_photos": 6,
+  "source": "official gallery originals preserved in v2 and ZIP",
+  "blockers": [
+    "Generated motif and construction fidelity require owner/atelier review",
+    "Concept patterns and assembly not validated by physical sample",
+    "Original four-view study needs owner fidelity approval"
+  ]
+}
