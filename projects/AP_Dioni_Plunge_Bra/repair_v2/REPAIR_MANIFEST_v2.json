@@ -1,0 +1,17 @@
+{
+  "baseline_sha256": "6aa2665a713bdda52df8256caaf5009b9af1a02ce37fdf2c4aca698d99a95ea7",
+  "reference_status": "53-page approved corpus hashes validated",
+  "source_photo_count": 6,
+  "source_image_sha256": {
+    "apm0328340340_ecom_01.jpg": "49a5d8c3567d0a9b070513347880f8ff9bc4b943602ab3435b9c2ba729332482",
+    "apm0267340340_hero_02_1.jpg": "b2d7d4554eb537b4fd4410b567f24330baecb1bb7dbf806d540f62aee7ce45e7",
+    "apm0328340340_ecom_02.jpg": "6860735fe3d1f760e29d9d1619f0824983bc467af490bdd214a34ba98788873a",
+    "apm0328340340_ecom_03.jpg": "63373d78b34fea31d26ea8b93e6374c298f9eb6ba1b945d724447beccda98007",
+    "apm0328340340_flatshot_front.png": "6c10b645c321a6fe9bdda5f00f65f7c264bdb67502f01517fd6543e240bd64e2",
+    "apm0328340340_flatshot_back.png": "76c99a4debc674b681c19c67a41c9154f8c8f06209405e7f2ed6bccb912e8007"
+  },
+  "artwork_new_views": 0,
+  "artwork_reused_views": 4,
+  "pdf_sha256": "1fb8abe29a37defba7b73211b71c1f3f82cda7e5ade92620021c6ac27516fecf",
+  "release_state": "REVIEW_NOT_APPROVED"
+}

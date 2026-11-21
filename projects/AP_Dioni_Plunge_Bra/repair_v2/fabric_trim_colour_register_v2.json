@@ -1,0 +1,102 @@
+{
+  "title": "FABRIC, TRIM & COLOUR REGISTER",
+  "status": "OFFICIAL GALLERY BYTES VERIFIED; composition, Pantone and physical properties TBC",
+  "rows": [
+    {
+      "code": "F01",
+      "name_or_type": "Cup ground textile, type TBC",
+      "component_and_position": "Cup lower surface",
+      "structure_texture_finish_transparency": "Teal; structure and stretch TBC",
+      "fibre_composition": "COMPOSITION TBC \u2014 LAB / SUPPLIER TO CONFIRM",
+      "colour_and_visual_swatch": "Deep teal / #087B9C approximate \u2014 PHYSICAL SWATCH TBC",
+      "pantone": "PANTONE TBC",
+      "weight_width_stretch_recovery_thickness_repeat": "TBC",
+      "evidence_source": "Product front visual",
+      "verification_status": "OBSERVED VISUAL / TBC"
+    },
+    {
+      "code": "E01",
+      "name_or_type": "Swiss laser-cut embroidery",
+      "component_and_position": "Cup upper/openwork",
+      "structure_texture_finish_transparency": "Floral openwork; motif repeat TBC",
+      "fibre_composition": "COMPOSITION TBC \u2014 LAB / SUPPLIER TO CONFIRM",
+      "colour_and_visual_swatch": "Deep teal / #087B9C approximate \u2014 PHYSICAL SWATCH TBC",
+      "pantone": "PANTONE TBC",
+      "weight_width_stretch_recovery_thickness_repeat": "TBC",
+      "evidence_source": "Slide description; product front",
+      "verification_status": "DOCUMENTED"
+    },
+    {
+      "code": "T01",
+      "name_or_type": "Woven cup strapping",
+      "component_and_position": "Horizontal bands across both cups",
+      "structure_texture_finish_transparency": "Woven bands; material and width TBC",
+      "fibre_composition": "COMPOSITION TBC \u2014 LAB / SUPPLIER TO CONFIRM",
+      "colour_and_visual_swatch": "Deep teal / #087B9C approximate \u2014 PHYSICAL SWATCH TBC",
+      "pantone": "PANTONE TBC",
+      "weight_width_stretch_recovery_thickness_repeat": "TBC",
+      "evidence_source": "Slide description; product front",
+      "verification_status": "DOCUMENTED"
+    },
+    {
+      "code": "T02",
+      "name_or_type": "Satin bows",
+      "component_and_position": "Apex / strap attachment",
+      "structure_texture_finish_transparency": "Small bows; fibre TBC",
+      "fibre_composition": "COMPOSITION TBC \u2014 LAB / SUPPLIER TO CONFIRM",
+      "colour_and_visual_swatch": "Deep teal / #087B9C approximate \u2014 PHYSICAL SWATCH TBC",
+      "pantone": "PANTONE TBC",
+      "weight_width_stretch_recovery_thickness_repeat": "TBC",
+      "evidence_source": "Slide description; product front",
+      "verification_status": "DOCUMENTED"
+    },
+    {
+      "code": "T03",
+      "name_or_type": "Preciosa crystal droplet",
+      "component_and_position": "Centre front",
+      "structure_texture_finish_transparency": "Small hanging crystal; size/attachment TBC",
+      "fibre_composition": "COMPOSITION TBC \u2014 LAB / SUPPLIER TO CONFIRM",
+      "colour_and_visual_swatch": "Deep teal / #087B9C approximate \u2014 PHYSICAL SWATCH TBC",
+      "pantone": "PANTONE TBC",
+      "weight_width_stretch_recovery_thickness_repeat": "TBC",
+      "evidence_source": "Slide description; product front",
+      "verification_status": "DOCUMENTED brand; specification TBC"
+    },
+    {
+      "code": "T04",
+      "name_or_type": "Shoulder strap and adjuster",
+      "component_and_position": "Left/right shoulder",
+      "structure_texture_finish_transparency": "Narrow teal adjustable straps; metal composition TBC",
+      "fibre_composition": "COMPOSITION TBC \u2014 LAB / SUPPLIER TO CONFIRM",
+      "colour_and_visual_swatch": "Deep teal / #087B9C approximate \u2014 PHYSICAL SWATCH TBC",
+      "pantone": "PANTONE TBC",
+      "weight_width_stretch_recovery_thickness_repeat": "TBC",
+      "evidence_source": "Product front/back visual",
+      "verification_status": "OBSERVED / TBC"
+    },
+    {
+      "code": "T05",
+      "name_or_type": "Underwire/channel",
+      "component_and_position": "Lower cup curve",
+      "structure_texture_finish_transparency": "Wire/core/cover dimensions TBC",
+      "fibre_composition": "COMPOSITION TBC \u2014 LAB / SUPPLIER TO CONFIRM",
+      "colour_and_visual_swatch": "Deep teal / #087B9C approximate \u2014 PHYSICAL SWATCH TBC",
+      "pantone": "PANTONE TBC",
+      "weight_width_stretch_recovery_thickness_repeat": "TBC",
+      "evidence_source": "Product name and visible wire curve",
+      "verification_status": "DOCUMENTED wire; construction TBC"
+    },
+    {
+      "code": "T06",
+      "name_or_type": "Rear hook-and-eye fastening",
+      "component_and_position": "Centre back",
+      "structure_texture_finish_transparency": "Fastener visible; hook count TBC",
+      "fibre_composition": "COMPOSITION TBC \u2014 LAB / SUPPLIER TO CONFIRM",
+      "colour_and_visual_swatch": "Deep teal / #087B9C approximate \u2014 PHYSICAL SWATCH TBC",
+      "pantone": "PANTONE TBC",
+      "weight_width_stretch_recovery_thickness_repeat": "TBC",
+      "evidence_source": "Product back visual",
+      "verification_status": "OBSERVED / TBC"
+    }
+  ]
+}

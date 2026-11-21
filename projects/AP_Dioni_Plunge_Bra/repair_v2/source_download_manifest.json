@@ -1,0 +1,110 @@
+[
+  {
+    "file": "projects/AP_Dioni_Plunge_Bra/repair_v1/source_originals/apm0328340340_ecom_01.jpg",
+    "url": "https://www.agentprovocateur.com/static/media/catalog/product/a/p/apm0328340340_ecom_01.jpg",
+    "http_status": 200,
+    "bytes": 301118,
+    "sha256": "49a5d8c3567d0a9b070513347880f8ff9bc4b943602ab3435b9c2ba729332482",
+    "dimensions_px": [
+      1440,
+      1800
+    ],
+    "format": "JPEG",
+    "identity": "Dioni official URL; visual check pending",
+    "source_identity": "Official Agent Provocateur gallery URL recorded in stored Dioni repair prompt; visually compared with user Dioni slide",
+    "garment_correspondence": "PASS \u2014 petrol Dioni bra visible; garment-only flatshot for last two",
+    "visual_quality": "PASS \u2014 clean model photograph",
+    "role": "model front crop",
+    "sha256_verified_after_download": true
+  },
+  {
+    "file": "projects/AP_Dioni_Plunge_Bra/repair_v1/source_originals/apm0267340340_hero_02_1.jpg",
+    "url": "https://www.agentprovocateur.com/static/media/catalog/product/a/p/apm0267340340_hero_02_1.jpg",
+    "http_status": 200,
+    "bytes": 509501,
+    "sha256": "b2d7d4554eb537b4fd4410b567f24330baecb1bb7dbf806d540f62aee7ce45e7",
+    "dimensions_px": [
+      1440,
+      1800
+    ],
+    "format": "JPEG",
+    "identity": "Dioni official URL; visual check pending",
+    "source_identity": "Official Agent Provocateur gallery URL recorded in stored Dioni repair prompt; visually compared with user Dioni slide",
+    "garment_correspondence": "PASS \u2014 petrol Dioni bra visible; garment-only flatshot for last two",
+    "visual_quality": "PASS \u2014 clean model photograph",
+    "role": "model styled set",
+    "sha256_verified_after_download": true
+  },
+  {
+    "file": "projects/AP_Dioni_Plunge_Bra/repair_v1/source_originals/apm0328340340_ecom_02.jpg",
+    "url": "https://www.agentprovocateur.com/static/media/catalog/product/a/p/apm0328340340_ecom_02.jpg",
+    "http_status": 200,
+    "bytes": 449706,
+    "sha256": "6860735fe3d1f760e29d9d1619f0824983bc467af490bdd214a34ba98788873a",
+    "dimensions_px": [
+      1440,
+      1800
+    ],
+    "format": "JPEG",
+    "identity": "Dioni official URL; visual check pending",
+    "source_identity": "Official Agent Provocateur gallery URL recorded in stored Dioni repair prompt; visually compared with user Dioni slide",
+    "garment_correspondence": "PASS \u2014 petrol Dioni bra visible; garment-only flatshot for last two",
+    "visual_quality": "PASS \u2014 clean model photograph",
+    "role": "model three-quarter",
+    "sha256_verified_after_download": true
+  },
+  {
+    "file": "projects/AP_Dioni_Plunge_Bra/repair_v1/source_originals/apm0328340340_ecom_03.jpg",
+    "url": "https://www.agentprovocateur.com/static/media/catalog/product/a/p/apm0328340340_ecom_03.jpg",
+    "http_status": 200,
+    "bytes": 444887,
+    "sha256": "63373d78b34fea31d26ea8b93e6374c298f9eb6ba1b945d724447beccda98007",
+    "dimensions_px": [
+      1440,
+      1800
+    ],
+    "format": "JPEG",
+    "identity": "Dioni official URL; visual check pending",
+    "source_identity": "Official Agent Provocateur gallery URL recorded in stored Dioni repair prompt; visually compared with user Dioni slide",
+    "garment_correspondence": "PASS \u2014 petrol Dioni bra visible; garment-only flatshot for last two",
+    "visual_quality": "PASS \u2014 clean model photograph",
+    "role": "model side",
+    "sha256_verified_after_download": true
+  },
+  {
+    "file": "projects/AP_Dioni_Plunge_Bra/repair_v1/source_originals/apm0328340340_flatshot_front.png",
+    "url": "https://www.agentprovocateur.com/static/media/catalog/product/a/p/apm0328340340_flatshot_front.png",
+    "http_status": 200,
+    "bytes": 1667622,
+    "sha256": "6c10b645c321a6fe9bdda5f00f65f7c264bdb67502f01517fd6543e240bd64e2",
+    "dimensions_px": [
+      1440,
+      1800
+    ],
+    "format": "PNG",
+    "identity": "Dioni official URL; visual check pending",
+    "source_identity": "Official Agent Provocateur gallery URL recorded in stored Dioni repair prompt; visually compared with user Dioni slide",
+    "garment_correspondence": "PASS \u2014 petrol Dioni bra visible; garment-only flatshot for last two",
+    "visual_quality": "PASS \u2014 displayed image visually clean; PNG transparency preserved",
+    "role": "product front flatshot",
+    "sha256_verified_after_download": true
+  },
+  {
+    "file": "projects/AP_Dioni_Plunge_Bra/repair_v1/source_originals/apm0328340340_flatshot_back.png",
+    "url": "https://www.agentprovocateur.com/static/media/catalog/product/a/p/apm0328340340_flatshot_back.png",
+    "http_status": 200,
+    "bytes": 1682792,
+    "sha256": "76c99a4debc674b681c19c67a41c9154f8c8f06209405e7f2ed6bccb912e8007",
+    "dimensions_px": [
+      1440,
+      1800
+    ],
+    "format": "PNG",
+    "identity": "Dioni official URL; visual check pending",
+    "source_identity": "Official Agent Provocateur gallery URL recorded in stored Dioni repair prompt; visually compared with user Dioni slide",
+    "garment_correspondence": "PASS \u2014 petrol Dioni bra visible; garment-only flatshot for last two",
+    "visual_quality": "PASS \u2014 displayed image visually clean; PNG transparency preserved",
+    "role": "product back flatshot",
+    "sha256_verified_after_download": true
+  }
+]

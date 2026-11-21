@@ -1,0 +1,148 @@
+{
+  "schema": "ABC_DIONI_PREPRODUCTION_ARTWORK_V1",
+  "product": {
+    "brand": "Agent Provocateur",
+    "name": "Dioni Plunge Underwired Bra",
+    "sku": "APM0328340340",
+    "colour": "Petrol",
+    "price_aed_archived": 1495,
+    "regular_price_aed_archived": 2990,
+    "url": "https://www.agentprovocateur.com/en-ae/apm0328340340-dioni-plunge-non-padded-bra-in-petrol-37345",
+    "canva_design_id": "DAHav7Hja-g",
+    "canva_original_slide": 116,
+    "canva_copy_id": "DAHbXH_3L0c",
+    "collected_at": "2026-11-12T23:19:46.620378+00:00"
+  },
+  "canvas_size": "A3 landscape 1190.55 x 841.89 pt",
+  "generated_artwork_file": "Dioni_Four_View_Couture_Illustration_Study.png",
+  "image_generation_provenance": "OpenAI ImageGen, newly generated 2026-11-19; not supplied original photo",
+  "image_generation_native_pixels": [
+    1536,
+    1024
+  ],
+  "existing_canva_original_gallery_media_ids": [
+    "MAHav6hN-Zg",
+    "MAHav3gDb8k",
+    "MAHavxzpVLU",
+    "MAHav0jz9UQ",
+    "MAHav0WHOp4",
+    "MAHav6o6dzQ"
+  ],
+  "source_metadata": [
+    {
+      "seq": "01",
+      "filename": "apm0328340340_ecom_01.jpg",
+      "sha256_asserted_in_canva_notes": "524a84e66a8fcfbd695a41057df645c4607ba9ebb8302bab25cff3e2e0ec6a20",
+      "canva_media_id": "MAHav6hN-Zg",
+      "original_binary_downloaded": false,
+      "dimensions_from_metadata": [
+        1440,
+        1800
+      ],
+      "gallery_url": "https://www.agentprovocateur.com/static/media/catalog/product/a/p/apm0328340340_ecom_01.jpg"
+    },
+    {
+      "seq": "02",
+      "filename": "apm0267340340_hero_02_1.jpg",
+      "sha256_asserted_in_canva_notes": "b2d7d4554eb537b4fd4410b567f24330baecb1bb7dbf806d540f62aee7ce45e7",
+      "canva_media_id": "MAHav3gDb8k",
+      "original_binary_downloaded": false,
+      "dimensions_from_metadata": [
+        1440,
+        1800
+      ],
+      "gallery_url": "https://www.agentprovocateur.com/static/media/catalog/product/a/p/apm0267340340_hero_02_1.jpg"
+    },
+    {
+      "seq": "03",
+      "filename": "apm0328340340_ecom_02.jpg",
+      "sha256_asserted_in_canva_notes": "6860735fe3d1f760e29d9d1619f0824983bc467af490bdd214a34ba98788873a",
+      "canva_media_id": "MAHavxzpVLU",
+      "original_binary_downloaded": false,
+      "dimensions_from_metadata": [
+        1440,
+        1800
+      ],
+      "gallery_url": "https://www.agentprovocateur.com/static/media/catalog/product/a/p/apm0328340340_ecom_02.jpg"
+    },
+    {
+      "seq": "04",
+      "filename": "apm0328340340_ecom_03.jpg",
+      "sha256_asserted_in_canva_notes": "63373d78b34fea31d26ea8b93e6374c298f9eb6ba1b945d724447beccda98007",
+      "canva_media_id": "MAHav0jz9UQ",
+      "original_binary_downloaded": false,
+      "dimensions_from_metadata": [
+        1440,
+        1800
+      ],
+      "gallery_url": "https://www.agentprovocateur.com/static/media/catalog/product/a/p/apm0328340340_ecom_03.jpg"
+    },
+    {
+      "seq": "05",
+      "filename": "apm0328340340_flatshot_front.png",
+      "sha256_asserted_in_canva_notes": "6c10b645c321a6fe9bdda5f00f65f7c264bdb67502f01517fd6543e240bd64e2",
+      "canva_media_id": "MAHav0WHOp4",
+      "original_binary_downloaded": false,
+      "dimensions_from_metadata": [
+        1440,
+        1800
+      ],
+      "gallery_url": "https://www.agentprovocateur.com/static/media/catalog/product/a/p/apm0328340340_flatshot_front.png"
+    },
+    {
+      "seq": "06",
+      "filename": "apm0328340340_flatshot_back.png",
+      "sha256_asserted_in_canva_notes": "76c99a4debc674b681c19c67a41c9154f8c8f06209405e7f2ed6bccb912e8007",
+      "canva_media_id": "MAHav6o6dzQ",
+      "original_binary_downloaded": false,
+      "dimensions_from_metadata": [
+        1440,
+        1800
+      ],
+      "gallery_url": "https://www.agentprovocateur.com/static/media/catalog/product/a/p/apm0328340340_flatshot_back.png"
+    }
+  ],
+  "materials": [
+    [
+      "E01",
+      "Embroidered shell base",
+      "100% Polyamide",
+      "Official product listing / Canva notes"
+    ],
+    [
+      "E02",
+      "Embroidery thread",
+      "100% Polyester",
+      "Official product listing / Canva notes"
+    ],
+    [
+      "F01",
+      "Woven shell",
+      "91% Silk / 9% Elastane",
+      "Official product listing / Canva notes"
+    ],
+    [
+      "L01",
+      "Lining",
+      "100% Polyamide",
+      "Official product listing / Canva notes"
+    ],
+    [
+      "T01",
+      "Elastic band",
+      "91% Polyamide / 9% Elastane",
+      "Official product listing / Canva notes"
+    ],
+    [
+      "H01",
+      "Adjusters / hook & eye / ornament",
+      "Composition & dimensions TBC",
+      "Visible styling, exact BOM not supplied"
+    ]
+  ],
+  "photographic_originals_included": false,
+  "fidelity_verified": false,
+  "final_release": "PREPRODUCTION REVIEW / NOT APPROVED",
+  "comments": "Original source media could not be fetched in this session. Generated illustration and editable concept technical boards supplied; unseen technical properties TBC.",
+  "official_product_page": "https://www.agentprovocateur.com/en-ae/apm0328340340-dioni-plunge-non-padded-bra-in-petrol-37345"
+}

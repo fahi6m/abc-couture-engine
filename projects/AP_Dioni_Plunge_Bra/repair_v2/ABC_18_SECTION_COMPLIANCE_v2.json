@@ -1,0 +1,110 @@
+[
+  {
+    "section": 1,
+    "title": "OBIETTIVO DEL PROTOCOLLO ABC",
+    "status": "PASS",
+    "evidence": "Structure/source files present"
+  },
+  {
+    "section": 2,
+    "title": "QUANTE PAGINE DEVI GENERARE",
+    "status": "PASS",
+    "evidence": "Structure/source files present"
+  },
+  {
+    "section": 3,
+    "title": "SEQUENZA DEL PDF",
+    "status": "PASS",
+    "evidence": "Structure/source files present"
+  },
+  {
+    "section": 4,
+    "title": "COPERTINA VISIVA OBBLIGATORIA",
+    "status": "PARTIAL",
+    "evidence": "See candidate boards and QC; owner/lab validation pending"
+  },
+  {
+    "section": 5,
+    "title": "TAVOLA 1 \u2014 ILLUSTRAZIONE COUTURE COMPLETA",
+    "status": "PARTIAL",
+    "evidence": "See candidate boards and QC; owner/lab validation pending"
+  },
+  {
+    "section": 6,
+    "title": "TAVOLA 2 \u2014 DISEGNI TECNICI, CARTAMODELLO E MATERIALI",
+    "status": "PARTIAL",
+    "evidence": "See candidate boards and QC; owner/lab validation pending"
+  },
+  {
+    "section": 7,
+    "title": "TAVOLA 3 \u2014 LAVORAZIONI, COSTRUZIONE E ACCESSORI",
+    "status": "PARTIAL",
+    "evidence": "See candidate boards and QC; owner/lab validation pending"
+  },
+  {
+    "section": 8,
+    "title": "TAVOLA 4 \u2014 IMMAGINI ORIGINALI E CONFRONTO",
+    "status": "PASS",
+    "evidence": "Structure/source files present"
+  },
+  {
+    "section": 9,
+    "title": "TAVOLE SUPPLEMENTARI",
+    "status": "PARTIAL",
+    "evidence": "See candidate boards and QC; owner/lab validation pending"
+  },
+  {
+    "section": 10,
+    "title": "FEDELT\u00c0 AL CAPO ORIGINALE",
+    "status": "BLOCKED",
+    "evidence": "See candidate boards and QC; owner/lab validation pending"
+  },
+  {
+    "section": 11,
+    "title": "MODELLA E STILE DEL DISEGNO",
+    "status": "BLOCKED",
+    "evidence": "See candidate boards and QC; owner/lab validation pending"
+  },
+  {
+    "section": 12,
+    "title": "TRASPARENZE E STRATI DI COPERTURA",
+    "status": "BLOCKED",
+    "evidence": "See candidate boards and QC; owner/lab validation pending"
+  },
+  {
+    "section": 13,
+    "title": "TESSUTI, PIZZI, RICAMI E STAMPE",
+    "status": "PARTIAL",
+    "evidence": "See candidate boards and QC; owner/lab validation pending"
+  },
+  {
+    "section": 14,
+    "title": "SCARPE E ACCESSORI",
+    "status": "PARTIAL",
+    "evidence": "See candidate boards and QC; owner/lab validation pending"
+  },
+  {
+    "section": 15,
+    "title": "REGISTRO TESSUTI, MATERIALI E COLORI",
+    "status": "PARTIAL",
+    "evidence": "See candidate boards and QC; owner/lab validation pending"
+  },
+  {
+    "section": 16,
+    "title": "COSTRUZIONE, MISURE E DATI DA CONFERMARE",
+    "status": "BLOCKED",
+    "evidence": "See candidate boards and QC; owner/lab validation pending"
+  },
+  {
+    "section": 17,
+    "title": "ALTISSIMA DEFINIZIONE E IMPAGINAZIONE",
+    "status": "PARTIAL",
+    "evidence": "See candidate boards and QC; owner/lab validation pending"
+  },
+  {
+    "section": 18,
+    "title": "CONTROLLO FINALE E CONSEGNA",
+    "status": "BLOCKED",
+    "evidence": "See candidate boards and QC; owner/lab validation pending"
+  }
+]

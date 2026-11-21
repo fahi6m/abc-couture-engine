@@ -1,0 +1,139 @@
+{
+  "title": "PRODUCT SPECIFICATION CHART",
+  "product_code": "ABC-AP-DIONI-01",
+  "rows": [
+    {
+      "field": "product_name",
+      "value": "Dioni Plunge Underwired Bra",
+      "status": "OBSERVED",
+      "evidence": "Main source slide heading"
+    },
+    {
+      "field": "product_sku",
+      "value": "APM0328340340",
+      "status": "OBSERVED",
+      "evidence": "Main source slide text"
+    },
+    {
+      "field": "current_displayed_price",
+      "value": "1495",
+      "status": "OBSERVED",
+      "evidence": "Main source slide heading"
+    },
+    {
+      "field": "original_listed_price",
+      "value": "2990",
+      "status": "DOCUMENTED SUPPLEMENT",
+      "evidence": "Same-SKU Canva archive page 116 text"
+    },
+    {
+      "field": "currency",
+      "value": "AED",
+      "status": "OBSERVED",
+      "evidence": "Main source slide heading"
+    },
+    {
+      "field": "brand",
+      "value": "Agent Provocateur",
+      "status": "DOCUMENTED SUPPLEMENT",
+      "evidence": "Same-SKU Canva archive page 116 text"
+    },
+    {
+      "field": "collection_year",
+      "value": "2026",
+      "status": "DOCUMENTED SUPPLEMENT",
+      "evidence": "Same-SKU Canva archive title and page 116"
+    },
+    {
+      "field": "abc_product_code",
+      "value": "ABC-AP-DIONI-01",
+      "status": "ASSIGNED",
+      "evidence": "ABC project"
+    },
+    {
+      "field": "garment_category",
+      "value": "Plunge underwired bra",
+      "status": "OBSERVED",
+      "evidence": "Main source slide"
+    },
+    {
+      "field": "colour",
+      "value": "Petrol; appearance deep teal / blue",
+      "status": "DOCUMENTED SUPPLEMENT + VISUAL",
+      "evidence": "Same-SKU Canva archive page 116; main slide images"
+    },
+    {
+      "field": "cup_shape",
+      "value": "Two plunging wired cups with low central bridge",
+      "status": "OBSERVED",
+      "evidence": "Product front view"
+    },
+    {
+      "field": "embroidery",
+      "value": "Swiss laser-cut embroidery",
+      "status": "DOCUMENTED",
+      "evidence": "Slide description"
+    },
+    {
+      "field": "cup_strapping",
+      "value": "Delicate woven strapping across the cups",
+      "status": "DOCUMENTED",
+      "evidence": "Slide description and product front"
+    },
+    {
+      "field": "trim",
+      "value": "Satin bows and Preciosa crystal droplet",
+      "status": "DOCUMENTED",
+      "evidence": "Slide description"
+    },
+    {
+      "field": "straps",
+      "value": "Two adjustable shoulder straps with metal hardware visible",
+      "status": "OBSERVED / TBC",
+      "evidence": "Product front/back views"
+    },
+    {
+      "field": "back",
+      "value": "Rear fastening visible; count and size TBC",
+      "status": "OBSERVED / TBC",
+      "evidence": "Product back view"
+    },
+    {
+      "field": "related_styling",
+      "value": "Matching Dioni set appears in model photos; separate products",
+      "status": "OBSERVED / DOCUMENTED",
+      "evidence": "Slide images and text"
+    },
+    {
+      "field": "fibre_composition",
+      "value": "COMPOSITION TBC \u2014 LAB / SUPPLIER TO CONFIRM",
+      "status": "LAB MUST CONFIRM",
+      "evidence": "No textile label"
+    },
+    {
+      "field": "size_measurements",
+      "value": "TBC",
+      "status": "LAB MUST CONFIRM",
+      "evidence": "No size specification"
+    },
+    {
+      "field": "original_photograph_count",
+      "value": "Six photographs visible: four model, product front and back",
+      "status": "OBSERVED IN CHAT",
+      "evidence": "Main source slide"
+    },
+    {
+      "field": "source_file_bytes",
+      "value": "Unavailable in cloud workspace",
+      "status": "BLOCKED",
+      "evidence": "Inline chat image has no accessible local path"
+    },
+    {
+      "field": "supplementary_archive",
+      "value": "Canva DAHav7Hja-g page 116, page ID PBTnsMPSxKF7wTkJ",
+      "status": "DOCUMENTED SUPPLEMENT",
+      "evidence": "Connected Canva read-only design text"
+    }
+  ],
+  "source_status": "Six actual official gallery image files SHA-256 verified; user slide remains product information authority"
+}

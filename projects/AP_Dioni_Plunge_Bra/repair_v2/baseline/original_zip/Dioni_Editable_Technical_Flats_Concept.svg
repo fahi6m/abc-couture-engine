@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="940" viewBox="0 0 1600 940">
+<defs>
+<pattern id="lace" width="42" height="40" patternUnits="userSpaceOnUse">
+<path d="M0 22Q10 6 21 22T42 22 M20 4C5 9 5 28 21 36C37 27 38 8 20 4Z" stroke="#207e87" stroke-width="1.8" fill="none" opacity=".58"/><circle cx="21" cy="21" r="5" fill="none" stroke="#006780" opacity=".55"/>
+</pattern><linearGradient id="teal" x1="0" x2="1"><stop offset="0" stop-color="#e1f1f2"/><stop offset="1" stop-color="#73b1ae"/></linearGradient>
+</defs>
+<rect width="1600" height="940" fill="#fcfbf8"/>
+<text x="72" y="66" font-family="Georgia" font-size="39" fill="#20292c">DIONI  /  TECHNICAL FLAT STUDY</text>
+<text x="72" y="103" font-family="Arial" font-size="19" fill="#66777c">UNDERWIRED PLUNGE BRA  |  PETROL  |  APM0328340340  |  NOT TO SCALE</text>
+<line x1="70" y1="132" x2="1530" y2="132" stroke="#9ebabb"/>
+<g transform="translate(80 125)">
+<text x="330" y="12" font-family="Arial" text-anchor="middle" font-size="28" fill="#24494c">FRONT — CONCEPT</text>
+<path d="M95 420 C138 330 165 230 297 248 Q355 258 365 420Z" fill="url(#lace)" stroke="#005a6e" stroke-width="8"/>
+<path d="M365 420Q390 260 440 249Q570 240 640 420Z" fill="url(#lace)" stroke="#005a6e" stroke-width="8"/>
+<path d="M92 414Q180 520 355 477L359 426Q400 490 635 421L642 480Q407 577 355 522Q230 570 90 474Z" fill="url(#teal)" stroke="#006476" stroke-width="8"/>
+<path d="M260 252 L192 48 L160 48 L180 261" fill="none" stroke="#006478" stroke-width="20" stroke-linecap="round"/>
+<path d="M515 250 L568 48 L596 48 L567 263" fill="none" stroke="#006478" stroke-width="20" stroke-linecap="round"/>
+<path d="M140 452L353 475L605 450 M157 478L352 496L586 474" fill="none" stroke="#007388" stroke-width="12"/>
+<path d="M354 425C333 400 331 462 353 460C375 458 377 401 354 425Z" fill="#004b5c"/><path d="M350 462Q356 493 362 463Z" fill="none" stroke="#c5a76e" stroke-width="6"/>
+<rect x="172" y="104" width="28" height="35" rx="3" fill="none" stroke="#b28e58" stroke-width="6"/><rect x="550" y="104" width="29" height="35" rx="3" fill="none" stroke="#b28e58" stroke-width="6"/>
+<path d="M93 427 L35 418 L21 493 L89 477 M640 426 L691 420 L706 491 L639 478" fill="url(#teal)" stroke="#006478" stroke-width="7"/>
+</g>
+<g transform="translate(835 125)">
+<text x="315" y="12" font-family="Arial" text-anchor="middle" font-size="28" fill="#24494c">BACK — CONCEPT</text>
+<path d="M130 398 L45 436 L38 520 L321 532 L313 462 L130 425 Z" fill="url(#teal)" stroke="#006478" stroke-width="7"/>
+<path d="M505 399 L590 432 L597 517 L321 532 L329 461 L505 423 Z" fill="url(#teal)" stroke="#006478" stroke-width="7"/>
+<rect x="312" y="434" width="28" height="94" rx="2" fill="#cee1df" stroke="#006478" stroke-width="5"/>
+<path d="M128 412L196 50L220 50L187 418 M508 414L439 50L418 50L445 417" fill="none" stroke="#006478" stroke-width="18" stroke-linecap="round"/>
+<path d="M58 451H581M52 477H586M48 503H593" stroke="#006b7d" stroke-width="12"/>
+<path d="M319 448H333 M319 465H333 M319 482H333 M319 499H333 M319 516H333" stroke="#b39b62" stroke-width="5"/>
+<rect x="191" y="135" width="27" height="34" fill="none" stroke="#b28e58" stroke-width="6"/><rect x="420" y="135" width="27" height="34" fill="none" stroke="#b28e58" stroke-width="6"/>
+</g>
+<line x1="75" y1="750" x2="1520" y2="750" stroke="#b9cece"/>
+<text x="85" y="796" font-family="Arial" font-size="19" fill="#485b60">OBSERVED: plunge cups, visible embroidery, strapping, shoulder adjusters. See original front/back source files for confirmation.</text>
+<text x="85" y="830" font-family="Arial" font-size="19" fill="#485b60">PROPOSED / TBC: stitch routing, strap spacing, component geometry, grading, hidden lining, back fastening dimensions.</text>
+<text x="85" y="874" font-family="Arial" font-size="18" fill="#a36b55">EXACT PATTERN AND CONSTRUCTION REQUIRE PHYSICAL SAMPLE / MEASUREMENT VALIDATION.</text>
+</svg>
