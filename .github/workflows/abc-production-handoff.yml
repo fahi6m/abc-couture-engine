@@ -1,0 +1,40 @@
+name: ABC Production Handoff — Reference and Source Integrity
+on:
+  push:
+    branches: [fix/abc-production-handoff-20261121]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  production-handoff:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install test dependencies
+        run: python -m pip install 'PyMuPDF>=1.23,<2' 'Pillow>=10' 'reportlab>=4' 'jsonschema>=4.20' 'python-pptx>=1' 'pytest>=8'
+      - name: Validate Python
+        run: python -m compileall -q engine bridge tests
+      - name: Run exact Claramae structural and approved AP visual reference checks
+        run: python -m pytest -q tests/test_abc_structural_reference.py tests/test_abc_visual_reference.py tests/test_artwork_lock.py
+      - name: Existing ABC START and source handoff regression
+        run: python -m pytest -q tests/test_abc_start_entry.py tests/test_abc_source_handoff.py tests/test_abc_chat_handoff.py
+      - name: Verify source-to-production bridge on real source PDF
+        run: python -m pytest -q tests/test_abc_production_handoff.py
+      - name: Produce audited, product-separated cloud acceptance artifacts
+        run: |
+          python -m engine.abc_start \
+            --source references/fixed/ABC_ARCHIVE_INPUT_5PAGE_REFERENCE.pdf \
+            --output /tmp/abc-validation
+          mkdir -p review
+          cp /tmp/abc-validation/ABC_Source_Review_NOT_APPROVED.zip review/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ABC-Production-Handoff-Not-Final
+          path: review/
+          retention-days: 7

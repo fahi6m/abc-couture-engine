@@ -28,6 +28,7 @@ from .abc_source_handoff import PROTOCOL_SHA, digest, make_pdf, run as run_sourc
 from .abc_chat_handoff import resolve_attachment_manifest, ChatSourceError
 from .abc_visual_reference import validate_corpus, VisualReferenceError
 from .abc_structural_reference import validate as validate_structural_reference, StructuralReferenceError
+from .abc_production_handoff import prepare_production_jobs, ProductionHandoffError
 
 ROOT = Path(__file__).resolve().parents[1]
 FORMATS = {".pdf", ".pptx", ".png", ".jpg", ".jpeg", ".webp"}
@@ -372,13 +373,18 @@ def run(source: str | Path | None, output: str | Path, *,
                       "_REVIEW_NOT_APPROVED.pdf")
         make_pdf({"products": [product]}, evidence, leaf)
         individual_pdfs.append(leaf)
-    # Individual product PDF outputs belong in the archived deliverable too,
-    # even when the original PDF handoff created its ZIP earlier.
+    # Convert the verified source record into a look-specific, structured
+    # execution contract for the existing Codex couture/technical production
+    # stages. A job manifest is NOT generated art or a finished dossier.
+    production_jobs = prepare_production_jobs(manifest, evidence, out, root=ROOT)
     delivery_zip = out / "ABC_Source_Review_NOT_APPROVED.zip"
     with zipfile.ZipFile(delivery_zip, "a", allowZip64=True,
                          compression=zipfile.ZIP_DEFLATED) as archive:
-        for pdf in individual_pdfs:
-            archive.write(pdf, pdf.relative_to(out).as_posix())
+        for item in [*individual_pdfs, *production_jobs]:
+            archive.write(item, item.relative_to(out).as_posix())
+        context = out / "CANVA_SELECTION_CONTEXT.json"
+        if context.is_file():
+            archive.write(context, context.relative_to(out).as_posix())
     with zipfile.ZipFile(delivery_zip) as archive:
         if archive.testzip() is not None:
             raise InputError("Final ZIP integrity check failed")
@@ -387,6 +393,8 @@ def run(source: str | Path | None, output: str | Path, *,
         "input": str(src),
         "look_count": manifest["product_count"],
         "photo_count": sum(len(p["original_images"]) for p in manifest["products"]),
+        "production_job_count": len(production_jobs),
+        "production_jobs": [str(p) for p in production_jobs],
         "combined_pdf": str(out / "ABC_Source_Review_NOT_APPROVED.pdf"),
         "zip": str(out / "ABC_Source_Review_NOT_APPROVED.zip"),
         "selection_id": selection_id,
@@ -410,7 +418,7 @@ def main() -> int:
                      input_dir=a.input_dir, attachment_manifest=a.attachment_manifest)
         print(json.dumps(result, indent=2))
         return 2 if result["status"].startswith("BLOCKED") else 0
-    except (InputError, ChatSourceError, StructuralReferenceError, FileExistsError, ValueError, OSError, zipfile.BadZipFile) as exc:
+    except (InputError, ChatSourceError, StructuralReferenceError, ProductionHandoffError, FileExistsError, ValueError, OSError, zipfile.BadZipFile) as exc:
         print(json.dumps({"status": "BLOCKED", "reason": str(exc)}, ensure_ascii=False))
         return 2
 
