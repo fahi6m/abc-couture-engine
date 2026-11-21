@@ -27,6 +27,7 @@ from PIL import Image
 from .abc_source_handoff import PROTOCOL_SHA, digest, make_pdf, run as run_source_pdf
 from .abc_chat_handoff import resolve_attachment_manifest, ChatSourceError
 from .abc_visual_reference import validate_corpus, VisualReferenceError
+from .abc_structural_reference import validate as validate_structural_reference, StructuralReferenceError
 
 ROOT = Path(__file__).resolve().parents[1]
 FORMATS = {".pdf", ".pptx", ".png", ".jpg", ".jpeg", ".webp"}
@@ -304,6 +305,7 @@ def run(source: str | Path | None, output: str | Path, *,
     # One immutable reference library for all new products, never the product source.
     # Guard against missing/corrupt visual examples before any new output is created.
     validate_corpus(ROOT)
+    structural_reference = validate_structural_reference(ROOT)
     if src.is_file() and src.suffix.lower() == ".pdf":
         report = run_source_pdf(src, out, root=ROOT)
         manifest_path = out / "evidence/SOURCE_EVIDENCE_MANIFEST.json"
@@ -327,7 +329,8 @@ def run(source: str | Path | None, output: str | Path, *,
             "product_count": len(products), "products": products,
             "source_authorities": {
                 "protocol": "Original Italian 18-section ABC Protocol",
-                "fixed_input_reference": "references/fixed/ABC_ARCHIVE_INPUT_5PAGE_REFERENCE.pdf",
+                "structural_reference": structural_reference["path"],
+                "structural_reference_sha256": structural_reference["sha256"],
                 "product_facts": "Only supplied input files",
             },
             "production_note": "Actual source bytes preserved; fashion illustrations/patterns not automatically generated.",
@@ -407,7 +410,7 @@ def main() -> int:
                      input_dir=a.input_dir, attachment_manifest=a.attachment_manifest)
         print(json.dumps(result, indent=2))
         return 2 if result["status"].startswith("BLOCKED") else 0
-    except (InputError, ChatSourceError, FileExistsError, ValueError, OSError, zipfile.BadZipFile) as exc:
+    except (InputError, ChatSourceError, StructuralReferenceError, FileExistsError, ValueError, OSError, zipfile.BadZipFile) as exc:
         print(json.dumps({"status": "BLOCKED", "reason": str(exc)}, ensure_ascii=False))
         return 2
 
