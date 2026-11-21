@@ -1,8 +1,8 @@
 {
   "status": "PARTIAL / NOT APPROVED",
   "source_version": "v006",
-  "input_sha256": "659b5f1bd404a35d46d829d487410e6af2781de5ff0165c2a40d59de1840a4ee",
-  "output_sha256": "4d38f905f66e152770dc99d6eb2d3c448cf0201717861ea842e9e38827414030",
+  "input_sha256": "970d09aa4ab9724122e9c3c8196697cbdfa631cfc1c1422c4b9fbe9a349699b8",
+  "output_sha256": "87cd4e042d90837c331def67b32f43b5f9225a87757bb88bb17ed33fab603ff9",
   "total_pages": 16,
   "page_numbering_consistent": true,
   "page_counters_updated": 15,
