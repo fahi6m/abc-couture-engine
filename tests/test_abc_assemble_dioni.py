@@ -49,31 +49,31 @@ def test_actual_dioni_art_and_editable_pattern_dossier(tmp_path):
         assert report["pdf"] in members
 
 
-def test_source_hash_change_is_rejected(tmp_path):
-    base=json.loads(MANIFEST.read_text(encoding="utf-8"))
-    base["source_images"][0]["sha256"]="0"*64
-    path=MANIFEST.parent/"ABC_TEMP_TEST.json"
-    # never create/change files in user's actual repository during a test.
-    from unittest.mock import patch
-    with patch("engine.abc_assemble.Path.read_text", autospec=True) as mock:
-        pytest.skip("Side-effect-free bad-hash test is covered by manifest fixture injection below")
+def _inject_manifest(monkeypatch, changed):
+    original = Path.read_text
+    def read_modified(path, *args, **kwargs):
+        if Path(path).resolve() == MANIFEST.resolve():
+            return json.dumps(changed)
+        return original(path, *args, **kwargs)
+    monkeypatch.setattr(Path, "read_text", read_modified)
 
 
-def test_missing_art_never_converts_original_photo_to_illustration(tmp_path):
+def test_source_hash_change_is_rejected(tmp_path, monkeypatch):
+    cfg=json.loads(MANIFEST.read_text(encoding="utf-8"))
+    cfg["source_images"][0]["sha256"]="0"*64
+    _inject_manifest(monkeypatch,cfg)
+    with pytest.raises(DossierAssemblyError,match="SHA-256 mismatch"):
+        build(MANIFEST,tmp_path/"bad-sha")
+    assert not (tmp_path/"bad-sha").exists()
+
+
+def test_missing_art_never_converts_original_photo_to_illustration(tmp_path, monkeypatch):
     cfg=json.loads(MANIFEST.read_text(encoding="utf-8"))
     cfg["four_view"]=cfg["source_images"][0]["path"]
-    stage=tmp_path/"copy"
-    stage.mkdir()
-    # Keep all original relative assets accessible through a safe symlink to
-    # repo fixture content. No source or protocol bytes are altered.
-    import os
-    for folder in ("repair_v1","repair_v2"):
-        os.symlink(MANIFEST.parent/folder,stage/folder,target_is_directory=True)
-    cfgpath=stage/"manifest.json"
-    cfgpath.write_text(json.dumps(cfg),encoding="utf-8")
+    _inject_manifest(monkeypatch,cfg)
     with pytest.raises(DossierAssemblyError,match="cannot be a source photograph"):
-        build(cfgpath,tmp_path/"bad")
-    assert not (tmp_path/"bad").exists()
+        build(MANIFEST,tmp_path/"bad-photo-art")
+    assert not (tmp_path/"bad-photo-art").exists()
 
 
 def test_no_overwrite(tmp_path):
