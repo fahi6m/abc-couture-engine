@@ -57,7 +57,8 @@ def test_real_reference_generates_five_distinct_production_jobs(tmp_path):
     with zipfile.ZipFile(response["zip"]) as archive:
         assert archive.testzip() is None
         assert len([x for x in archive.namelist() if x.endswith("_PRODUCTION_JOB.json")]) == 5
-        assert len([x for x in archive.namelist() if x.endswith("_REVIEW_NOT_APPROVED.pdf")]) == 6
+        assert len([x for x in archive.namelist() if x.endswith("_REVIEW_NOT_APPROVED.pdf")]) == 5
+        assert "ABC_Source_Review_NOT_APPROVED.pdf" in archive.namelist()
 
 
 def test_missing_reference_photo_fails_without_relabeling_as_complete(tmp_path):
