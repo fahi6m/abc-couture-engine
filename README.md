@@ -12,15 +12,24 @@ before a selected image is deliberately changed. See
 check the current locks. The lock preserves exact selected pixels; it does not
 make the image-generation tool deterministic.
 
-## Phase 1: project scaffold
+## Current workflow
 
-ABC Couture Engine is currently in its foundation phase. This repository now
-contains the directory structure and documentation needed to begin implementation.
+The Italian 18-section ABC Protocol and permanent references are retained as
+separate authorities. `engine.abc_start` ingests supplied garment evidence;
+`engine.abc_assemble` assembles actual supplied artwork and original sources
+into an A3 candidate dossier; `engine.abc_review_packet` renders each dossier
+page beside the matching six-page Claramae structural example and opens an
+18-section owner review record. See
+[`docs/DIONI_WORKFLOW_AND_REVIEW_PACKET.md`](docs/DIONI_WORKFLOW_AND_REVIEW_PACKET.md)
+for the exact Dioni pilot method and the review command.
+
+This pipeline does not autonomously generate garment-specific art or measured
+patterns. It does not approve visual fidelity or claim factory readiness.
 
 ### Repository layout
 
 - `config/` — configuration schemas and local, non-secret defaults.
-- `engine/` — Python package reserved for the engine implementation.
+- `engine/` — evidence intake, assembly, review and quality gates.
 - `templates/` — reusable document and project templates.
 - `tests/` — automated checks.
 - `protocol/` — source protocol materials and translations.
@@ -36,23 +45,19 @@ garment facts that are absent from supplied references.
 
 ### Development
 
-The project intentionally has no runtime dependencies in Phase 1. Use Python
-3.10 or newer. Run the available checks with:
+Use Python 3.10 or newer and the dependencies listed in `pyproject.toml`.
+Run the available checks with:
 
 ```bash
 python -m compileall -q engine tests
 python -m pytest -q
 ```
 
-The environment also supports the dependency-free standard-library test runner:
+The review packet tests also run with the standard-library test runner:
 
 ```bash
-python -m unittest discover -s tests -v
-python -m engine.cli --output-dir outputs
+python -m unittest discover -s tests -p test_abc_review_packet.py -v
 ```
 
-The CLI output is a three-page engineering scaffold marked as input-blocked; it
-must not be represented as a completed couture dossier without look references.
-
-No API keys or paid external services are required for this phase. Image
-generation is intentionally out of scope.
+Candidate outputs remain marked for owner and atelier review until real
+artwork, garment evidence, and explicit human verification support release.
