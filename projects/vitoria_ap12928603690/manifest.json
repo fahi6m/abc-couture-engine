@@ -1,0 +1,53 @@
+{
+  "project_id": "vitoria_ap12928603690",
+  "brand": "Agent Provocateur",
+  "product": "Vitoria Balconette Underwired Bra",
+  "item_code": "AP12928603690",
+  "status": "OWNER REVIEW / CLARAMAE STRUCTURE MATCHED",
+  "protocol": "Original 18-section Italian ABC Protocol",
+  "source_pdf": {
+    "filename": "AP - Lingerie - 2026 Online (71–140)(1).pdf",
+    "sha256": "0765b49166ce2787b808a6209ab9fd96584133531de00fc6fea4e73aead5cb0f"
+  },
+  "reference_pdf": {
+    "filename": "ABC_Agent_Provocateur_10_Products_PARTIAL(5).pdf",
+    "sha256": "0f9c56d62a5f83cfb6b28271c576b251df9cb8ba9f06d337ad4f12d81d37ec39",
+    "page_count": 6,
+    "page_size": "A4 landscape"
+  },
+  "release": {
+    "pdf_filename": "ABC_VITORIA_CLARAMAE_MATCHED_6PAGE_OWNER_REVIEW.pdf",
+    "pdf_sha256": "f10dad5db8da415eba2e73eac312d3af510bc1276af27bf82422d3e1dd5a14cd",
+    "zip_filename": "ABC_VITORIA_CLARAMAE_MATCHED_OWNER_REVIEW_COMPLETE.zip",
+    "zip_sha256": "c90bba8d8c583bbe4904779d176c281613e7b4f594aefc93775326808352ef52",
+    "page_count": 6,
+    "page_size": "A4 landscape",
+    "source_photographs_retained": 5,
+    "four_view_illustration_views": 4
+  },
+  "page_roles": [
+    "four-view garment-specific illustration",
+    "design, materials, flats, component breakdown and registers",
+    "workmanship, decoration, layer section and closure integration",
+    "pattern and assembly, concept pieces, POM and fit/QC",
+    "atelier verification register",
+    "unchanged original source photographs"
+  ],
+  "verified_facts": [
+    "product name and item code",
+    "visible source silhouette and visible design features",
+    "five supplied source images",
+    "reference and release page count and dimensions",
+    "rendered-page visual inspection",
+    "ZIP integrity"
+  ],
+  "proposed_or_tbc": [
+    "exact fibre composition and supplier",
+    "exact Pantone or laboratory colour standard",
+    "graded measurements and production tolerances",
+    "seam allowance schedule and hidden internal support",
+    "stitch specification and physical fit performance",
+    "factory approval"
+  ],
+  "artifact_policy": "High-resolution private PDF, ZIP and QC files remain in Work Library; this manifest records reproducibility hashes without publishing private download links."
+}
