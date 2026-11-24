@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-11-24",
+  "default_structural_reference": {
+    "status": "FINAL_GOLDEN_STRUCTURAL_REFERENCE",
+    "path": "references/fixed/ABC_Claramae_6_Page_Structural_Reference.pdf",
+    "sha256": "0f9c56d62a5f83cfb6b28271c576b251df9cb8ba9f06d337ad4f12d81d37ec39",
+    "byte_size": 3648828,
+    "media_type": "application/pdf",
+    "page_count": 6,
+    "page_size": "A4 landscape",
+    "page_dimensions_points": [
+      841.89,
+      595.276
+    ],
+    "user_designated_source_name": "ABC_Agent_Provocateur_10_Products_PARTIAL(6).pdf",
+    "ingested_attachment_name": "ABC_PROTOCOL_REFERENCE.pdf",
+    "pdf_title": "ABC_Agent_Provocateur_10_Products_PARTIAL",
+    "byte_preservation": "Exact uploaded bytes; no re-encoding, optimization, metadata edit, or page extraction.",
+    "default_for_trigger": "ABC PROTOCOL START",
+    "role": "Default layout, six-page role mapping, board hierarchy, and information-density authority. It is not garment identity evidence for a new run.",
+    "page_roles": [
+      "four-view garment-specific illustration",
+      "design, materials, flats, component breakdown, details, and registers",
+      "workmanship, decoration, layer section, and closure integration",
+      "pattern and assembly, concept pieces, POM, and fit/QC",
+      "atelier verification register",
+      "unchanged original source photographs"
+    ]
+  },
+  "runtime_policy": {
+    "override": "Only an explicitly user-designated later structural reference may override the default, and only for that run.",
+    "missing_or_mismatch": "BLOCK before production; do not substitute any previous pilot or dossier.",
+    "garment_identity": "Only current user-supplied garment source files control garment identity.",
+    "required_recording": "Record the active structural-reference path and SHA-256 in every run manifest and QC report."
+  },
+  "historical_references": [
+    {
+      "path": "references/approved/ABC_AP01_Claramae_Original_6_Page_A4_Reference.pdf",
+      "sha256": "0f9c56d62a5f83cfb6b28271c576b251df9cb8ba9f06d337ad4f12d81d37ec39",
+      "byte_size": 3648828,
+      "preservation": "Preserved on existing branches and in Git history; identical content hash, but not the runtime path."
+    },
+    {
+      "path": "references/approved/ABC_AP_10_PRODUCT_VISUAL_CONTRACT.json",
+      "sha256": "bceb259a51df4a757090a127737e38f715757d1f2acb8e70efc1b533aebbdb97",
+      "byte_size": 8861,
+      "preservation": "Preserved on existing branches and in Git history as supporting visual evidence."
+    },
+    {
+      "path": "references/approved/ABC_AP_10_Product_Visual_Part_01_Pages_01-28.pdf",
+      "sha256": "a575889c84dd376f76861cd42e806e9d267e5cbb918129502d011d083f01484f",
+      "byte_size": 20976321,
+      "preservation": "Preserved on existing branches and in Git history as supporting visual evidence."
+    },
+    {
+      "path": "references/approved/ABC_AP_10_Product_Visual_Part_02_Pages_29-53.pdf",
+      "sha256": "5714805e7ee93d28c0820ea00e46118be57e34d10192b3ef622478f89717772a",
+      "byte_size": 20345413,
+      "preservation": "Preserved on existing branches and in Git history as supporting visual evidence."
+    },
+    {
+      "path": "references/fixed/ABC_ARCHIVE_INPUT_5PAGE_REFERENCE.pdf",
+      "sha256": "973339ab430f23646b6554dff4a4f8f37076f74221eb6c7813df8f9b97a321a7",
+      "byte_size": 3070978,
+      "preservation": "Preserved on existing branches and in Git history as an archived input; never a default fallback."
+    }
+  ],
+  "branch_preservation": "This update changes main only. Existing reference-bearing branches and their histories remain intact."
+}

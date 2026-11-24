@@ -4,18 +4,18 @@ A single, source-grounded ABC Couture production workflow for ChatGPT/Codex. The
 
 ## Start a new ABC work run in Codex
 
-1. Attach the current reference PDF and the current garment source photographs/PDF.
+1. Attach the current garment source photographs/PDF. The fixed six-page Golden Structural Reference in this repository is used automatically; attach another structural reference only when you explicitly want a run-specific override.
 2. Tell Codex to use repository `fahi6m/abc-couture-engine`.
 3. Say exactly: `ABC PROTOCOL START`.
-4. Ask Codex to read `AGENTS.md`, `docs/CODEX_WORKFLOW.md`, the protocol source, and the newest attached reference before producing anything.
+4. Ask Codex to read `AGENTS.md`, `docs/CODEX_WORKFLOW.md`, the protocol source, and `references/manifest.json` before producing anything.
 5. Require page-by-page visual inspection, source-grounded facts, editable outputs, and a written QC report.
 
 Use this prompt:
 
 ```text
 Use repository fahi6m/abc-couture-engine on main.
-Read AGENTS.md, docs/CODEX_WORKFLOW.md, the original Italian ABC protocol, and the current reference materials.
-I have attached the reference PDF and the garment source files.
+Read AGENTS.md, docs/CODEX_WORKFLOW.md, the original Italian ABC protocol, and references/manifest.json.
+Use the fixed Golden Structural Reference by default. I have attached the current garment source files.
 ABC PROTOCOL START.
 Execute the actual couture production task. Preserve source identity, do not invent hidden construction, render and inspect every page, and commit the release manifest and QC record without deleting earlier work.
 ```
@@ -23,10 +23,12 @@ Execute the actual couture production task. Preserve source identity, do not inv
 ## Authority order
 
 1. The original 18-section Italian ABC Protocol is immutable.
-2. The newest attached six-page reference PDF is the layout and information-density authority for that run.
+2. The fixed exact-byte PDF at `references/fixed/ABC_Claramae_6_Page_Structural_Reference.pdf` is the default layout and information-density authority for every run. Its SHA-256 is pinned in `references/manifest.json`.
 3. The attached garment source photographs/PDF are the identity authority.
 4. The 53-page visual corpus is supporting visual evidence only; it cannot override the current garment source.
 5. Unknown physical facts must be labelled Proposed/TBC, never presented as verified.
+
+An explicitly user-designated later structural reference may override item 2 for one run only. A prior dossier never does so implicitly.
 
 ## Quality labels
 

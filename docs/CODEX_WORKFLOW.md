@@ -6,11 +6,10 @@ This document is the operating guide for using `fahi6m/abc-couture-engine` throu
 
 For every new garment, attach:
 
-- the current six-page (or explicitly supplied) structural reference PDF;
 - the garment source photographs or the official product PDF;
 - any optional close-ups, physical-sample photographs, measurements, or trim references.
 
-The newest attached reference is the layout authority for that run. A previous dossier is never a substitute for the current source.
+The default layout authority is `references/fixed/ABC_Claramae_6_Page_Structural_Reference.pdf`, resolved and hash-checked through `references/manifest.json`. A different structural PDF applies only when the user explicitly designates it as a run-specific override. A previous dossier is never a substitute for either the fixed reference or the current garment source.
 
 ## 2. Run command
 
@@ -19,12 +18,12 @@ In ChatGPT/Codex, identify the repository and send:
 ```text
 Use repository fahi6m/abc-couture-engine on main.
 Read AGENTS.md, docs/CODEX_WORKFLOW.md, the original Italian ABC protocol,
-and the newest attached reference materials.
+and references/manifest.json. Use the fixed Golden Structural Reference by default.
 ABC PROTOCOL START.
 Execute the actual couture production task, not a planning exercise.
 ```
 
-Codex must read the repository instructions before editing. If the user attaches a new reference PDF, it supersedes the previous layout reference for that job only; the original 18-section Italian protocol remains unchanged.
+Codex must read the repository instructions before editing. It must verify the fixed reference's path, SHA-256, byte size, page count, and A4-landscape dimensions before production. If the user explicitly designates a new structural reference, it supersedes the fixed layout reference for that job only; the original 18-section Italian protocol remains unchanged.
 
 ## 3. Required analysis before drawing
 
@@ -35,6 +34,8 @@ Codex must:
 3. inspect every supplied garment source image/PDF page;
 4. separate visible facts from inferred or hidden facts;
 5. create a project manifest with source hashes, reference hash, product identity, and status.
+
+If the fixed reference is missing or fails manifest verification, stop and report the mismatch. Do not fall back to an old pilot or dossier.
 
 The source garment controls identity. The reference controls structure and information density. The visual corpus is evidence for presentation language, not evidence for unobserved garment details.
 

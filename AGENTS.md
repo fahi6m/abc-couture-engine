@@ -10,8 +10,10 @@ The authoritative Italian PDF is preserved at `protocol/source/ABC_Protocol_orig
 
 ## Permanent authorities
 
-- The fixed six-page Claramae PDF at `references/approved/ABC_AP01_Claramae_Original_6_Page_A4_Reference.pdf` is the layout and board authority.
-- The 53-page corpus and visual contract at `references/approved/` are supporting visual evidence only.
+- The final Golden Structural Reference is the exact-byte six-page Claramae PDF at `references/fixed/ABC_Claramae_6_Page_Structural_Reference.pdf` (SHA-256 `0f9c56d62a5f83cfb6b28271c576b251df9cb8ba9f06d337ad4f12d81d37ec39`). It is the default layout, page-role, hierarchy, and information-density authority for every `ABC PROTOCOL START` run.
+- Resolve the default through `references/manifest.json` and verify its path, SHA-256, six-page count, and A4-landscape dimensions before production. Stop if it is missing or altered; never silently fall back to an old dossier.
+- An explicitly user-designated later structural reference may override the default for that run only. Merely attaching a garment source or an older dossier does not override it.
+- Previous approved references, the 53-page corpus, and their visual contracts remain preserved on their existing branches and in Git history as supporting or historical evidence only. They cannot replace the fixed default.
 - The current attached garment source is the identity authority.
 - A previous pilot dossier is not a new garment source and must never be silently re-used as one.
 
@@ -26,4 +28,4 @@ The authoritative Italian PDF is preserved at `protocol/source/ABC_Protocol_orig
 
 ## Environment entrypoint
 
-If the workspace is above this repository, use the repository directory as the working root. Confirm `AGENTS.md`, the protocol, the pinned reference, the visual corpus and the intended engine source before running `ABC PROTOCOL START`.
+If the workspace is above this repository, use the repository directory as the working root. Confirm `AGENTS.md`, the protocol, `references/manifest.json`, the fixed Golden Structural Reference, any supporting visual corpus, and the intended current garment source before running `ABC PROTOCOL START`.
