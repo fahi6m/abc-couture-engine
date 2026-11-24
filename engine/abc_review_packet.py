@@ -122,11 +122,14 @@ def build_review_packet(*, dossier: Path, reference: Path, protocol: Path,
             label = f"DOSSIER {index + 1:02d}  |  {page_map[index]['role']}"
             draw.text((36, 24), label, fill="#19384b")
             ref_index = page_map[index]["reference_page"]
-            draw.text((1225, 24), f"CLARAMAE {ref_index or 'NO COVER REFERENCE'}  |  structure only",
+            draw.text((1120, 24), f"CLARAMAE {ref_index or 'NO COVER REFERENCE'}  |  structure only",
                       fill="#19384b")
-            _panel(board, _raster(page, (1140, 790)), (30, 72, 1170, 862))
+            # Equal display widths preserve a meaningful comparison between
+            # the A3 dossier and its A4 structural exemplar.
+            _panel(board, _raster(page, (1040, 790)), (30, 72, 1070, 862))
             if ref_index:
-                _panel(board, _raster(model[ref_index - 1], (940, 790)), (1220, 72, 2160, 862))
+                _panel(board, _raster(model[ref_index - 1], (1040, 790)),
+                       (1120, 72, 2160, 862))
             board.save(preview_dir / f"page_{index + 1:02d}_comparison.png", optimize=True)
     audit = [{"section": s["id"], "title_it": s["title_it"],
               "status": "PENDING_EVIDENCE_REVIEW", "evidence": None}

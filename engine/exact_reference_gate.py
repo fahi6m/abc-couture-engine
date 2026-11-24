@@ -1,7 +1,7 @@
-"""Fail-closed verifier for a genuinely exact reference reproduction.
+"""Verify whether two PDF files have exactly the same bytes.
 
-An output can be called 100% identical only when its bytes match the supplied
-reference. Similar layout or page structure is review evidence, not identity.
+This diagnostic answers a file identity question. Garment and visual fidelity
+need source comparison and owner review through the normal ABC workflow.
 """
 from __future__ import annotations
 
@@ -59,7 +59,7 @@ def verify_exact_reference(reference: str | Path, output: str | Path) -> dict:
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Verify byte-identical reference reproduction")
+    parser = argparse.ArgumentParser(description="Verify byte-identical PDF files")
     parser.add_argument("--reference", required=True, type=Path)
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--report", type=Path)
