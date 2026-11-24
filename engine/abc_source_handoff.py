@@ -151,7 +151,8 @@ def make_pdf(manifest: dict, evidence: Path, target: Path) -> int:
     return total
 
 
-def run(source: Path, output: Path, *, root: Path | None = None) -> dict:
+def run(source: Path, output: Path, *, root: Path | None = None,
+        expected_source_sha256: str | None = None) -> dict:
     root = (root or Path(__file__).resolve().parents[1]).resolve()
     source, output = Path(source).resolve(), Path(output).resolve()
     protocol = root/"protocol/source/ABC_Protocol_original.pdf"
@@ -163,7 +164,8 @@ def run(source: Path, output: Path, *, root: Path | None = None) -> dict:
         raise ValueError("A distinct, existing PDF source is mandatory")
     output.mkdir(parents=True, exist_ok=True)
     evidence=output/"evidence"
-    manifest=process_pdf(source,evidence)
+    manifest=process_pdf(source, evidence,
+                         expected_pdf_sha256=expected_source_sha256)
     products=manifest["products"]
     if not products or any(not p["original_images"] for p in products):
         raise ValueError("Each look requires actual source photographs")

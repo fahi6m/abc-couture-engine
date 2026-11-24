@@ -86,3 +86,18 @@ def test_refuses_overwrite_and_unsupported_input(tmp_path):
     bad.write_text("wrong input")
     with pytest.raises(InputError):
         run(bad,tmp_path/"bad-output")
+
+
+def test_exact_source_hash_pin_blocks_substitution(tmp_path):
+    source = ROOT / "references/fixed/ABC_ARCHIVE_INPUT_5PAGE_REFERENCE.pdf"
+    actual = hashlib.sha256(source.read_bytes()).hexdigest()
+    result = run(source, tmp_path / "pinned", expected_source_sha256=actual)
+    assert result["status"] == "SOURCE_REVIEW_CREATED_NOT_FINAL"
+    with pytest.raises(InputError, match="SHA-256 mismatch"):
+        run(source, tmp_path / "wrong", expected_source_sha256="0" * 64)
+
+
+def test_invalid_exact_source_hash_is_rejected(tmp_path):
+    source = ROOT / "references/fixed/ABC_ARCHIVE_INPUT_5PAGE_REFERENCE.pdf"
+    with pytest.raises(InputError, match="exactly 64 hexadecimal"):
+        run(source, tmp_path / "bad-hash", expected_source_sha256="not-a-hash")

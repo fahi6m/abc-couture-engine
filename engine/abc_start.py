@@ -270,7 +270,8 @@ def _existing_selection(selection: str) -> dict:
 
 def run(source: str | Path | None, output: str | Path, *,
         selection_id: str | None = None, input_dir: Path | None = None,
-        attachment_manifest: Path | None = None) -> dict:
+        attachment_manifest: Path | None = None,
+        expected_source_sha256: str | None = None) -> dict:
     entry = _existing_selection(selection_id) if selection_id else None
     if source is None and attachment_manifest is None:
         current_manifest = os.environ.get("ABC_CURRENT_ATTACHMENT_MANIFEST")
@@ -300,6 +301,13 @@ def run(source: str | Path | None, output: str | Path, *,
         raise FileExistsError("Refuse to overwrite earlier ABC work; choose an empty output folder")
     if src == out or src.is_relative_to(out) or out.is_relative_to(src):
         raise InputError("Input/output must be distinct; source photographs remain immutable")
+    if expected_source_sha256:
+        if not re.fullmatch(r"[0-9a-fA-F]{64}", expected_source_sha256):
+            raise InputError("Expected source SHA-256 must be exactly 64 hexadecimal characters")
+        if not src.is_file():
+            raise InputError("Expected source SHA-256 can only pin a single source file")
+        if digest(src).lower() != expected_source_sha256.lower():
+            raise InputError("Source reference SHA-256 mismatch: refusing a changed or substituted file")
     protocol = ROOT / "protocol/source/ABC_Protocol_original.pdf"
     if not protocol.is_file() or digest(protocol) != PROTOCOL_SHA:
         raise InputError("Unchanged authoritative Italian ABC Protocol missing or altered")
@@ -308,7 +316,8 @@ def run(source: str | Path | None, output: str | Path, *,
     validate_corpus(ROOT)
     structural_reference = validate_structural_reference(ROOT)
     if src.is_file() and src.suffix.lower() == ".pdf":
-        report = run_source_pdf(src, out, root=ROOT)
+        report = run_source_pdf(src, out, root=ROOT,
+                                expected_source_sha256=expected_source_sha256)
         manifest_path = out / "evidence/SOURCE_EVIDENCE_MANIFEST.json"
         manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     else:
@@ -411,11 +420,14 @@ def main() -> int:
     p.add_argument("--attachment-manifest", type=Path, default=None,
                    help="Current-message JSON of accessible files; also read from ABC_CURRENT_ATTACHMENT_MANIFEST")
     p.add_argument("--selection-id", default=None, help="Known persistent Canva selection")
+    p.add_argument("--expect-source-sha256", default=None,
+                   help="Pin the exact supplied source file before processing")
     p.add_argument("--output", type=Path, default=Path("outputs/abc-start"))
     a = p.parse_args()
     try:
         result = run(a.source, a.output, selection_id=a.selection_id,
-                     input_dir=a.input_dir, attachment_manifest=a.attachment_manifest)
+                     input_dir=a.input_dir, attachment_manifest=a.attachment_manifest,
+                     expected_source_sha256=a.expect_source_sha256)
         print(json.dumps(result, indent=2))
         return 2 if result["status"].startswith("BLOCKED") else 0
     except (InputError, ChatSourceError, StructuralReferenceError, ProductionHandoffError, FileExistsError, ValueError, OSError, zipfile.BadZipFile) as exc:
