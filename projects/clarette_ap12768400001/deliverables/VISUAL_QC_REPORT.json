@@ -1,0 +1,381 @@
+{
+  "source_integrity": "PASS: original PDF and each extracted original image stream rehashed",
+  "reference_integrity": "PASS: approved 6-page PDF matches stated SHA-256",
+  "dossier_pdf": "PASS: 7 landscape A4 pages parse and render",
+  "svg_integrity": "PASS: 7 SVG files parse; page 3 has 182 editable vector primitives",
+  "render_checks": "PASS: all pages at 144 and 300 DPI; page 3 at 600 DPI",
+  "comparison_checks": "PASS: six equal-width Golden-to-dossier comparison images generated",
+  "minimum_effective_embedded_image_ppi": 84.5,
+  "source_photo_ppi": "Effective PPI varies by placement. Enlarged construction studies are below 300 PPI because the slide has limited native pixels.",
+  "image_ppi_items": [
+    {
+      "page": 1,
+      "xref": 10,
+      "pixels": [
+        576,
+        720
+      ],
+      "placed_pt": [
+        279.96,
+        349.95
+      ],
+      "effective_ppi": [
+        148.1,
+        148.1
+      ]
+    },
+    {
+      "page": 1,
+      "xref": 13,
+      "pixels": [
+        576,
+        720
+      ],
+      "placed_pt": [
+        224.97,
+        281.21
+      ],
+      "effective_ppi": [
+        184.3,
+        184.3
+      ]
+    },
+    {
+      "page": 1,
+      "xref": 15,
+      "pixels": [
+        576,
+        720
+      ],
+      "placed_pt": [
+        224.97,
+        281.21
+      ],
+      "effective_ppi": [
+        184.3,
+        184.3
+      ]
+    },
+    {
+      "page": 2,
+      "xref": 10,
+      "pixels": [
+        576,
+        720
+      ],
+      "placed_pt": [
+        189.98,
+        237.47
+      ],
+      "effective_ppi": [
+        218.3,
+        218.3
+      ]
+    },
+    {
+      "page": 2,
+      "xref": 19,
+      "pixels": [
+        576,
+        720
+      ],
+      "placed_pt": [
+        189.98,
+        237.47
+      ],
+      "effective_ppi": [
+        218.3,
+        218.3
+      ]
+    },
+    {
+      "page": 2,
+      "xref": 20,
+      "pixels": [
+        576,
+        720
+      ],
+      "placed_pt": [
+        189.98,
+        237.47
+      ],
+      "effective_ppi": [
+        218.3,
+        218.3
+      ]
+    },
+    {
+      "page": 2,
+      "xref": 15,
+      "pixels": [
+        576,
+        720
+      ],
+      "placed_pt": [
+        189.98,
+        237.47
+      ],
+      "effective_ppi": [
+        218.3,
+        218.3
+      ]
+    },
+    {
+      "page": 3,
+      "xref": 27,
+      "pixels": [
+        135,
+        208
+      ],
+      "placed_pt": [
+        80.47,
+        123.98
+      ],
+      "effective_ppi": [
+        120.8,
+        120.8
+      ]
+    },
+    {
+      "page": 3,
+      "xref": 29,
+      "pixels": [
+        82,
+        210
+      ],
+      "placed_pt": [
+        48.41,
+        123.98
+      ],
+      "effective_ppi": [
+        122.0,
+        122.0
+      ]
+    },
+    {
+      "page": 3,
+      "xref": 31,
+      "pixels": [
+        142,
+        83
+      ],
+      "placed_pt": [
+        109.99,
+        64.29
+      ],
+      "effective_ppi": [
+        93.0,
+        93.0
+      ]
+    },
+    {
+      "page": 3,
+      "xref": 10,
+      "pixels": [
+        576,
+        720
+      ],
+      "placed_pt": [
+        83.19,
+        103.99
+      ],
+      "effective_ppi": [
+        498.5,
+        498.5
+      ]
+    },
+    {
+      "page": 4,
+      "xref": 35,
+      "pixels": [
+        465,
+        425
+      ],
+      "placed_pt": [
+        306.31,
+        279.96
+      ],
+      "effective_ppi": [
+        109.3,
+        109.3
+      ]
+    },
+    {
+      "page": 4,
+      "xref": 37,
+      "pixels": [
+        465,
+        425
+      ],
+      "placed_pt": [
+        306.31,
+        279.96
+      ],
+      "effective_ppi": [
+        109.3,
+        109.3
+      ]
+    },
+    {
+      "page": 4,
+      "xref": 27,
+      "pixels": [
+        135,
+        208
+      ],
+      "placed_pt": [
+        77.23,
+        118.98
+      ],
+      "effective_ppi": [
+        125.9,
+        125.9
+      ]
+    },
+    {
+      "page": 4,
+      "xref": 29,
+      "pixels": [
+        82,
+        210
+      ],
+      "placed_pt": [
+        45.29,
+        115.98
+      ],
+      "effective_ppi": [
+        130.4,
+        130.4
+      ]
+    },
+    {
+      "page": 4,
+      "xref": 31,
+      "pixels": [
+        142,
+        83
+      ],
+      "placed_pt": [
+        120.98,
+        70.72
+      ],
+      "effective_ppi": [
+        84.5,
+        84.5
+      ]
+    },
+    {
+      "page": 7,
+      "xref": 10,
+      "pixels": [
+        576,
+        720
+      ],
+      "placed_pt": [
+        183.98,
+        229.97
+      ],
+      "effective_ppi": [
+        225.4,
+        225.4
+      ]
+    },
+    {
+      "page": 7,
+      "xref": 19,
+      "pixels": [
+        576,
+        720
+      ],
+      "placed_pt": [
+        183.98,
+        229.97
+      ],
+      "effective_ppi": [
+        225.4,
+        225.4
+      ]
+    },
+    {
+      "page": 7,
+      "xref": 20,
+      "pixels": [
+        576,
+        720
+      ],
+      "placed_pt": [
+        183.98,
+        229.97
+      ],
+      "effective_ppi": [
+        225.4,
+        225.4
+      ]
+    },
+    {
+      "page": 7,
+      "xref": 13,
+      "pixels": [
+        576,
+        720
+      ],
+      "placed_pt": [
+        167.98,
+        209.97
+      ],
+      "effective_ppi": [
+        246.9,
+        246.9
+      ]
+    },
+    {
+      "page": 7,
+      "xref": 15,
+      "pixels": [
+        576,
+        720
+      ],
+      "placed_pt": [
+        167.98,
+        209.97
+      ],
+      "effective_ppi": [
+        246.9,
+        246.9
+      ]
+    }
+  ],
+  "verdicts": {
+    "visual_fidelity": "PARTIAL: composition follows the six board roles, but illustration finish and embroidered motif tracing are visibly below the approved Golden.",
+    "technical_evidence": "PARTIAL: original slide, five image objects, exact streams and visible features are preserved; unseen construction, measurements and composition remain TBC. Enlarged crop PPI is limited by source pixels.",
+    "dossier_integration": "PARTIAL: independent Clarette packet is complete, but the existing experimental gate rejects A4 pages and lacks an evidence state for unavailable model views."
+  },
+  "existing_experimental_gate": {
+    "status": "FAIL",
+    "pdf": "projects/clarette_ap12768400001/deliverables/ABC_Clarette_AP12768400001_Dossier.pdf",
+    "pages": 7,
+    "issues": [
+      "PAGE_1_NOT_A3",
+      "PAGE_2_NOT_A3",
+      "PAGE_3_NOT_A3",
+      "PAGE_4_NOT_A3",
+      "PAGE_5_NOT_A3",
+      "PAGE_6_NOT_A3",
+      "PAGE_7_NOT_A3",
+      "REQUIRED_PAGE_MISSING:fashion_illustration",
+      "INSUFFICIENT_FASHION_ILLUSTRATION_PAGES"
+    ],
+    "visual_fidelity": "NOT_VERIFIED",
+    "protocol_completeness": "FAIL",
+    "human_review_supplied": false
+  },
+  "repository_tests": {
+    "command": "PYTHONPATH=/tmp/abc-pytest python -m pytest -q",
+    "passed": 105,
+    "failed": 13,
+    "skipped": 2,
+    "failure_cause": "All 13 failures reference absent legacy review_outputs or v006_outputs through v008_outputs directories. These paths are absent in the fetched branch and are unrelated to the new Clarette project."
+  },
+  "source_pdf_sha256": "dbff14ed7ea1703605efbf5a1aa8c93095a5ff07226e96e6ee10f133a22850d1",
+  "dossier_pdf_sha256": "8cf10060cc2d2b6fec86db87840facea530ae71dd2fcdd3490f925db4a1334a7"
+}

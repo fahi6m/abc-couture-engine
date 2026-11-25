@@ -1,0 +1,15 @@
+{
+  "pdf": "deliverables/ABC_Clarette_AP12768400001_Dossier.pdf",
+  "page_count": 7,
+  "pdf_sha256": "8cf10060cc2d2b6fec86db87840facea530ae71dd2fcdd3490f925db4a1334a7",
+  "source_pdf_sha256": "dbff14ed7ea1703605efbf5a1aa8c93095a5ff07226e96e6ee10f133a22850d1",
+  "editable_svgs": [
+    "clarette_page_01.svg",
+    "clarette_page_02.svg",
+    "clarette_page_03.svg",
+    "clarette_page_04.svg",
+    "clarette_page_05.svg",
+    "clarette_page_06.svg",
+    "clarette_page_07.svg"
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "slide_count": 1,
+  "source_pdf": "canva_reference.pdf",
+  "source_pdf_sha256": "dbff14ed7ea1703605efbf5a1aa8c93095a5ff07226e96e6ee10f133a22850d1",
+  "source_pdf_bytes": 787139,
+  "slide_size_pt": [
+    1440.0,
+    810.0
+  ],
+  "slide_text_path": "slide_text.txt",
+  "slide_text_sha256": "1edc413a6bb1fc2448d6a1d3d2c91fdd7dfb2e834ac8eb5f8a621a68363f5880",
+  "garments": [
+    {
+      "name": "Clarette Plunge Underwired Bra",
+      "code": "AP12768400001",
+      "listing_price": "AED 765",
+      "slide_number": 1,
+      "image_xrefs": [
+        28,
+        29,
+        30,
+        32,
+        34
+      ]
+    }
+  ],
+  "images": [
+    {
+      "slide_number": 1,
+      "garment": "Clarette Plunge Underwired Bra",
+      "product_code": "AP12768400001",
+      "image_role": "model front",
+      "pdf_object_xref": 28,
+      "native_dimensions_px": [
+        576,
+        720
+      ],
+      "original_stream_path": "pdf_xref_28_original_stream.bin",
+      "original_stream_sha256": "54b946c4c608d6eae6bdd83d7917d6e12bb55df4e6eba55ce72d4aeb40880eec",
+      "original_stream_bytes": 147755,
+      "slide_placement_pt": [
+        [
+          36.0,
+          231.005,
+          302.393,
+          563.995
+        ]
+      ],
+      "extracted_image_path": "image-001-000.jpg",
+      "extracted_image_sha256": "54b946c4c608d6eae6bdd83d7917d6e12bb55df4e6eba55ce72d4aeb40880eec"
+    },
+    {
+      "slide_number": 1,
+      "garment": "Clarette Plunge Underwired Bra",
+      "product_code": "AP12768400001",
+      "image_role": "model full look",
+      "pdf_object_xref": 29,
+      "native_dimensions_px": [
+        576,
+        720
+      ],
+      "original_stream_path": "pdf_xref_29_original_stream.bin",
+      "original_stream_sha256": "292ddd8badfea4ba6ce883b66d683e99be7d775606d365512735d2808e4714db",
+      "original_stream_bytes": 92108,
+      "slide_placement_pt": [
+        [
+          311.393,
+          231.005,
+          577.785,
+          563.995
+        ]
+      ],
+      "extracted_image_path": "image-001-001.jpg",
+      "extracted_image_sha256": "292ddd8badfea4ba6ce883b66d683e99be7d775606d365512735d2808e4714db"
+    },
+    {
+      "slide_number": 1,
+      "garment": "Clarette Plunge Underwired Bra",
+      "product_code": "AP12768400001",
+      "image_role": "model side",
+      "pdf_object_xref": 30,
+      "native_dimensions_px": [
+        576,
+        720
+      ],
+      "original_stream_path": "pdf_xref_30_original_stream.bin",
+      "original_stream_sha256": "0ed543e8fee4e433826004965b246562310aa60a1b7f7d0dd457dc521a061a7c",
+      "original_stream_bytes": 89147,
+      "slide_placement_pt": [
+        [
+          586.792,
+          231.005,
+          853.185,
+          563.995
+        ]
+      ],
+      "extracted_image_path": "image-001-002.jpg",
+      "extracted_image_sha256": "0ed543e8fee4e433826004965b246562310aa60a1b7f7d0dd457dc521a061a7c"
+    },
+    {
+      "slide_number": 1,
+      "garment": "Clarette Plunge Underwired Bra",
+      "product_code": "AP12768400001",
+      "image_role": "product front",
+      "pdf_object_xref": 32,
+      "native_dimensions_px": [
+        576,
+        720
+      ],
+      "original_stream_path": "pdf_xref_32_original_stream.bin",
+      "original_stream_sha256": "34d85d1a607b12e0cbbeb5c6febbe498f4d4881da882f35bf02cd53e7c039b37",
+      "original_stream_bytes": 220065,
+      "slide_placement_pt": [
+        [
+          862.193,
+          231.005,
+          1128.585,
+          563.995
+        ]
+      ],
+      "extracted_image_path": "image-001-003.png",
+      "extracted_image_sha256": "286e40cddc32e2c3c1877d564aec643b2b05189ef29c58045327efedd2caf44f",
+      "soft_mask": {
+        "pdf_object_xref": 31,
+        "original_stream_path": "pdf_xref_31_original_smask_stream.bin",
+        "original_stream_sha256": "7524eec2c21f2eff85c1a76e1579445c5fe0da1e195a2062fbc0e95d6e025026",
+        "extracted_mask_path": "image-001-004.png"
+      }
+    },
+    {
+      "slide_number": 1,
+      "garment": "Clarette Plunge Underwired Bra",
+      "product_code": "AP12768400001",
+      "image_role": "product back",
+      "pdf_object_xref": 34,
+      "native_dimensions_px": [
+        576,
+        720
+      ],
+      "original_stream_path": "pdf_xref_34_original_stream.bin",
+      "original_stream_sha256": "efcc8d5bdc6379dba405ecf47e2fea24600af37c37f42871b04c0f9cc6277822",
+      "original_stream_bytes": 182702,
+      "slide_placement_pt": [
+        [
+          1137.6,
+          231.005,
+          1403.993,
+          563.995
+        ]
+      ],
+      "extracted_image_path": "image-001-005.png",
+      "extracted_image_sha256": "5c614a0d890221ebcd8c17a9d379693cbfeee969e1d749e5069c81c9af362a74",
+      "soft_mask": {
+        "pdf_object_xref": 33,
+        "original_stream_path": "pdf_xref_33_original_smask_stream.bin",
+        "original_stream_sha256": "4e5b438b398f1e81b6db023e38c4c15cf2c590c2ba3469c9ad23eedc29f66de8",
+        "extracted_mask_path": "image-001-006.png"
+      }
+    }
+  ],
+  "extraction_note": "Original source PDF bytes and each PDF image or soft-mask stream are preserved. JPEGs were extracted encoded; the extracted PNGs are decoded image representations, with original compressed streams separately preserved."
+}

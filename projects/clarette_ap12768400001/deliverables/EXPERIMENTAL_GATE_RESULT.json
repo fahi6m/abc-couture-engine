@@ -1,0 +1,19 @@
+{
+  "status": "FAIL",
+  "pdf": "projects/clarette_ap12768400001/deliverables/ABC_Clarette_AP12768400001_Dossier.pdf",
+  "pages": 7,
+  "issues": [
+    "PAGE_1_NOT_A3",
+    "PAGE_2_NOT_A3",
+    "PAGE_3_NOT_A3",
+    "PAGE_4_NOT_A3",
+    "PAGE_5_NOT_A3",
+    "PAGE_6_NOT_A3",
+    "PAGE_7_NOT_A3",
+    "REQUIRED_PAGE_MISSING:fashion_illustration",
+    "INSUFFICIENT_FASHION_ILLUSTRATION_PAGES"
+  ],
+  "visual_fidelity": "NOT_VERIFIED",
+  "protocol_completeness": "FAIL",
+  "human_review_supplied": false
+}
