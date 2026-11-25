@@ -20,10 +20,8 @@ def _file(path, data):
 def _inputs(tmp_path):
     protocol = tmp_path / "protocol.pdf"
     reference = tmp_path / "claramae.pdf"
-    parts = [tmp_path / "part1.pdf", tmp_path / "part2.pdf"]
     dossier = tmp_path / "dioni.pdf"
-    for path, pages in [(protocol, 12), (reference, 6), (parts[0], 28),
-                        (parts[1], 25), (dossier, 8)]:
+    for path, pages in [(protocol, 12), (reference, 6), (dossier, 8)]:
         doc = fitz.open()
         for i in range(pages):
             page = doc.new_page(width=1190.55, height=841.89)
@@ -38,7 +36,7 @@ def _inputs(tmp_path):
                                 "sections": [{"id": i, "title_it": f"Section {i}"}
                                              for i in range(1, 19)]}))
     return {"dossier": dossier, "reference": reference, "protocol": protocol,
-            "corpus": tuple(parts), "protocol_spec": spec, "source_dir": source,
+            "protocol_spec": spec, "source_dir": source,
             "output": tmp_path / "review"}
 
 
@@ -47,10 +45,9 @@ class ReviewPacketTests(unittest.TestCase):
         self.temp = tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
         self.args = _inputs(Path(self.temp.name))
-        protocol, reference, corpus = (self.args[k] for k in ("protocol", "reference", "corpus"))
+        protocol, reference = (self.args[k] for k in ("protocol", "reference"))
         for name, value in [("PROTOCOL_SHA", packet.digest(protocol)),
-                            ("CLARAMAE_SHA", packet.digest(reference)),
-                            ("CORPUS_SHAS", tuple(packet.digest(p) for p in corpus))]:
+                            ("CLARAMAE_SHA", packet.digest(reference))]:
             context = patch.object(packet, name, value)
             context.start()
             self.addCleanup(context.stop)

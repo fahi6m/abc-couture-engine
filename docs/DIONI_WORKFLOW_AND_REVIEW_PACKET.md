@@ -49,8 +49,6 @@ python -m engine.abc_review_packet \
   --dossier /path/to/actual/ABC_DIONI_A3_CANDIDATE_REVIEW.pdf \
   --reference kit/02_PERMANENT_REFERENCES/ABC_Claramae_6_Page_Structural_Reference.pdf \
   --protocol kit/02_PERMANENT_REFERENCES/ABC_Protocol_Original_Italian_18_Sections.pdf \
-  --corpus-part kit/02_PERMANENT_REFERENCES/ABC_Visual_Corpus_Part_1_Pages_01-28.pdf \
-  --corpus-part kit/02_PERMANENT_REFERENCES/ABC_Visual_Corpus_Part_2_Pages_29-53.pdf \
   --protocol-spec protocol/protocol_spec.json \
   --source-dir kit/03_OPTIONAL_TEST_GARMENT_DIONI/source_images \
   --output outputs/dioni-review-unique-run

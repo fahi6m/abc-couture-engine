@@ -16,10 +16,6 @@ from PIL import Image, ImageDraw, ImageOps
 
 PROTOCOL_SHA = "ecfa09248b1a90356d8e48c1c1e93df8cfd6ea2bff700806e98663c4af28d9f4"
 CLARAMAE_SHA = "0f9c56d62a5f83cfb6b28271c576b251df9cb8ba9f06d337ad4f12d81d37ec39"
-CORPUS_SHAS = (
-    "a575889c84dd376f76861cd42e806e9d267e5cbb918129502d011d083f01484f",
-    "5714805e7ee93d28c0820ea00e46118be57e34d10192b3ef622478f89717772a",
-)
 PAGE_ROLES = (
     "cover / index", "four-view couture", "design / materials / flats",
     "workmanship / decoration", "patterns / assembly", "atelier register",
@@ -61,30 +57,24 @@ def _panel(canvas: Image.Image, image: Image.Image, bounds: tuple[int, int, int,
 
 
 def build_review_packet(*, dossier: Path, reference: Path, protocol: Path,
-                        corpus: tuple[Path, Path], protocol_spec: Path,
+                        protocol_spec: Path,
                         source_dir: Path, output: Path) -> dict:
-    if len(corpus) != 2:
-        raise ReviewInputError("Exactly two corpus PDF parts are required")
     dossier, reference, protocol, protocol_spec, source_dir, output = map(
         lambda p: Path(p).resolve(),
         (dossier, reference, protocol, protocol_spec, source_dir, output))
-    corpus = tuple(Path(p).resolve() for p in corpus)
     if output.exists() and any(output.iterdir()):
         raise FileExistsError("Review output exists; use a new empty directory")
     if any(output == p or output.is_relative_to(p) for p in
-           (source_dir, dossier, reference, protocol, protocol_spec, *corpus)):
+           (source_dir, dossier, reference, protocol, protocol_spec)):
         raise ReviewInputError("Review output must be separate from source files")
     if not dossier.is_file() or not source_dir.is_dir():
         raise ReviewInputError("Actual dossier PDF and garment source directory required")
     authorities = {
         "italian_protocol": _verified(protocol, PROTOCOL_SHA, "Italian protocol"),
         "claramae_structure": _verified(reference, CLARAMAE_SHA, "Claramae reference"),
-        "visual_corpus": [_verified(p, sha, "53-page corpus part")
-                          for p, sha in zip(corpus, CORPUS_SHAS)],
     }
-    if (authorities["claramae_structure"]["pages"] != 6 or
-            [p["pages"] for p in authorities["visual_corpus"]] != [28, 25]):
-        raise ReviewInputError("Reference page counts differ from the six-page / 53-page contract")
+    if authorities["claramae_structure"]["pages"] != 6:
+        raise ReviewInputError("Reference page count differs from the six-page contract")
     spec = json.loads(protocol_spec.read_text(encoding="utf-8"))
     sections = spec.get("sections", [])
     if spec.get("source_sha256") != PROTOCOL_SHA or [s.get("id") for s in sections] != list(range(1, 19)):
@@ -171,14 +161,10 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Render ABC dossier versus exact Claramae pages for owner review")
     for name in ("dossier", "reference", "protocol", "protocol-spec", "source-dir", "output"):
         parser.add_argument("--" + name, required=True, type=Path)
-    parser.add_argument("--corpus-part", action="append", required=True, type=Path,
-                        help="Two PDF parts in order: pages 01–28 and 29–53")
     args = parser.parse_args()
-    if len(args.corpus_part) != 2:
-        parser.error("Exactly two --corpus-part inputs required")
     print(json.dumps(build_review_packet(
         dossier=args.dossier, reference=args.reference, protocol=args.protocol,
-        corpus=tuple(args.corpus_part), protocol_spec=args.protocol_spec,
+        protocol_spec=args.protocol_spec,
         source_dir=args.source_dir, output=args.output), indent=2))
     return 0
 

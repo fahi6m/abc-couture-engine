@@ -14,8 +14,12 @@ make the image-generation tool deterministic.
 
 ## Current workflow
 
-The Italian 18-section ABC Protocol and permanent references are retained as
-separate authorities. `engine.abc_start` ingests supplied garment evidence;
+For new dossiers, the owner's uploaded `ABC_PROTOCOL_REFERENCE.pdf` is the sole
+visual and layout reference. Its byte-identical repository copy is
+`references/approved/ABC_AP01_Claramae_Original_6_Page_A4_Reference.pdf`
+(SHA-256 `0f9c56d62a5f83cfb6b28271c576b251df9cb8ba9f06d337ad4f12d81d37ec39`).
+The Italian 18-section ABC Protocol supplies requirements, and the current
+garment's own photographs supply garment facts. `engine.abc_start` ingests supplied garment evidence;
 `engine.abc_assemble` assembles actual supplied artwork and original sources
 into an A3 candidate dossier; `engine.abc_review_packet` renders each dossier
 page beside the matching six-page Claramae structural example and opens an

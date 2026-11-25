@@ -12,7 +12,6 @@ import json
 from pathlib import Path
 
 from .abc_structural_reference import PAGE_ROLES, validate as validate_reference
-from .artwork_lock import verify_locked_artwork
 
 ROOT = Path(__file__).resolve().parents[1]
 REQUIRED_VIEWS = ("front", "true_side", "three_quarter", "back")
@@ -42,12 +41,8 @@ def prepare_production_jobs(manifest: dict, evidence_dir: Path, output_dir: Path
     output_dir = Path(output_dir).resolve()
     root = Path(root).resolve()
     ref = validate_reference(root)
-    # Original repository artwork locks apply to style reference, not garment facts.
-    if root != ROOT.resolve():
-        raise ProductionHandoffError("Only the current ABC repository may supply locked artwork")
-    style_path = verify_locked_artwork("abc_style_anchor").resolve()
-    if not style_path.is_relative_to(root):
-        raise ProductionHandoffError("Style reference escapes the ABC repository")
+    # The owner's exact six-page PDF supplies the drawing and layout example.
+    style_path = root / ref["path"]
     spec_path = root / "protocol/protocol_spec.json"
     spec = json.loads(spec_path.read_text(encoding="utf-8"))
     sections = spec.get("sections", [])
@@ -98,7 +93,7 @@ def prepare_production_jobs(manifest: dict, evidence_dir: Path, output_dir: Path
             "source_evidence_folder": str(evidence_dir),
             "source_authority": "CURRENT_GARMENT_REFERENCE_ONLY",
             "style_authority": {
-                "role": "ABC_DRAWING_LANGUAGE_ONLY_NEVER_GARMENT_EVIDENCE",
+                "role": "OWNER_SIX_PAGE_VISUAL_REFERENCE_NEVER_GARMENT_EVIDENCE",
                 "path": style_path.relative_to(root).as_posix(),
                 "sha256": _sha256(style_path),
             },
@@ -122,7 +117,7 @@ def prepare_production_jobs(manifest: dict, evidence_dir: Path, output_dir: Path
                     "required_views": list(REQUIRED_VIEWS),
                     "required_outputs": ["artwork/four_view_couture.png", "qc/four_view_source_comparison.json"],
                     "status": "NOT_GENERATED",
-                    "tool_stage": "Codex authorized image-generation tool; use style anchor and only this look's photos",
+                    "tool_stage": "Codex authorized image-generation tool; use the owner's six-page visual reference and this look's photos",
                     "instructions": (
                         "Generate genuine high-quality front, true side, three-quarter and back "
                         "ABC illustrations of the CURRENT garment. Do not repurpose Claramae or "
