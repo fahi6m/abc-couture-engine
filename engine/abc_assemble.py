@@ -19,7 +19,6 @@ from PIL import Image
 
 from .abc_structural_reference import PAGE_ROLES, validate as validate_structure
 from .abc_source_handoff import A3, PROTOCOL_SHA, digest
-from .artwork_lock import verify_locked_artwork
 
 ROOT = Path(__file__).resolve().parents[1]
 COL = (0.14, 0.14, 0.14)
@@ -177,14 +176,13 @@ def build(manifest_file: Path, output_dir: Path, *, root: Path = ROOT) -> dict:
     output_dir = Path(output_dir).resolve()
     if output_dir.exists() and any(output_dir.iterdir()):
         raise FileExistsError("Refuse to replace an existing ABC Dossier or owner review")
-    # Verify permanent and locked authorities before validating current look.
+    # Verify the owner's six-page visual reference and Italian requirements.
     structural = validate_structure(root)
     spec = json.loads((root / "protocol/protocol_spec.json").read_text(encoding="utf-8"))
     if spec.get("source_sha256") != PROTOCOL_SHA:
         raise DossierAssemblyError("Italian ABC Protocol hash has changed")
     if digest(root / "protocol/source/ABC_Protocol_original.pdf") != PROTOCOL_SHA:
         raise DossierAssemblyError("Original Italian Protocol bytes have changed")
-    verify_locked_artwork("abc_style_anchor")
     if not manifest_file.is_file():
         raise DossierAssemblyError("No real artwork manifest supplied")
     cfg = json.loads(manifest_file.read_text(encoding="utf-8"))

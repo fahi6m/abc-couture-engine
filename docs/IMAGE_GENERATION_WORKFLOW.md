@@ -36,7 +36,7 @@ can reduce drift, but it cannot guarantee an identical model or finish.
 
 For every new attempt:
 
-1. Use the locked style anchor as a *style* reference and the real garment
+1. Use the owner's locked six-page PDF as a *style* reference and the real garment
    photographs as *design* references. Keep those roles explicit in the prompt.
 2. Save each generated candidate under a **new** filename. Never copy it over
    a locked illustration, original photograph, or current PDF image.

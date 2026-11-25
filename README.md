@@ -2,12 +2,10 @@
 
 ## Illustration stability
 
-The first user-shown four-view black-dress image is pinned as the ABC style
-anchor. The second user-shown gold-skirt image is retained as a separate
-comparison snapshot. Selected artwork is recorded by path, SHA-256, and native
-dimensions in `config/artwork_locks.json`; PDF renderers reject altered image
-bytes. New image generations must use new filenames and pass visual review
-before a selected image is deliberately changed. See
+Historical black-dress and gold-skirt illustrations remain pinned in
+`config/artwork_locks.json` for their existing project renderers. New ABC
+dossiers use the owner's six-page PDF as their visual reference. New image
+generations use new filenames and pass visual review. See
 `docs/IMAGE_GENERATION_WORKFLOW.md` and run `python -m engine.artwork_lock` to
 check the current locks. The lock preserves exact selected pixels; it does not
 make the image-generation tool deterministic.
