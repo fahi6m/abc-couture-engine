@@ -1,0 +1,73 @@
+{
+  "source_pdf_sha256": "ad99051aebe44e02b4364ba8884ac02e7f187ae25fafc8e1c984d32d99dc0140",
+  "product": "Bordelle The Essentials Mesh Plunge Wire Bra",
+  "style_number": "SS27B14RA",
+  "colour": "Raspberry",
+  "source_images": [
+    {
+      "file": "01_22.jpeg",
+      "sha256": "2bfd22d99e71a7aa634ba3e1221c66f7e995b52f1b03a9a04deac860c1dcdbeb",
+      "native_pixels": [
+        600,
+        900
+      ]
+    },
+    {
+      "file": "02_24.jpeg",
+      "sha256": "cac5580f4672867281196d5335e2c954b31fce184c01918e6fbf0474d738dd39",
+      "native_pixels": [
+        600,
+        900
+      ]
+    },
+    {
+      "file": "03_25.jpeg",
+      "sha256": "bd175f3ef9aca7d446f71f009af8ffe59da564c21b6094cf1ee36b17d138a91c",
+      "native_pixels": [
+        600,
+        900
+      ]
+    },
+    {
+      "file": "04_26.jpeg",
+      "sha256": "e24b60a5defc3d22e0610739d59470b5a2149ee44001faabbdbbe9cfba060049",
+      "native_pixels": [
+        600,
+        900
+      ]
+    },
+    {
+      "file": "05_27.jpeg",
+      "sha256": "f66b87c8e9b3e61664a12d0d4c790d72a0f4524d675d817e3c6f81d500f06ca5",
+      "native_pixels": [
+        600,
+        900
+      ]
+    },
+    {
+      "file": "06_28.jpeg",
+      "sha256": "4324b01c5552d4d046659e78d4979d1146f12ecb8a59feb4f7ecacc1a14eda14",
+      "native_pixels": [
+        600,
+        900
+      ]
+    },
+    {
+      "file": "07_29.jpeg",
+      "sha256": "af3ec8c8cba61a395a346fe6a81ea1b11e03b3cc9c4a9bdfa63824fd72e4e95f",
+      "native_pixels": [
+        600,
+        900
+      ]
+    },
+    {
+      "file": "08_30.jpeg",
+      "sha256": "aa52613ad2935ccd90c207ec2553702d94dcb3de87a942a312d3233cee2c4c3a",
+      "native_pixels": [
+        600,
+        900
+      ]
+    }
+  ],
+  "status": "PARTIAL / OWNER REVIEW REQUIRED"
+}

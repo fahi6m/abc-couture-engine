@@ -1,0 +1,260 @@
+{
+  "status": "OWNER_REVIEW_REQUIRED_NOT_APPROVED",
+  "factory_ready": false,
+  "dossier": {
+    "name": "BORDELLE_SS27B14RA_A3_REVIEW_NOT_APPROVED.pdf",
+    "sha256": "195934b46ea04e81ac2802d8c7fc482c10fb01b6e6aae62fa4e6ed88fead933f",
+    "pages": 7
+  },
+  "authorities": {
+    "italian_protocol": {
+      "name": "ABC_Protocol_original.pdf",
+      "sha256": "ecfa09248b1a90356d8e48c1c1e93df8cfd6ea2bff700806e98663c4af28d9f4",
+      "pages": 12
+    },
+    "claramae_structure": {
+      "name": "ABC_AP01_Claramae_Original_6_Page_A4_Reference.pdf",
+      "sha256": "0f9c56d62a5f83cfb6b28271c576b251df9cb8ba9f06d337ad4f12d81d37ec39",
+      "pages": 6
+    }
+  },
+  "source_images": [
+    {
+      "name": "01_22.jpeg",
+      "sha256": "2bfd22d99e71a7aa634ba3e1221c66f7e995b52f1b03a9a04deac860c1dcdbeb",
+      "native_pixels": [
+        600,
+        900
+      ]
+    },
+    {
+      "name": "02_24.jpeg",
+      "sha256": "cac5580f4672867281196d5335e2c954b31fce184c01918e6fbf0474d738dd39",
+      "native_pixels": [
+        600,
+        900
+      ]
+    },
+    {
+      "name": "03_25.jpeg",
+      "sha256": "bd175f3ef9aca7d446f71f009af8ffe59da564c21b6094cf1ee36b17d138a91c",
+      "native_pixels": [
+        600,
+        900
+      ]
+    },
+    {
+      "name": "04_26.jpeg",
+      "sha256": "e24b60a5defc3d22e0610739d59470b5a2149ee44001faabbdbbe9cfba060049",
+      "native_pixels": [
+        600,
+        900
+      ]
+    },
+    {
+      "name": "05_27.jpeg",
+      "sha256": "f66b87c8e9b3e61664a12d0d4c790d72a0f4524d675d817e3c6f81d500f06ca5",
+      "native_pixels": [
+        600,
+        900
+      ]
+    },
+    {
+      "name": "06_28.jpeg",
+      "sha256": "4324b01c5552d4d046659e78d4979d1146f12ecb8a59feb4f7ecacc1a14eda14",
+      "native_pixels": [
+        600,
+        900
+      ]
+    },
+    {
+      "name": "07_29.jpeg",
+      "sha256": "af3ec8c8cba61a395a346fe6a81ea1b11e03b3cc9c4a9bdfa63824fd72e4e95f",
+      "native_pixels": [
+        600,
+        900
+      ]
+    },
+    {
+      "name": "08_30.jpeg",
+      "sha256": "aa52613ad2935ccd90c207ec2553702d94dcb3de87a942a312d3233cee2c4c3a",
+      "native_pixels": [
+        600,
+        900
+      ]
+    }
+  ],
+  "page_comparisons": [
+    {
+      "dossier_page": 1,
+      "role": "cover / index",
+      "reference_page": null,
+      "text_present": true,
+      "embedded_images": 2,
+      "visual_comparison": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "dossier_page": 2,
+      "role": "four-view couture",
+      "reference_page": 1,
+      "text_present": true,
+      "embedded_images": 4,
+      "visual_comparison": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "dossier_page": 3,
+      "role": "design / materials / flats",
+      "reference_page": 2,
+      "text_present": true,
+      "embedded_images": 2,
+      "visual_comparison": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "dossier_page": 4,
+      "role": "workmanship / decoration",
+      "reference_page": 3,
+      "text_present": true,
+      "embedded_images": 3,
+      "visual_comparison": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "dossier_page": 5,
+      "role": "patterns / assembly",
+      "reference_page": 4,
+      "text_present": true,
+      "embedded_images": 0,
+      "visual_comparison": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "dossier_page": 6,
+      "role": "atelier register",
+      "reference_page": 5,
+      "text_present": true,
+      "embedded_images": 0,
+      "visual_comparison": "PENDING_HUMAN_REVIEW"
+    },
+    {
+      "dossier_page": 7,
+      "role": "original photographs",
+      "reference_page": 6,
+      "text_present": true,
+      "embedded_images": 8,
+      "visual_comparison": "PENDING_HUMAN_REVIEW"
+    }
+  ],
+  "protocol_18_sections": [
+    {
+      "section": 1,
+      "title_it": "OBIETTIVO DEL PROTOCOLLO ABC",
+      "status": "PENDING_EVIDENCE_REVIEW",
+      "evidence": null
+    },
+    {
+      "section": 2,
+      "title_it": "QUANTE PAGINE DEVI GENERARE",
+      "status": "PENDING_EVIDENCE_REVIEW",
+      "evidence": null
+    },
+    {
+      "section": 3,
+      "title_it": "SEQUENZA DEL PDF",
+      "status": "PENDING_EVIDENCE_REVIEW",
+      "evidence": null
+    },
+    {
+      "section": 4,
+      "title_it": "COPERTINA VISIVA OBBLIGATORIA",
+      "status": "PENDING_EVIDENCE_REVIEW",
+      "evidence": null
+    },
+    {
+      "section": 5,
+      "title_it": "TAVOLA 1 — ILLUSTRAZIONE COUTURE COMPLETA",
+      "status": "PENDING_EVIDENCE_REVIEW",
+      "evidence": null
+    },
+    {
+      "section": 6,
+      "title_it": "TAVOLA 2 — DISEGNI TECNICI, CARTAMODELLO E MATERIALI",
+      "status": "PENDING_EVIDENCE_REVIEW",
+      "evidence": null
+    },
+    {
+      "section": 7,
+      "title_it": "TAVOLA 3 — LAVORAZIONI, COSTRUZIONE E ACCESSORI",
+      "status": "PENDING_EVIDENCE_REVIEW",
+      "evidence": null
+    },
+    {
+      "section": 8,
+      "title_it": "TAVOLA 4 — IMMAGINI ORIGINALI E CONFRONTO",
+      "status": "PENDING_EVIDENCE_REVIEW",
+      "evidence": null
+    },
+    {
+      "section": 9,
+      "title_it": "TAVOLE SUPPLEMENTARI",
+      "status": "PENDING_EVIDENCE_REVIEW",
+      "evidence": null
+    },
+    {
+      "section": 10,
+      "title_it": "FEDELTÀ AL CAPO ORIGINALE",
+      "status": "PENDING_EVIDENCE_REVIEW",
+      "evidence": null
+    },
+    {
+      "section": 11,
+      "title_it": "MODELLA E STILE DEL DISEGNO",
+      "status": "PENDING_EVIDENCE_REVIEW",
+      "evidence": null
+    },
+    {
+      "section": 12,
+      "title_it": "TRASPARENZE E STRATI DI COPERTURA",
+      "status": "PENDING_EVIDENCE_REVIEW",
+      "evidence": null
+    },
+    {
+      "section": 13,
+      "title_it": "TESSUTI, PIZZI, RICAMI E STAMPE",
+      "status": "PENDING_EVIDENCE_REVIEW",
+      "evidence": null
+    },
+    {
+      "section": 14,
+      "title_it": "SCARPE E ACCESSORI",
+      "status": "PENDING_EVIDENCE_REVIEW",
+      "evidence": null
+    },
+    {
+      "section": 15,
+      "title_it": "REGISTRO TESSUTI, MATERIALI E COLORI",
+      "status": "PENDING_EVIDENCE_REVIEW",
+      "evidence": null
+    },
+    {
+      "section": 16,
+      "title_it": "COSTRUZIONE, MISURE E DATI DA CONFERMARE",
+      "status": "PENDING_EVIDENCE_REVIEW",
+      "evidence": null
+    },
+    {
+      "section": 17,
+      "title_it": "ALTISSIMA DEFINIZIONE E IMPAGINAZIONE",
+      "status": "PENDING_EVIDENCE_REVIEW",
+      "evidence": null
+    },
+    {
+      "section": 18,
+      "title_it": "CONTROLLO FINALE E CONSEGNA",
+      "status": "PENDING_EVIDENCE_REVIEW",
+      "evidence": null
+    }
+  ],
+  "limitations": [
+    "Page renders enable visual comparison but do not certify fidelity.",
+    "External photographs do not establish physical cut pieces or hidden construction.",
+    "Owner and atelier must record actual evidence before any section passes."
+  ]
+}

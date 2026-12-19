@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "engine": "abc-couture-engine",
+  "run_mode": "ABC_START_EXISTING_ENGINE",
+  "look_id": "ABC-SRC-001",
+  "product_identity": {
+    "brand": "TBC",
+    "name": "The Essentials Mesh Plunge Wire Bra £228.00",
+    "sku": null,
+    "variant": null,
+    "category_source": "BORDELLE · BRAS · 005 / 199",
+    "currency": null,
+    "price": null
+  },
+  "source_pages": [
+    1
+  ],
+  "source_photographs": [
+    {
+      "relative_to_evidence": "ABC-SRC-001_ABC-SRC-001/source_photos/p001_001_4324b01c5552.jpeg",
+      "sha256": "4324b01c5552d4d046659e78d4979d1146f12ecb8a59feb4f7ecacc1a14eda14",
+      "pixel_size": [
+        600,
+        900
+      ],
+      "source_kind": "PDF_EMBEDDED_IMAGE_NOT_VERIFIED_WEBSITE_MASTER",
+      "source_page": 1,
+      "status": "SUPPLIED_SOURCE_BYTES_VERIFIED_NOT_WEBSITE_MASTER"
+    },
+    {
+      "relative_to_evidence": "ABC-SRC-001_ABC-SRC-001/source_photos/p001_002_af3ec8c8cba6.jpeg",
+      "sha256": "af3ec8c8cba61a395a346fe6a81ea1b11e03b3cc9c4a9bdfa63824fd72e4e95f",
+      "pixel_size": [
+        600,
+        900
+      ],
+      "source_kind": "PDF_EMBEDDED_IMAGE_NOT_VERIFIED_WEBSITE_MASTER",
+      "source_page": 1,
+      "status": "SUPPLIED_SOURCE_BYTES_VERIFIED_NOT_WEBSITE_MASTER"
+    },
+    {
+      "relative_to_evidence": "ABC-SRC-001_ABC-SRC-001/source_photos/p001_003_aa52613ad293.jpeg",
+      "sha256": "aa52613ad2935ccd90c207ec2553702d94dcb3de87a942a312d3233cee2c4c3a",
+      "pixel_size": [
+        600,
+        900
+      ],
+      "source_kind": "PDF_EMBEDDED_IMAGE_NOT_VERIFIED_WEBSITE_MASTER",
+      "source_page": 1,
+      "status": "SUPPLIED_SOURCE_BYTES_VERIFIED_NOT_WEBSITE_MASTER"
+    },
+    {
+      "relative_to_evidence": "ABC-SRC-001_ABC-SRC-001/source_photos/p001_004_2bfd22d99e71.jpeg",
+      "sha256": "2bfd22d99e71a7aa634ba3e1221c66f7e995b52f1b03a9a04deac860c1dcdbeb",
+      "pixel_size": [
+        600,
+        900
+      ],
+      "source_kind": "PDF_EMBEDDED_IMAGE_NOT_VERIFIED_WEBSITE_MASTER",
+      "source_page": 1,
+      "status": "SUPPLIED_SOURCE_BYTES_VERIFIED_NOT_WEBSITE_MASTER"
+    },
+    {
+      "relative_to_evidence": "ABC-SRC-001_ABC-SRC-001/source_photos/p001_005_cac5580f4672.jpeg",
+      "sha256": "cac5580f4672867281196d5335e2c954b31fce184c01918e6fbf0474d738dd39",
+      "pixel_size": [
+        600,
+        900
+      ],
+      "source_kind": "PDF_EMBEDDED_IMAGE_NOT_VERIFIED_WEBSITE_MASTER",
+      "source_page": 1,
+      "status": "SUPPLIED_SOURCE_BYTES_VERIFIED_NOT_WEBSITE_MASTER"
+    },
+    {
+      "relative_to_evidence": "ABC-SRC-001_ABC-SRC-001/source_photos/p001_006_bd175f3ef9ac.jpeg",
+      "sha256": "bd175f3ef9aca7d446f71f009af8ffe59da564c21b6094cf1ee36b17d138a91c",
+      "pixel_size": [
+        600,
+        900
+      ],
+      "source_kind": "PDF_EMBEDDED_IMAGE_NOT_VERIFIED_WEBSITE_MASTER",
+      "source_page": 1,
+      "status": "SUPPLIED_SOURCE_BYTES_VERIFIED_NOT_WEBSITE_MASTER"
+    },
+    {
+      "relative_to_evidence": "ABC-SRC-001_ABC-SRC-001/source_photos/p001_007_e24b60a5defc.jpeg",
+      "sha256": "e24b60a5defc3d22e0610739d59470b5a2149ee44001faabbdbbe9cfba060049",
+      "pixel_size": [
+        600,
+        900
+      ],
+      "source_kind": "PDF_EMBEDDED_IMAGE_NOT_VERIFIED_WEBSITE_MASTER",
+      "source_page": 1,
+      "status": "SUPPLIED_SOURCE_BYTES_VERIFIED_NOT_WEBSITE_MASTER"
+    },
+    {
+      "relative_to_evidence": "ABC-SRC-001_ABC-SRC-001/source_photos/p001_008_f66b87c8e9b3.jpeg",
+      "sha256": "f66b87c8e9b3e61664a12d0d4c790d72a0f4524d675d817e3c6f81d500f06ca5",
+      "pixel_size": [
+        600,
+        900
+      ],
+      "source_kind": "PDF_EMBEDDED_IMAGE_NOT_VERIFIED_WEBSITE_MASTER",
+      "source_page": 1,
+      "status": "SUPPLIED_SOURCE_BYTES_VERIFIED_NOT_WEBSITE_MASTER"
+    }
+  ],
+  "source_photo_count": 8,
+  "source_evidence_folder": "/workspace/work/abc-couture-engine/projects/bordelle_ss27b14ra/intake/evidence",
+  "source_authority": "CURRENT_GARMENT_REFERENCE_ONLY",
+  "style_authority": {
+    "role": "OWNER_SIX_PAGE_VISUAL_REFERENCE_NEVER_GARMENT_EVIDENCE",
+    "path": "references/approved/ABC_AP01_Claramae_Original_6_Page_A4_Reference.pdf",
+    "sha256": "0f9c56d62a5f83cfb6b28271c576b251df9cb8ba9f06d337ad4f12d81d37ec39"
+  },
+  "structural_authority": {
+    "path": "references/approved/ABC_AP01_Claramae_Original_6_Page_A4_Reference.pdf",
+    "sha256": "0f9c56d62a5f83cfb6b28271c576b251df9cb8ba9f06d337ad4f12d81d37ec39",
+    "roles_in_order": [
+      "four_view_couture",
+      "design_materials_flats",
+      "workmanship_detail",
+      "pattern_assembly",
+      "atelier_register",
+      "original_photographs"
+    ],
+    "scope": "Six-page A4 Claramae structural reference; adapt to A3 dossier without changing garment identity"
+  },
+  "protocol_authority": {
+    "path": "protocol/source/ABC_Protocol_original.pdf",
+    "sha256": "ecfa09248b1a90356d8e48c1c1e93df8cfd6ea2bff700806e98663c4af28d9f4",
+    "sections": [
+      {
+        "id": 1,
+        "title_it": "OBIETTIVO DEL PROTOCOLLO ABC",
+        "module": "project_initialization",
+        "status": "NOT_REVIEWED"
+      },
+      {
+        "id": 2,
+        "title_it": "QUANTE PAGINE DEVI GENERARE",
+        "module": "page_planning",
+        "status": "NOT_REVIEWED"
+      },
+      {
+        "id": 3,
+        "title_it": "SEQUENZA DEL PDF",
+        "module": "pdf_sequence",
+        "status": "NOT_REVIEWED"
+      },
+      {
+        "id": 4,
+        "title_it": "COPERTINA VISIVA OBBLIGATORIA",
+        "module": "cover",
+        "status": "NOT_REVIEWED"
+      },
+      {
+        "id": 5,
+        "title_it": "TAVOLA 1 — ILLUSTRAZIONE COUTURE COMPLETA",
+        "module": "fashion_illustration",
+        "status": "NOT_REVIEWED"
+      },
+      {
+        "id": 6,
+        "title_it": "TAVOLA 2 — DISEGNI TECNICI, CARTAMODELLO E MATERIALI",
+        "module": "technical_drawing",
+        "status": "NOT_REVIEWED"
+      },
+      {
+        "id": 7,
+        "title_it": "TAVOLA 3 — LAVORAZIONI, COSTRUZIONE E ACCESSORI",
+        "module": "construction_details",
+        "status": "NOT_REVIEWED"
+      },
+      {
+        "id": 8,
+        "title_it": "TAVOLA 4 — IMMAGINI ORIGINALI E CONFRONTO",
+        "module": "original_references",
+        "status": "NOT_REVIEWED"
+      },
+      {
+        "id": 9,
+        "title_it": "TAVOLE SUPPLEMENTARI",
+        "module": "supplementary_pages",
+        "status": "NOT_REVIEWED"
+      },
+      {
+        "id": 10,
+        "title_it": "FEDELTÀ AL CAPO ORIGINALE",
+        "module": "fidelity",
+        "status": "NOT_REVIEWED"
+      },
+      {
+        "id": 11,
+        "title_it": "MODELLA E STILE DEL DISEGNO",
+        "module": "illustration_style",
+        "status": "NOT_REVIEWED"
+      },
+      {
+        "id": 12,
+        "title_it": "TRASPARENZE E STRATI DI COPERTURA",
+        "module": "transparency_layers",
+        "status": "NOT_REVIEWED"
+      },
+      {
+        "id": 13,
+        "title_it": "TESSUTI, PIZZI, RICAMI E STAMPE",
+        "module": "materials_and_surface",
+        "status": "NOT_REVIEWED"
+      },
+      {
+        "id": 14,
+        "title_it": "SCARPE E ACCESSORI",
+        "module": "accessories",
+        "status": "NOT_REVIEWED"
+      },
+      {
+        "id": 15,
+        "title_it": "REGISTRO TESSUTI, MATERIALI E COLORI",
+        "module": "material_register",
+        "status": "NOT_REVIEWED"
+      },
+      {
+        "id": 16,
+        "title_it": "COSTRUZIONE, MISURE E DATI DA CONFERMARE",
+        "module": "measurement_and_confirmation",
+        "status": "NOT_REVIEWED"
+      },
+      {
+        "id": 17,
+        "title_it": "ALTISSIMA DEFINIZIONE E IMPAGINAZIONE",
+        "module": "render_and_layout_qc",
+        "status": "NOT_REVIEWED"
+      },
+      {
+        "id": 18,
+        "title_it": "CONTROLLO FINALE E CONSEGNA",
+        "module": "final_delivery_qc",
+        "status": "NOT_REVIEWED"
+      }
+    ]
+  },
+  "production_stages": [
+    {
+      "id": "four_view_couture",
+      "reference_page_role": "four_view_couture",
+      "required_views": [
+        "front",
+        "true_side",
+        "three_quarter",
+        "back"
+      ],
+      "required_outputs": [
+        "artwork/four_view_couture.png",
+        "qc/four_view_source_comparison.json"
+      ],
+      "status": "NOT_GENERATED",
+      "tool_stage": "Codex authorized image-generation tool; use the owner's six-page visual reference and this look's photos",
+      "instructions": "Generate genuine high-quality front, true side, three-quarter and back ABC illustrations of the CURRENT garment. Do not repurpose Claramae or other garments. Mark unseen construction PROPOSED / TBC. Human visual review is required."
+    },
+    {
+      "id": "design_materials_flats",
+      "reference_page_role": "design_materials_flats",
+      "required_outputs": [
+        "technical/front_flat.svg",
+        "technical/back_flat.svg",
+        "register/materials.json"
+      ],
+      "status": "NOT_GENERATED",
+      "instructions": "Draw garment-specific front and back flats and source-grounded fabric/trim register."
+    },
+    {
+      "id": "workmanship_detail",
+      "reference_page_role": "workmanship_detail",
+      "required_outputs": [
+        "technical/construction_studies.svg"
+      ],
+      "status": "NOT_GENERATED",
+      "instructions": "Draw actual supported stitches, layers and closures; unseen internals remain TBC."
+    },
+    {
+      "id": "pattern_assembly",
+      "reference_page_role": "pattern_assembly",
+      "required_outputs": [
+        "patterns/concept_pieces.svg",
+        "technical/assembly_steps.svg"
+      ],
+      "status": "NOT_GENERATED",
+      "instructions": "Create garment-specific editable concept pieces. Never claim graded or factory-ready."
+    },
+    {
+      "id": "atelier_register",
+      "reference_page_role": "atelier_register",
+      "required_outputs": [
+        "register/specification.json",
+        "register/fabric_trim_colour.json"
+      ],
+      "status": "NOT_GENERATED",
+      "instructions": "Every physical measurement, fibre percentage and Pantone remains LAB MUST CONFIRM unless sourced."
+    },
+    {
+      "id": "original_photographs",
+      "reference_page_role": "original_photographs",
+      "required_outputs": [
+        "ABC-SRC-001_ABC-SRC-001/source_photos/p001_001_4324b01c5552.jpeg",
+        "ABC-SRC-001_ABC-SRC-001/source_photos/p001_002_af3ec8c8cba6.jpeg",
+        "ABC-SRC-001_ABC-SRC-001/source_photos/p001_003_aa52613ad293.jpeg",
+        "ABC-SRC-001_ABC-SRC-001/source_photos/p001_004_2bfd22d99e71.jpeg",
+        "ABC-SRC-001_ABC-SRC-001/source_photos/p001_005_cac5580f4672.jpeg",
+        "ABC-SRC-001_ABC-SRC-001/source_photos/p001_006_bd175f3ef9ac.jpeg",
+        "ABC-SRC-001_ABC-SRC-001/source_photos/p001_007_e24b60a5defc.jpeg",
+        "ABC-SRC-001_ABC-SRC-001/source_photos/p001_008_f66b87c8e9b3.jpeg"
+      ],
+      "status": "SOURCE_BYTES_VERIFIED",
+      "instructions": "Use each supplied original byte-identical photograph; do not replace it with thumbnails."
+    }
+  ],
+  "dossier_required_output": "ABC_ABC-SRC-001_Dossier_A3_REVIEW.pdf",
+  "owner_approval": false,
+  "factory_pattern_ready": false,
+  "release_status": "PRODUCTION_BLOCKED_UNTIL_REAL_ARTWORK_AND_TECHNICAL_ASSETS",
+  "instructions_for_codex": "For ABC-SRC-001 (The Essentials Mesh Plunge Wire Bra £228.00), execute ORIGINAL ABC Protocol. Do not stop after source review. Invoke actually available authorized art tools for the four distinct views, then create garment-specific technical SVGs, material registers and A3 layout. Inspect every rendered page against the permanent six-page structural reference; run all 18 Protocol gates and owner review. Never present missing visuals as a finished dossier."
+}

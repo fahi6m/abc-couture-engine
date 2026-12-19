@@ -1,0 +1,265 @@
+{
+  "product": "The Essentials Mesh Plunge Wire Bra / SS27B14RA",
+  "source_sha256": "ad99051aebe44e02b4364ba8884ac02e7f187ae25fafc8e1c984d32d99dc0140",
+  "reference_sha256": "0f9c56d62a5f83cfb6b28271c576b251df9cb8ba9f06d337ad4f12d81d37ec39",
+  "pages": 7,
+  "pdf_valid": true,
+  "svg_valid": true,
+  "source_images_preserved": 8,
+  "image_placements": [
+    {
+      "page": 1,
+      "native_px": [
+        600,
+        900
+      ],
+      "effective_ppi": 123.4
+    },
+    {
+      "page": 1,
+      "native_px": [
+        600,
+        900
+      ],
+      "effective_ppi": 153.6
+    },
+    {
+      "page": 2,
+      "native_px": [
+        600,
+        900
+      ],
+      "effective_ppi": 172.8
+    },
+    {
+      "page": 2,
+      "native_px": [
+        600,
+        900
+      ],
+      "effective_ppi": 172.8
+    },
+    {
+      "page": 2,
+      "native_px": [
+        600,
+        900
+      ],
+      "effective_ppi": 172.8
+    },
+    {
+      "page": 2,
+      "native_px": [
+        600,
+        900
+      ],
+      "effective_ppi": 172.8
+    },
+    {
+      "page": 3,
+      "native_px": [
+        600,
+        900
+      ],
+      "effective_ppi": 247.3
+    },
+    {
+      "page": 3,
+      "native_px": [
+        600,
+        900
+      ],
+      "effective_ppi": 247.3
+    },
+    {
+      "page": 4,
+      "native_px": [
+        398,
+        390
+      ],
+      "effective_ppi": 95.5
+    },
+    {
+      "page": 4,
+      "native_px": [
+        370,
+        385
+      ],
+      "effective_ppi": 88.8
+    },
+    {
+      "page": 4,
+      "native_px": [
+        390,
+        185
+      ],
+      "effective_ppi": 93.6
+    },
+    {
+      "page": 7,
+      "native_px": [
+        600,
+        900
+      ],
+      "effective_ppi": 216.0
+    },
+    {
+      "page": 7,
+      "native_px": [
+        600,
+        900
+      ],
+      "effective_ppi": 216.0
+    },
+    {
+      "page": 7,
+      "native_px": [
+        600,
+        900
+      ],
+      "effective_ppi": 216.0
+    },
+    {
+      "page": 7,
+      "native_px": [
+        600,
+        900
+      ],
+      "effective_ppi": 216.0
+    },
+    {
+      "page": 7,
+      "native_px": [
+        600,
+        900
+      ],
+      "effective_ppi": 216.0
+    },
+    {
+      "page": 7,
+      "native_px": [
+        600,
+        900
+      ],
+      "effective_ppi": 216.0
+    },
+    {
+      "page": 7,
+      "native_px": [
+        600,
+        900
+      ],
+      "effective_ppi": 216.0
+    },
+    {
+      "page": 7,
+      "native_px": [
+        600,
+        900
+      ],
+      "effective_ppi": 216.0
+    }
+  ],
+  "proof_note": "300/600 DPI page renders do not increase source image detail.",
+  "visual_parity": "PARTIAL",
+  "technical_evidence": "PARTIAL",
+  "dossier_integration": "PASS / standalone Bordelle dossier",
+  "blocking_findings": [
+    "Four illustrated couture views have not been completed or source-reviewed.",
+    "Vector flats are simplified exterior studies; physical cut pieces, hidden layers and fit remain unverified.",
+    "The reference has finer construction drawing, fabric rendering and editorial detail."
+  ],
+  "owner_approval": false,
+  "protocol_sections": [
+    {
+      "id": 1,
+      "title_it": "OBIETTIVO DEL PROTOCOLLO ABC",
+      "status": "PENDING_EVIDENCE_REVIEW"
+    },
+    {
+      "id": 2,
+      "title_it": "QUANTE PAGINE DEVI GENERARE",
+      "status": "PENDING_EVIDENCE_REVIEW"
+    },
+    {
+      "id": 3,
+      "title_it": "SEQUENZA DEL PDF",
+      "status": "PENDING_EVIDENCE_REVIEW"
+    },
+    {
+      "id": 4,
+      "title_it": "COPERTINA VISIVA OBBLIGATORIA",
+      "status": "PENDING_EVIDENCE_REVIEW"
+    },
+    {
+      "id": 5,
+      "title_it": "TAVOLA 1 \u2014 ILLUSTRAZIONE COUTURE COMPLETA",
+      "status": "PENDING_EVIDENCE_REVIEW"
+    },
+    {
+      "id": 6,
+      "title_it": "TAVOLA 2 \u2014 DISEGNI TECNICI, CARTAMODELLO E MATERIALI",
+      "status": "PENDING_EVIDENCE_REVIEW"
+    },
+    {
+      "id": 7,
+      "title_it": "TAVOLA 3 \u2014 LAVORAZIONI, COSTRUZIONE E ACCESSORI",
+      "status": "PENDING_EVIDENCE_REVIEW"
+    },
+    {
+      "id": 8,
+      "title_it": "TAVOLA 4 \u2014 IMMAGINI ORIGINALI E CONFRONTO",
+      "status": "PENDING_EVIDENCE_REVIEW"
+    },
+    {
+      "id": 9,
+      "title_it": "TAVOLE SUPPLEMENTARI",
+      "status": "PENDING_EVIDENCE_REVIEW"
+    },
+    {
+      "id": 10,
+      "title_it": "FEDELT\u00c0 AL CAPO ORIGINALE",
+      "status": "PENDING_EVIDENCE_REVIEW"
+    },
+    {
+      "id": 11,
+      "title_it": "MODELLA E STILE DEL DISEGNO",
+      "status": "PENDING_EVIDENCE_REVIEW"
+    },
+    {
+      "id": 12,
+      "title_it": "TRASPARENZE E STRATI DI COPERTURA",
+      "status": "PENDING_EVIDENCE_REVIEW"
+    },
+    {
+      "id": 13,
+      "title_it": "TESSUTI, PIZZI, RICAMI E STAMPE",
+      "status": "PENDING_EVIDENCE_REVIEW"
+    },
+    {
+      "id": 14,
+      "title_it": "SCARPE E ACCESSORI",
+      "status": "PENDING_EVIDENCE_REVIEW"
+    },
+    {
+      "id": 15,
+      "title_it": "REGISTRO TESSUTI, MATERIALI E COLORI",
+      "status": "PENDING_EVIDENCE_REVIEW"
+    },
+    {
+      "id": 16,
+      "title_it": "COSTRUZIONE, MISURE E DATI DA CONFERMARE",
+      "status": "PENDING_EVIDENCE_REVIEW"
+    },
+    {
+      "id": 17,
+      "title_it": "ALTISSIMA DEFINIZIONE E IMPAGINAZIONE",
+      "status": "PENDING_EVIDENCE_REVIEW"
+    },
+    {
+      "id": 18,
+      "title_it": "CONTROLLO FINALE E CONSEGNA",
+      "status": "PENDING_EVIDENCE_REVIEW"
+    }
+  ]
+}

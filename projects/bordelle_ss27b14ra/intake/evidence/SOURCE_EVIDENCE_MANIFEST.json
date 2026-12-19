@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "mode": "ABC_REFERENCE_PDF_MODE",
+  "source_pdf_name": "Bordelle - Bras - 5no.pdf",
+  "source_pdf_sha256": "ad99051aebe44e02b4364ba8884ac02e7f187ae25fafc8e1c984d32d99dc0140",
+  "matches_fixed_five_page_reference": false,
+  "pages": [
+    {
+      "page": 1,
+      "product_key": "page:1",
+      "page_size_pt": [
+        1440.0,
+        810.0
+      ],
+      "text": "BORDELLE · BRAS · 005 / 199\nThe Essentials Mesh Plunge Wire Bra\n£228.00\nStyle number: SS27B14RA\nColour: Raspberry\nSheer Italian mesh plunge bra with satin strapping and gold apex details.\nProduct details\n•  Mesh cup, plunge wire for lift\n•  Branded gold component at each apex\n•  Fully adjustable shoulder straps\n•  Fastens at back with swan hooks\n•  Model wears size 2\nSource: Bordelle UK | The Essentials Mesh Plunge Wire Bra",
+      "image_count": 8
+    }
+  ],
+  "product_count": 1,
+  "products": [
+    {
+      "look_id": "ABC-SRC-001",
+      "product_identity": {
+        "brand": "TBC",
+        "name": "The Essentials Mesh Plunge Wire Bra £228.00",
+        "sku": null,
+        "variant": null,
+        "category_source": "BORDELLE · BRAS · 005 / 199",
+        "currency": null,
+        "price": null
+      },
+      "page_numbers": [
+        1
+      ],
+      "original_images": [
+        {
+          "source_page": 1,
+          "xref": 28,
+          "width_px": 600,
+          "height_px": 900,
+          "sha256": "4324b01c5552d4d046659e78d4979d1146f12ecb8a59feb4f7ecacc1a14eda14",
+          "source_kind": "PDF_EMBEDDED_IMAGE_NOT_VERIFIED_WEBSITE_MASTER",
+          "placements": [
+            [
+              547.07,
+              84.0,
+              710.57,
+              329.25
+            ],
+            [
+              892.07,
+              342.0,
+              1055.57,
+              587.25
+            ]
+          ],
+          "extension": "jpeg",
+          "relative_path": "ABC-SRC-001_ABC-SRC-001/source_photos/p001_001_4324b01c5552.jpeg"
+        },
+        {
+          "source_page": 1,
+          "xref": 29,
+          "width_px": 600,
+          "height_px": 900,
+          "sha256": "af3ec8c8cba61a395a346fe6a81ea1b11e03b3cc9c4a9bdfa63824fd72e4e95f",
+          "source_kind": "PDF_EMBEDDED_IMAGE_NOT_VERIFIED_WEBSITE_MASTER",
+          "placements": [
+            [
+              719.57,
+              84.0,
+              883.07,
+              329.25
+            ]
+          ],
+          "extension": "jpeg",
+          "relative_path": "ABC-SRC-001_ABC-SRC-001/source_photos/p001_002_af3ec8c8cba6.jpeg"
+        },
+        {
+          "source_page": 1,
+          "xref": 30,
+          "width_px": 600,
+          "height_px": 900,
+          "sha256": "aa52613ad2935ccd90c207ec2553702d94dcb3de87a942a312d3233cee2c4c3a",
+          "source_kind": "PDF_EMBEDDED_IMAGE_NOT_VERIFIED_WEBSITE_MASTER",
+          "placements": [
+            [
+              892.07,
+              84.0,
+              1055.57,
+              329.25
+            ]
+          ],
+          "extension": "jpeg",
+          "relative_path": "ABC-SRC-001_ABC-SRC-001/source_photos/p001_003_aa52613ad293.jpeg"
+        },
+        {
+          "source_page": 1,
+          "xref": 22,
+          "width_px": 600,
+          "height_px": 900,
+          "sha256": "2bfd22d99e71a7aa634ba3e1221c66f7e995b52f1b03a9a04deac860c1dcdbeb",
+          "source_kind": "PDF_EMBEDDED_IMAGE_NOT_VERIFIED_WEBSITE_MASTER",
+          "placements": [
+            [
+              1064.57,
+              84.0,
+              1228.07,
+              329.25
+            ]
+          ],
+          "extension": "jpeg",
+          "relative_path": "ABC-SRC-001_ABC-SRC-001/source_photos/p001_004_2bfd22d99e71.jpeg"
+        },
+        {
+          "source_page": 1,
+          "xref": 24,
+          "width_px": 600,
+          "height_px": 900,
+          "sha256": "cac5580f4672867281196d5335e2c954b31fce184c01918e6fbf0474d738dd39",
+          "source_kind": "PDF_EMBEDDED_IMAGE_NOT_VERIFIED_WEBSITE_MASTER",
+          "placements": [
+            [
+              1237.07,
+              84.0,
+              1400.57,
+              329.25
+            ]
+          ],
+          "extension": "jpeg",
+          "relative_path": "ABC-SRC-001_ABC-SRC-001/source_photos/p001_005_cac5580f4672.jpeg"
+        },
+        {
+          "source_page": 1,
+          "xref": 25,
+          "width_px": 600,
+          "height_px": 900,
+          "sha256": "bd175f3ef9aca7d446f71f009af8ffe59da564c21b6094cf1ee36b17d138a91c",
+          "source_kind": "PDF_EMBEDDED_IMAGE_NOT_VERIFIED_WEBSITE_MASTER",
+          "placements": [
+            [
+              547.07,
+              342.0,
+              710.57,
+              587.25
+            ]
+          ],
+          "extension": "jpeg",
+          "relative_path": "ABC-SRC-001_ABC-SRC-001/source_photos/p001_006_bd175f3ef9ac.jpeg"
+        },
+        {
+          "source_page": 1,
+          "xref": 26,
+          "width_px": 600,
+          "height_px": 900,
+          "sha256": "e24b60a5defc3d22e0610739d59470b5a2149ee44001faabbdbbe9cfba060049",
+          "source_kind": "PDF_EMBEDDED_IMAGE_NOT_VERIFIED_WEBSITE_MASTER",
+          "placements": [
+            [
+              719.57,
+              342.0,
+              883.07,
+              587.25
+            ]
+          ],
+          "extension": "jpeg",
+          "relative_path": "ABC-SRC-001_ABC-SRC-001/source_photos/p001_007_e24b60a5defc.jpeg"
+        },
+        {
+          "source_page": 1,
+          "xref": 27,
+          "width_px": 600,
+          "height_px": 900,
+          "sha256": "f66b87c8e9b3e61664a12d0d4c790d72a0f4524d675d817e3c6f81d500f06ca5",
+          "source_kind": "PDF_EMBEDDED_IMAGE_NOT_VERIFIED_WEBSITE_MASTER",
+          "placements": [
+            [
+              1064.57,
+              342.0,
+              1228.07,
+              587.25
+            ]
+          ],
+          "extension": "jpeg",
+          "relative_path": "ABC-SRC-001_ABC-SRC-001/source_photos/p001_008_f66b87c8e9b3.jpeg"
+        }
+      ],
+      "source_evidence_status": "PDF_EMBEDDED_BYTES_VERIFIED",
+      "four_view_status": "NOT_GENERATED",
+      "technical_status": "NOT_GENERATED",
+      "dossier_status": "NOT_GENERATED",
+      "release": "NOT APPROVED"
+    }
+  ],
+  "source_authorities": {
+    "archive_input_example": "Five-page Agent Provocateur Archive Reference (input format only)",
+    "dossier_structural_reference": "references/approved/ABC_AP01_Claramae_Original_6_Page_A4_Reference.pdf",
+    "dossier_structural_reference_sha256": "0f9c56d62a5f83cfb6b28271c576b251df9cb8ba9f06d337ad4f12d81d37ec39",
+    "dossier_design_language": "Six-page Claramae structure and 53-page AP visual corpus; known omissions in later looks",
+    "dossier_requirements": "Original Italian ABC Protocol, 18 sections",
+    "product_facts": "Current attached source PDF only"
+  },
+  "production_note": "One unchanged engine / one protocol / separate dossier per detected look. No artwork, pattern, PDF dossier or approval is claimed by this extractor."
+}
