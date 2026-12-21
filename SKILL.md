@@ -1,9 +1,20 @@
 # ABC Couture production skill
 
-Version: **1.1.0 (18-section protocol reconciliation; production activation conditional)**
+Version: **1.2.0 (owner-approved fixed layout and locked model)**
 Date: 2026-12-22
 Repository: `fahi6m/abc-couture-engine`
 Trigger: `ABC PROTOCOL START`
+
+
+## Owner-approved default visual dossier — v1.2.0 (2026-12-22)
+
+This is the current default for ABC PROTOCOL START. It takes precedence over older conflicting guidance for the owner's visual dossier; the original Italian protocol remains unchanged and full 18-section / factory-ready compliance is a separate release class.
+
+- Layout source: exact existing six-page A4 landscape Claramae PDF, re-confirmed by ABC_PROTOCOL_REFERENCE(7).pdf (Library ID libfile_62d189474c1c8191b97c4e7e0117166e; SHA-256 0f9c56d62a5f83cfb6b28271c576b251df9cb8ba9f06d337ad4f12d81d37ec39). Do not alter it.
+- Locked reusable four-view model: ABC_Agent_Provocateur_Vitoria_Dossier_4view illustrators(1).jpeg (Library ID libfile_c41ec9441c3c8191a7550b22a994a52b; [original image](https://chatgpt.com/library?file_id=libfile_c41ec9441c3c8191a7550b22a994a52b&account_id=personal); SHA-256 558c3e6c3ff9604394ca157f64271b7dc8be4f8135c725bbf4bd5e59963a0d42; 367635 bytes; 1536 x 1024 px). Retrieve and verify original bytes before every run. Reference is the exact four-view composite (front, true profile, three-quarter, back). Use it as the image-edit base, never a text-only regeneration. Preserve face, long wavy brown hair, skin tone, apparent height, body proportions/build, anatomy, each pose, view order, spacing, white background and clear platform footwear. Change only the garment; product source governs all new garment details. Never carry over Vitoria garment motifs or treat Vitoria briefs as part of a bra-only source; use clearly identified neutral coverage if necessary. Compare untouched regions and figure landmarks with the anchor; any material change fails model continuity QC. A generative edit is not guaranteed pixel-identical.
+- One separate PDF per product, six required pages in exactly this order: (1) four-view locked-model illustration; (2) Design and Materials: detailed garment-only drawn front/back, genuinely separated component illustrations, enlarged details, coded swatches, colour/trim table and source/styling inset; (3) Workmanship and Decoration: annotated detail drawings, motif, edge, straps/hardware, closure and layer/section study, TBC where unseen; (4) Pattern and Assembly: garment-specific separated concept shapes, line legend, notches/directions, layer and closure studies, illustrated sequence, POM/fit fields TBC if absent; (5) Atelier Verification Register; (6) all original photographs. Extra pages only when needed/requested. No added standalone cover by default in this owner visual format.
+- Absence of measured sizing or fit does not block the owner visual dossier. Mark unmeasured pieces NOT TO SCALE / PROPOSED TBC, and unseen construction UNKNOWN. Factory-ready claims or full Italian protocol compliance still require their distinct verification. Do not treat repeated photos, generic identical shapes, or text-only assembly as satisfactory technical illustrations.
+- Before release, inspect every rendered page side by side with corresponding layout reference and check dense technical illustration, serif header, hierarchy, panels, source fidelity, typography, print legibility and native pixels. Check all four model views against the locked anchor and current source. Block if any required visual board, source fidelity, or model continuity gate fails. No claim of 600 DPI, editability, exact pixel preservation or production readiness without actual verification.
 
 ## Authority and recovery
 
