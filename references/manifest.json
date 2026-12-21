@@ -1,6 +1,6 @@
 {
-  "schema_version": 1,
-  "updated_at": "2026-11-24",
+  "schema_version": 2,
+  "updated_at": "2026-12-22",
   "default_structural_reference": {
     "status": "FINAL_GOLDEN_STRUCTURAL_REFERENCE",
     "path": "references/fixed/ABC_Claramae_6_Page_Structural_Reference.pdf",
@@ -26,13 +26,17 @@
       "pattern and assembly, concept pieces, POM, and fit/QC",
       "atelier verification register",
       "unchanged original source photographs"
-    ]
+    ],
+    "latest_confirmed_attachment_name": "ABC_PROTOCOL_REFERENCE(7).pdf",
+    "library_file_id": "libfile_62d189474c1c8191b97c4e7e0117166e",
+    "library_url": "https://chatgpt.com/library?file_id=libfile_62d189474c1c8191b97c4e7e0117166e&account_id=personal"
   },
   "runtime_policy": {
     "override": "Only an explicitly user-designated later structural reference may override the default, and only for that run.",
     "missing_or_mismatch": "BLOCK before production; do not substitute any previous pilot or dossier.",
     "garment_identity": "Only current user-supplied garment source files control garment identity.",
-    "required_recording": "Record the active structural-reference path and SHA-256 in every run manifest and QC report."
+    "required_recording": "Record the active structural-reference path and SHA-256 in every run manifest and QC report.",
+    "owner_visual_dossier": "Separate six-page A4 landscape PDF per product; exact six roles; no extra cover by default; no measured sizing/fit prerequisite for visual/concept dossier. Use exact locked model reference as edit base; compare against both references. Missing evidence TBC. Full Italian protocol/factory-ready compliance remains separate."
   },
   "historical_references": [
     {
@@ -66,5 +70,24 @@
       "preservation": "Preserved on existing branches and in Git history as an archived input; never a default fallback."
     }
   ],
-  "branch_preservation": "This update changes main only. Existing reference-bearing branches and their histories remain intact."
+  "branch_preservation": "This update changes main only. Existing reference-bearing branches and their histories remain intact.",
+  "default_four_view_model_reference": {
+    "status": "OWNER_DESIGNATED_LOCKED_MODEL_REFERENCE",
+    "filename": "ABC_Agent_Provocateur_Vitoria_Dossier_4view illustrators(1).jpeg",
+    "library_file_id": "libfile_c41ec9441c3c8191a7550b22a994a52b",
+    "library_url": "https://chatgpt.com/library?file_id=libfile_c41ec9441c3c8191a7550b22a994a52b&account_id=personal",
+    "sha256": "558c3e6c3ff9604394ca157f64271b7dc8be4f8135c725bbf4bd5e59963a0d42",
+    "byte_size": 367635,
+    "native_pixels": [
+      1536,
+      1024
+    ],
+    "view_order": [
+      "front",
+      "true side profile",
+      "three quarter",
+      "back"
+    ],
+    "role": "Only the illustrated adult model appearance, proportions, poses, arrangement, footwear and rendering style; not garment evidence."
+  }
 }
