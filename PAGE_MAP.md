@@ -1,12 +1,14 @@
 # 53-page visual reference map
 
-Version: 1.0.0 | Source: `ABC_Agent_Provocateur_10_Products_PARTIAL.pdf` | Library ID: `libfile_745db26a30488191944fda9861c72fc5` | SHA-256: `30fdc7d0b102bc9a574cd1660311db867168db267970b7b987b808476928cdfb`.
+Version: 1.1.0 | Visual source: `ABC_Agent_Provocateur_10_Products_PARTIAL.pdf` | Library ID: `libfile_745db26a30488191944fda9861c72fc5` | SHA-256: `30fdc7d0b102bc9a574cd1660311db867168db267970b7b987b808476928cdfb`. Higher-authority Italian protocol: `ABC - Protocol .pdf`, SHA-256 `ecfa09248b1a90356d8e48c1c1e93df8cfd6ea2bff700806e98663c4af28d9f4`.
+
+**Protocol reconciliation:** This 53-page corpus shows product-local 5/6-page examples and **no separate general visual cover**. The original Italian protocol §§2–4 (PDF pp. 1–3) requires one visual cover plus at least four boards per look, in a specified order, with additional pages whenever needed. The corpus's register and pattern boards may be supplementary; its partial sets do not waive a four-view or technical sheet. For a new dossier, build the protocol-compliant sequence first, then use the mappings below only as visual examples. The historical `ABC_18_SECTION_COMPLIANCE.json` reports one prior garment's state, not transferable approval.
 
 ## Reading key
 
 `E` = an explicit label or caution printed on the cited PDF page. `O` = a visual pattern observed in the rendered example, **not** a mandatory master rule. All page numbers below are physical PDF pages, not the product-local 1/5 or 1/6 labels. Each page was rendered and inspected alongside extracted text. Every page is 1190.55 × 841.89 pt, A3 landscape (pp. 1–53). Common observed furniture: white ground, italic serif product header at upper left (~20 pt), small sans-serif code/name and local page count at upper right, fine grey divider, broad body area, narrow outer margins; dense board panels use small headings, tinted caption strips, source-photo inset near lower left and ruled registers (pp. 1–53, especially 2–4, 8–9). The body panel is often a single embedded raster; this visual observation is **not** an editability or print-resolution standard.
 
-The product name, code, photographic source, colour, component count, construction, material and precise placement are variable (pp. 1–53). The role order, evidence labels, garment-only flats, source separation, material coding, schematic line conventions and photo register recur (pp. 1–6, 7–11, 12–17, 18–22, 23–28, 29–33, 34–38, 39–43, 44–48, 49–53). None of the example's hidden claims become verified for another garment.
+The product name, code, photographic source, colour, component count, construction, material and precise placement are variable (pp. 1–53). The role order, evidence labels, garment-only flats, source separation, material coding, schematic line conventions and photo register recur (pp. 1–6, 7–11, 12–17, 18–22, 23–28, 29–33, 34–38, 39–43, 44–48, 49–53). This **observed order omits the protocol's cover** and cannot override it. None of the example's hidden claims become verified for another garment.
 
 ## Board role contracts (source pages and status)
 
