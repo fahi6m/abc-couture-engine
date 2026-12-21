@@ -1,6 +1,32 @@
 # ABC Couture QC checklist
 
-Version 1.1.0 | Scope: one new garment run. Record PASS, PARTIAL, FAIL or UNKNOWN, evidence locator, checker, date and corrective action for **each** item. Every required section must PASS before final delivery; PARTIAL/FAIL/UNKNOWN blocks a final claim. Protocol pages below are physical pages of the verified 12-page `ABC - Protocol .pdf` (SHA-256 `ecfa09248b1a90356d8e48c1c1e93df8cfd6ea2bff700806e98663c4af28d9f4`). The 53-page visual example and default reference have separate roles.
+Version 1.2.0 | Scope: one new garment run. Record PASS, PARTIAL, FAIL or UNKNOWN, evidence locator, checker, date and corrective action for **each** item. Every required section must PASS before final delivery; PARTIAL/FAIL/UNKNOWN blocks a final claim. Protocol pages below are physical pages of the verified 12-page `ABC - Protocol .pdf` (SHA-256 `ecfa09248b1a90356d8e48c1c1e93df8cfd6ea2bff700806e98663c4af28d9f4`). The 53-page visual example and default reference have separate roles.
+
+
+## Owner-approved default visual dossier — v1.2.0 (2026-12-22)
+
+This is the current default for ABC PROTOCOL START. It takes precedence over older conflicting guidance for the owner's visual dossier; the original Italian protocol remains unchanged and full 18-section / factory-ready compliance is a separate release class.
+
+- Layout source: exact existing six-page A4 landscape Claramae PDF, re-confirmed by ABC_PROTOCOL_REFERENCE(7).pdf (Library ID libfile_62d189474c1c8191b97c4e7e0117166e; SHA-256 0f9c56d62a5f83cfb6b28271c576b251df9cb8ba9f06d337ad4f12d81d37ec39). Do not alter it.
+- Locked reusable four-view model: ABC_Agent_Provocateur_Vitoria_Dossier_4view illustrators(1).jpeg (Library ID libfile_c41ec9441c3c8191a7550b22a994a52b; [original image](https://chatgpt.com/library?file_id=libfile_c41ec9441c3c8191a7550b22a994a52b&account_id=personal); SHA-256 558c3e6c3ff9604394ca157f64271b7dc8be4f8135c725bbf4bd5e59963a0d42; 367635 bytes; 1536 x 1024 px). Retrieve and verify original bytes before every run. Reference is the exact four-view composite (front, true profile, three-quarter, back). Use it as the image-edit base, never a text-only regeneration. Preserve face, long wavy brown hair, skin tone, apparent height, body proportions/build, anatomy, each pose, view order, spacing, white background and clear platform footwear. Change only the garment; product source governs all new garment details. Never carry over Vitoria garment motifs or treat Vitoria briefs as part of a bra-only source; use clearly identified neutral coverage if necessary. Compare untouched regions and figure landmarks with the anchor; any material change fails model continuity QC. A generative edit is not guaranteed pixel-identical.
+- One separate PDF per product, six required pages in exactly this order: (1) four-view locked-model illustration; (2) Design and Materials: detailed garment-only drawn front/back, genuinely separated component illustrations, enlarged details, coded swatches, colour/trim table and source/styling inset; (3) Workmanship and Decoration: annotated detail drawings, motif, edge, straps/hardware, closure and layer/section study, TBC where unseen; (4) Pattern and Assembly: garment-specific separated concept shapes, line legend, notches/directions, layer and closure studies, illustrated sequence, POM/fit fields TBC if absent; (5) Atelier Verification Register; (6) all original photographs. Extra pages only when needed/requested. No added standalone cover by default in this owner visual format.
+- Absence of measured sizing or fit does not block the owner visual dossier. Mark unmeasured pieces NOT TO SCALE / PROPOSED TBC, and unseen construction UNKNOWN. Factory-ready claims or full Italian protocol compliance still require their distinct verification. Do not treat repeated photos, generic identical shapes, or text-only assembly as satisfactory technical illustrations.
+- Before release, inspect every rendered page side by side with corresponding layout reference and check dense technical illustration, serif header, hierarchy, panels, source fidelity, typography, print legibility and native pixels. Check all four model views against the locked anchor and current source. Block if any required visual board, source fidelity, or model continuity gate fails. No claim of 600 DPI, editability, exact pixel preservation or production readiness without actual verification.
+
+## Owner visual acceptance ledger
+
+| Check | PASS |
+| --- | --- |
+| V01 layout | Six separate roles in each product PDF, A4 landscape, corresponding attached reference pp. 1–6. |
+| V02 model | Original anchor hash and pixel dimensions verified; all four figures retain landmark positions, anatomy, facial identity, hair, pose, and styling; garment-specific edits only. |
+| V03 design | Genuine separate illustrated components, front/back flats, enlarged details and swatches, p. 2. |
+| V04 workmanship | Annotated detailed garment-specific illustration, not repeated source-photo thumbnails, p. 3. |
+| V05 pattern/assembly | Distinct source-informed concept shapes and illustrated assembly, no generic geometry; TBC joins, p. 4. |
+| V06 register | Product-specific codes and labels, TBC where absent, p. 5. Missing fit/measurements alone does not fail visual release. |
+| V07 photos | All unchanged original source photos, p. 6. |
+| V08 visual and export | All pages visually compared, no layout clipping or missing visual roles; actual file opens; honest resolution/editability. |
+
+Record all V01–V08 before owner visual release, separately from the existing 18-section factory-compliance ledger.
 
 ## Preflight
 
