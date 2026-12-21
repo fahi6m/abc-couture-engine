@@ -1,5 +1,10 @@
 # ABC Couture reference skill changelog
 
+## 1.2.0 — 2026-12-22 — owner-approved fixed layout and model
+
+Owner confirmed the same six-page structural PDF and supplied the Vitoria four-view illustration as the locked adult-model visual anchor. Verified exact six-page A4 landscape PDF hash, anchor SHA-256, 367635-byte size, and 1536 x 1024 pixels. Both originals are retained in the Library and recoverable by the pinned IDs. The PDF hash equals the existing fixed default. The owner explicitly requests separate six-page visual dossiers without measurements/fit as prerequisites. New model/visual checks reject model drift, generic patterns, repeated photos instead of drawn components, and sparse text-only assembly. Full Italian protocol/factory-ready compliance is distinct. Prior five-product reviews failed visual fidelity and are not accepted regression outputs. Reference integrity and configuration validated; future generated garment outputs still require individual visual QC. No generated output acceptance inferred from this change.
+
+
 ## 1.1.0 — 2026-12-22 — original 18-section protocol reconciliation
 
 **User input:** `ABC_18_SECTION_COMPLIANCE.json` (Library ID `libfile_530af454d4208191ac446a11a797764e`; SHA-256 `533a34d023b3b9cbc50c56ec729c0df36a7f4cbe566c6f9125c5beb3303d610e`). This is a historical compliance report, not the protocol prompt. It contains 7 PASS and 11 PARTIAL verdicts for a prior bra dossier; no verdict is transferred to future runs.
