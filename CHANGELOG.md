@@ -1,5 +1,17 @@
 # ABC Couture reference skill changelog
 
+## 1.1.0 — 2026-12-22 — original 18-section protocol reconciliation
+
+**User input:** `ABC_18_SECTION_COMPLIANCE.json` (Library ID `libfile_530af454d4208191ac446a11a797764e`; SHA-256 `533a34d023b3b9cbc50c56ec729c0df36a7f4cbe566c6f9125c5beb3303d610e`). This is a historical compliance report, not the protocol prompt. It contains 7 PASS and 11 PARTIAL verdicts for a prior bra dossier; no verdict is transferred to future runs.
+
+**Source verified:** the JSON's `source_protocol_sha256` exactly matches `ABC - Protocol .pdf` in Library ID `libfile_4de6d97c1d7c8191bf0eb7a5a96d5e9a`, 355,659 bytes, SHA-256 `ecfa09248b1a90356d8e48c1c1e93df8cfd6ea2bff700806e98663c4af28d9f4`, 12 A4 portrait pages with 18 sections. The named repo source path remains missing on main; the original Library file is preserved unchanged.
+
+**Correction:** the 53-page visual corpus's 5/6-page product blocks omit a separate general cover, while protocol §§2–4 (PDF pp. 1–3) require 1 cover + ≥4 boards per look. Updated SKILL/PAGE_MAP/QC to require protocol order, cover, full four-view and extra pages for information density; preserve the six-page fixed reference unchanged. A complete six-role example plus cover ordinarily requires ≥7 output pages for one look. No new garment dossier has been made.
+
+**New gate:** an 18-row section ledger with source page, output page/object, garment evidence, PASS/PARTIAL/FAIL/UNKNOWN, reason and repair. Generic “see PDF and editable files” is not adequate proof. The exact source status must be checked anew for each garment. Pinned source and user reference are recoverable without re-upload, subject to Library access and hash verification.
+
+**Validation:** parsed JSON and counted statuses; hashed the local protocol PDF and matched the JSON's source hash; reviewed sections 1–18 and their PDF page positions; checked that all four documentation files retain distinct protocol/reference roles. No physical sample, editable dossier or new-garment regression run was supplied; production acceptance is not asserted.
+
 ## 1.0.0 — 2026-12-22 — reference mapping, not a changed runtime default
 
 **Authorized scope:** user explicitly selected the recovered 53-page PDF for first-run master analysis and requested a reusable skill package in the existing ABC project. No garment production was authorized. The six-page Claramae default, `references/manifest.json`, original source PDF, existing release files and branches remain unchanged.
