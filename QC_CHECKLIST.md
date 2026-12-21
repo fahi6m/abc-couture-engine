@@ -1,19 +1,19 @@
 # ABC Couture QC checklist
 
-Version 1.0.0 | Scope: one new garment run. Record PASS, FAIL or UNKNOWN, evidence locator, checker and date for **each** item. Any required FAIL/UNKNOWN blocks final delivery. Source pages refer to `PAGE_MAP.md` and the pinned 53-page PDF; the repository default remains separately governed by `references/manifest.json`.
+Version 1.1.0 | Scope: one new garment run. Record PASS, PARTIAL, FAIL or UNKNOWN, evidence locator, checker, date and corrective action for **each** item. Every required section must PASS before final delivery; PARTIAL/FAIL/UNKNOWN blocks a final claim. Protocol pages below are physical pages of the verified 12-page `ABC - Protocol .pdf` (SHA-256 `ecfa09248b1a90356d8e48c1c1e93df8cfd6ea2bff700806e98663c4af28d9f4`). The 53-page visual example and default reference have separate roles.
 
 ## Preflight
 
 | ID | Check / pass condition | Source | Status |
 | --- | --- | --- | --- |
 | Q00 | Record active master, immutable filename, Library/repository locator, byte count, SHA-256, page count, dimensions; verify actual bytes. If using 53-page master, verify 41,940,658 bytes, SHA-256 `30fdc7d0b102bc9a574cd1660311db867168db267970b7b987b808476928cdfb`, 53 pages and A3 landscape; if default, verify six A4 pages and manifest hash. | pp. 1–53; repo manifest | |
-| Q01 | Explicit run-specific override recorded if 53-page structure used; original Italian protocol and fixed Claramae PDF not modified. Confirm protocol source actually available, or flag blocker. | repo AGENTS.md/manifest | |
+| Q01 | Explicit run-specific override recorded if 53-page structure used; Italian protocol and fixed Claramae PDF not modified. Verify original protocol's Library copy by SHA-256; repo `protocol/source/...` path is missing on verified main. | protocol §§1–18; repo AGENTS.md/manifest | |
 | Q02 | Current garment source is present, pages/photos rendered and logged; source image hash, pixel size, view angle, garment identity and original file reference recorded. | source gallery examples pp. 6, 11, 17, 22, 28, 33, 38, 43, 48, 53 | |
 | Q03 | Evidence Register covers every claim with VERIFIED + locator, INFERRED + support/limits, or UNKNOWN. No example garment details transferred. | pp. 5, 10, 16, 21, 27, 32, 37, 42, 47, 52 | |
 
 ## Page-by-page gate
 
-Use one row per output page: `output page | source role/page | expected title/order | dimensions | source facts | photo provenance | editability | print legibility | PASS/FAIL | evidence`. Required roles are the selected complete role sequence in `PAGE_MAP.md`; a partial 5-page corpus example is never a waiver.
+Use one row per output page: `output page | protocol section | reference role/page | expected title/order | dimensions | source facts | photo provenance | editability | print legibility | PASS/PARTIAL/FAIL/UNKNOWN | evidence | corrective action`. The Italian protocol's separate cover and four minimum boards govern the order; `PAGE_MAP.md` supplies visual examples, not waivers.
 
 | ID | Role and pass condition | Source | Status |
 | --- | --- | --- | --- |
@@ -24,12 +24,40 @@ Use one row per output page: `output page | source role/page | expected title/or
 | Q14 | Register: material IDs map to *this* garment's drawing; claims supported; unknown fibre, repeat, Pantone, dimension and construction TBC; no repeated AP example text; blockers and status explicit. | pp. 5, 10, 16, 21, 27, 32, 37, 42, 47, 52 | |
 | Q15 | Photo gallery: all original images included and numbered with provenance, source colour/proportion preserved, no fabricated photo or mislabeled crop. Do not infer five photos if source has another count. | pp. 6, 11, 17, 22, 28, 33, 38, 43, 48, 53 | |
 | Q16 | Header, product code, local page number, body boundaries, figure edges, panel captions, tables and labels are readable at actual A3/A4 print size. Examine rendered output with eyes, not only extracted text. | pp. 1–53 | |
+| Q17 | Separate visual cover uses a supplied original source, ABC identification, accurate look/page count and index; cover does not stand in for four-view sheet. Minimum 1 + 4 × looks; add pages for density. | protocol §§2–4, pp. 1–3 | |
+| Q18 | Each technical supplemental page carries couture name, ABC code, number and small actual source image; keep complete technical illustrations and label crops DETAIL. | protocol §§9,17, pp. 5–6, 11 | |
+
+## Original 18-section compliance ledger
+
+Create this ledger anew for **each** garment/release. The supplied `ABC_18_SECTION_COMPLIANCE.json` has SHA-256 `533a34d023b3b9cbc50c56ec729c0df36a7f4cbe566c6f9125c5beb3303d610e` and refers to a historical bra dossier, with 7 PASS and 11 PARTIAL; it is neither the immutable protocol nor proof for this run. Its `source_protocol_sha256` does match the recovered Italian PDF. Never copy its statuses or the generic phrase “see PDF and editable files” as evidence. For each section record `section, protocol page, output page/object, garment source page/image, status, evidence, unresolved reason, corrective action`. `PASS` requires the requirement and verifiable locator; `PARTIAL` means some deliverable exists but remains unverified or incomplete; `FAIL` means absent/contradicted; `UNKNOWN` means verification is unavailable.
+
+| Section | Protocol page | New-run check (PASS condition) | Status |
+| --- | --- | --- | --- |
+| 01 Objective | 1 | All requested looks and actual visible details documented without invented additions. | |
+| 02 Page quantity | 1 | Separate cover + at least four boards per look; no fixed cap; all needed supplemental pages. | |
+| 03 PDF sequence | 1–2 | Cover → four-view → technical/pattern/materials → workmanship → original images; per-look/total numbers, index and links correct. | |
+| 04 Visual cover | 2–3 | Large genuine supplied image, title, ABC/identity, look and page counts; separate from four-view. | |
+| 05 Couture illustration | 3 | Same adult fictional model, four full-height views in specified order, true side distinct, consistent garment; no photo or register on sheet. | |
+| 06 Technical/pattern/material | 3–4 | Full front/back flats, distinct 2D pieces and relationships, cut/stitch/joins, notches/grain, swatches, source inset; NOT TO SCALE if unmeasured. | |
+| 07 Workmanship/construction/accessories | 4–5 | Enlarged drawn joins/sections, actual closures and accessories, numbered garment-specific assembly, POM/QC, source inset; not prose-only. | |
+| 08 Original images/comparison | 5 | All pertinent real originals included without recolouring/retouching; source provenance and any useful crop identified. | |
+| 09 Supplemental boards | 5–6 | Add pages when density/readability demands; technical page has code, number, small actual original. | |
+| 10 Garment fidelity | 6 | Type, number of pieces, silhouette, volume, length, openings, layers, motif/colour/accessories matched to current source. | |
+| 11 Model/drawing style | 6–7 | Same fictional adult figure (25+), consistent anatomy, approved ink/Copic style; no model identity copied; compare locked anchor if available. | |
+| 12 Transparency/coverage | 7 | Openings/mesh/lace/lining correctly separate; opaque skin-tone foundations distinct as ADDED STYLING, not original pattern. | |
+| 13 Textiles/lace/embroidery/prints | 7–9 | Each distinct surface has enlarged coded study, correct visible motif/repeat/placement; unreadable detail TBC; no generic substitute. | |
+| 14 Shoes/accessories | 9 | Protocol's platform footwear default or explicit user override applied consistently; adaptation labeled ADDED STYLING / PROPOSED, accessory source separated. | |
+| 15 Fabric/trim/colour register | 9–10 | Codes, placement, transparency, fibre source/status, swatches, Pantone system or TBC, optional weight/stretch/recovery; codes reconcile across boards. | |
+| 16 Construction/measurements | 10 | OBSERVED/INFERRED/PROPOSED/UNSEEN/LAB confirmation distinguished; no invented measurement, allowance, hidden construction or factory-ready pattern. | |
+| 17 Definition/layout | 10–11 | Native pixels and effective PPI measured; no fake 4K/8K or upscale claim; horizontal white pages, margins, usually ≤4–6 major studies; legibility checked. | |
+| 18 Final control/delivery | 11 | All looks, four views, technical parts, originals, numbering, evidence statuses and opening checks pass; one complete PDF, with editable source separately as required. | |
 
 ## Export and release gate
 
 | ID | Check / pass condition | Source | Status |
 | --- | --- | --- | --- |
 | Q20 | Open exported PDF in a second reader, verify exact count, order and points dimensions. A3 landscape = approximately 1190.55 × 841.89 pt; A4 landscape default = approximately 841.89 × 595.276 pt. | pp. 1–53; repo manifest | |
+| Q20a | Apply minimum 1 + 4 × number of looks, plus extra pages when needed. The default six-role Claramae example would normally become at least seven output pages with the separate cover; this does not alter its six-page source PDF. | protocol §§2–4, pp. 1–3; visual corpus pp. 1–6 | |
 | Q21 | Inspect rendered **every** page at print size for missing artwork, clipping, repeated headings, raster artifacts and incorrect source views. Log each page against `PAGE_MAP.md`. | pp. 1–53 | |
 | Q22 | Check placed source image native pixels and effective PPI, not a nominal 600-DPI tag. A3 at 600 DPI is about 9921 × 7016 pixels for full-page raster artwork. If that target is specified and not met, FAIL; preserve vector linework where possible. | measured pp. 1–4, 6, 51 | |
 | Q23 | Reopen editable deliverables and alter a **test copy** of linework, text and pattern objects. A PDF with one rasterized board does not pass an editable-vector claim. | measured pp. 1–4, 51 | |
@@ -42,4 +70,5 @@ Use one row per output page: `output page | source role/page | expected title/or
 - **PASS:** 53 pages opened and visually inspected in sequence; all pages A3 landscape 1190.55 × 841.89 pt; SHA-256 recorded.
 - **FAIL as a universal complete exemplar:** Only AP-01, AP-03 and AP-05 show full six-role sequences (pp. 1–6, 12–17, 23–28); AP-04 has illustration but lacks design/material (pp. 18–22); other five-page sets explicitly report missing fashion views (pp. 7–11, 29–33, 34–38, 39–43, 44–48, 49–53). Page 42 says a generated pattern study is unavailable while p. 41 presents a limited proposed cutting study.
 - **FAIL for 600 DPI/editable exemplar:** inspected broad raster boards are approximately 97–106 effective PPI (examples pp. 1–4, 9, 51). They cannot establish 600-DPI or editable vector production.
-- **UNKNOWN:** "unchanged original" photographic claims are printed in this PDF, but original upstream photo bytes were not available for comparison. Physical construction and fit are explicitly TBC. The Italian protocol source named in repo AGENTS.md is absent from verified main tree.
+- **UNKNOWN:** "unchanged original" photographic claims are printed in this PDF, but original upstream photo bytes were not available for comparison. Physical construction and fit are explicitly TBC. The Italian protocol source named in repo AGENTS.md is absent from verified main tree, but an exact-hash Library copy has been found and checked.
+- **FAIL against original protocol if copied literally:** the 53-page example has no separate visual cover; its five-page partial sets lack required sheets. A new run must add cover and missing work rather than declare these omissions compliant (protocol §§2–5, pp. 1–3).
