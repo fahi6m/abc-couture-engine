@@ -36,7 +36,29 @@
     "missing_or_mismatch": "BLOCK before production; do not substitute any previous pilot or dossier.",
     "garment_identity": "Only current user-supplied garment source files control garment identity.",
     "required_recording": "Record the active structural-reference path and SHA-256 in every run manifest and QC report.",
-    "owner_visual_dossier": "Separate six-page A4 landscape PDF per product; exact six roles; no extra cover by default; no measured sizing/fit prerequisite for visual/concept dossier. Use exact locked model reference as edit base; compare against both references. Missing evidence TBC. Full Italian protocol/factory-ready compliance remains separate."
+    "owner_visual_dossier": "Separate six-page A4 landscape PDF per product; exact six roles; no extra cover by default; no measured sizing/fit prerequisite for visual/concept dossier. Use exact locked model reference as edit base; compare against both references. Missing evidence TBC. Full Italian protocol/factory-ready compliance remains separate.",
+    "hd_high_resolution": {
+      "version": "1.3.0",
+      "owner_approved_on": "2026-12-22",
+      "print_dpi_target": 600,
+      "generated_native_effective_ppi_min_each_axis": 600,
+      "full_page_raster_min_px": {
+        "A4_landscape": [
+          7016,
+          4961
+        ],
+        "A3_landscape": [
+          9922,
+          7016
+        ]
+      },
+      "vector_preferred": true,
+      "source_originals_preserve_native": true,
+      "forbid_false_upscale_claims": true,
+      "qa_gate": "V09",
+      "below_target": "BLOCK HD release pending genuine higher-resolution input/output, faithful vector alternative or explicit run-specific owner exception; disclose measured actual values; no false native 600 DPI claim",
+      "workflow": "SKILL.md#mandatory-high-definition--high-resolution-production-workflow-v130"
+    }
   },
   "historical_references": [
     {

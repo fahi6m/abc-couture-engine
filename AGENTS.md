@@ -1,7 +1,7 @@
 # Agent instructions
 
 
-## Owner-approved default visual dossier — v1.2.0 (2026-12-22)
+## Owner-approved default visual dossier — v1.3.0 (2026-12-22)
 
 This is the current default for ABC PROTOCOL START. It takes precedence over older conflicting guidance for the owner's visual dossier; the original Italian protocol remains unchanged and full 18-section / factory-ready compliance is a separate release class.
 
@@ -10,6 +10,11 @@ This is the current default for ABC PROTOCOL START. It takes precedence over old
 - One separate PDF per product, six required pages in exactly this order: (1) four-view locked-model illustration; (2) Design and Materials: detailed garment-only drawn front/back, genuinely separated component illustrations, enlarged details, coded swatches, colour/trim table and source/styling inset; (3) Workmanship and Decoration: annotated detail drawings, motif, edge, straps/hardware, closure and layer/section study, TBC where unseen; (4) Pattern and Assembly: garment-specific separated concept shapes, line legend, notches/directions, layer and closure studies, illustrated sequence, POM/fit fields TBC if absent; (5) Atelier Verification Register; (6) all original photographs. Extra pages only when needed/requested. No added standalone cover by default in this owner visual format.
 - Absence of measured sizing or fit does not block the owner visual dossier. Mark unmeasured pieces NOT TO SCALE / PROPOSED TBC, and unseen construction UNKNOWN. Factory-ready claims or full Italian protocol compliance still require their distinct verification. Do not treat repeated photos, generic identical shapes, or text-only assembly as satisfactory technical illustrations.
 - Before release, inspect every rendered page side by side with corresponding layout reference and check dense technical illustration, serif header, hierarchy, panels, source fidelity, typography, print legibility and native pixels. Check all four model views against the locked anchor and current source. Block if any required visual board, source fidelity, or model continuity gate fails. No claim of 600 DPI, editability, exact pixel preservation or production readiness without actual verification.
+
+## Mandatory HD/HR gate — v1.3.0
+
+The owner approved High Definition and High Resolution as an ongoing production requirement on 2026-12-22. Execute the canonical workflow in `SKILL.md` (Mandatory high-definition / high-resolution production workflow) and V09 in `QC_CHECKLIST.md`. 600 effective native PPI on both axes is the required raster print target; retain vector text and technical linework, original source photographs, the pinned master and locked model unchanged. Plan at the final placement size, verify actual native and embedded PPI and visual sharpness, and stop HD release on any unresolved required asset below target. A run-specific owner exception must disclose measured PPI; it never proves true native 600 DPI. No silent upscaling, substitution, rasterizing vector boards or false DPI claims. All existing source-evidence and concept-versus-factory-ready rules still apply.
+
 
 ## Scope
 

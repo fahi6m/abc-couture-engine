@@ -1,9 +1,9 @@
 # ABC Couture QC checklist
 
-Version 1.2.0 | Scope: one new garment run. Record PASS, PARTIAL, FAIL or UNKNOWN, evidence locator, checker, date and corrective action for **each** item. Every required section must PASS before final delivery; PARTIAL/FAIL/UNKNOWN blocks a final claim. Protocol pages below are physical pages of the verified 12-page `ABC - Protocol .pdf` (SHA-256 `ecfa09248b1a90356d8e48c1c1e93df8cfd6ea2bff700806e98663c4af28d9f4`). The 53-page visual example and default reference have separate roles.
+Version 1.3.0 | Scope: one new garment run. Record PASS, PARTIAL, FAIL or UNKNOWN, evidence locator, checker, date and corrective action for **each** item. Every required section must PASS before final delivery; PARTIAL/FAIL/UNKNOWN blocks a final claim. Protocol pages below are physical pages of the verified 12-page `ABC - Protocol .pdf` (SHA-256 `ecfa09248b1a90356d8e48c1c1e93df8cfd6ea2bff700806e98663c4af28d9f4`). The 53-page visual example and default reference have separate roles.
 
 
-## Owner-approved default visual dossier — v1.2.0 (2026-12-22)
+## Owner-approved default visual dossier — v1.3.0 (2026-12-22)
 
 This is the current default for ABC PROTOCOL START. It takes precedence over older conflicting guidance for the owner's visual dossier; the original Italian protocol remains unchanged and full 18-section / factory-ready compliance is a separate release class.
 
@@ -12,6 +12,11 @@ This is the current default for ABC PROTOCOL START. It takes precedence over old
 - One separate PDF per product, six required pages in exactly this order: (1) four-view locked-model illustration; (2) Design and Materials: detailed garment-only drawn front/back, genuinely separated component illustrations, enlarged details, coded swatches, colour/trim table and source/styling inset; (3) Workmanship and Decoration: annotated detail drawings, motif, edge, straps/hardware, closure and layer/section study, TBC where unseen; (4) Pattern and Assembly: garment-specific separated concept shapes, line legend, notches/directions, layer and closure studies, illustrated sequence, POM/fit fields TBC if absent; (5) Atelier Verification Register; (6) all original photographs. Extra pages only when needed/requested. No added standalone cover by default in this owner visual format.
 - Absence of measured sizing or fit does not block the owner visual dossier. Mark unmeasured pieces NOT TO SCALE / PROPOSED TBC, and unseen construction UNKNOWN. Factory-ready claims or full Italian protocol compliance still require their distinct verification. Do not treat repeated photos, generic identical shapes, or text-only assembly as satisfactory technical illustrations.
 - Before release, inspect every rendered page side by side with corresponding layout reference and check dense technical illustration, serif header, hierarchy, panels, source fidelity, typography, print legibility and native pixels. Check all four model views against the locked anchor and current source. Block if any required visual board, source fidelity, or model continuity gate fails. No claim of 600 DPI, editability, exact pixel preservation or production readiness without actual verification.
+
+## Mandatory HD/HR check — v1.3.0
+
+Execute the canonical workflow in `SKILL.md` (Mandatory high-definition / high-resolution production workflow). The owner-approved 600 effective native PPI target and visual crispness checks are separate from the existing six-page layout, source-fidelity, and factory-ready gates. Required raster placement PPI = corresponding native pixels × 72 / placed points, checked on both axes. Full A4 landscape 600-DPI raster minimum 7016 × 4961 px; A3 landscape override 9922 × 7016 px. A 600-DPI export render does not fix low-resolution embedded assets. Preserve originals, vector text/linework and approved model; never upscale as proof of original quality.
+
 
 ## Owner visual acceptance ledger
 
@@ -25,8 +30,24 @@ This is the current default for ABC PROTOCOL START. It takes precedence over old
 | V06 register | Product-specific codes and labels, TBC where absent, p. 5. Missing fit/measurements alone does not fail visual release. |
 | V07 photos | All unchanged original source photos, p. 6. |
 | V08 visual and export | All pages visually compared, no layout clipping or missing visual roles; actual file opens; honest resolution/editability. |
+| V09 HD/HR | All HD01–HD06 checks pass or a separately owner-approved, explicitly disclosed run-specific exception exists; no false native 600 DPI claim. |
 
-Record all V01–V08 before owner visual release, separately from the existing 18-section factory-compliance ledger.
+Record all V01–V09 before owner visual release, separately from the existing 18-section factory-compliance ledger.
+
+## V09 High-definition / high-resolution acceptance ledger
+
+| Gate | PASS condition |
+| --- | --- |
+| HD01 preflight | Intended output page dimensions retained, placement sizes and required native px calculated before generation. |
+| HD02 originals | Native source photos preserved and hash checked; no fake higher-resolution substitutes or downsampling; verify effective PPI per placement. |
+| HD03 generated illustrations | Required four-view and detail rasters are genuinely native ≥600 effective PPI on each axis; anchor/garment fidelity independently passes. Vector text/drawings remain vector. |
+| HD04 technical boards | Crisp costuming contours, vector linework/text where possible; enlarged details depict actual supported features; at print size and 200–400% zoom labels and seams remain readable, no blur or pixelation. |
+| HD05 export | No silent raster flattening or downsampling; check actual embedded resolution, page geometry, image fidelity and readable output reopened; optional raster proof 600 DPI separately. |
+| HD06 release | All required gates PASS. If a source/asset falls below target, FAIL/BLOCKED pending higher-resolution input or documented run-specific exception with measured values and owner's approval. Never label an exception as 600-DPI native compliance. |
+
+Record one row per raster placement, including crop/rotation: `page | asset ID/hash | provenance | native px W×H | embedded px W×H | placed pt W×H / transform | native PPI X/Y | embedded PPI X/Y | visual status | decision | correction`. Vector-only content is N/A for native PPI; verify actual vector paths/text and print legibility, not a rasterized image of vector shapes. A 600-DPI rasterized PDF may contain lower-resolution art and must not be mistaken for native compliance.
+
+
 
 ## Preflight
 

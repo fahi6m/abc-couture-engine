@@ -1,11 +1,11 @@
 # 53-page visual reference map
 
-Version: 1.2.0 | Visual source: `ABC_Agent_Provocateur_10_Products_PARTIAL.pdf` | Library ID: `libfile_745db26a30488191944fda9861c72fc5` | SHA-256: `30fdc7d0b102bc9a574cd1660311db867168db267970b7b987b808476928cdfb`. Higher-authority Italian protocol: `ABC - Protocol .pdf`, SHA-256 `ecfa09248b1a90356d8e48c1c1e93df8cfd6ea2bff700806e98663c4af28d9f4`.
+Version: 1.3.0 | Visual source: `ABC_Agent_Provocateur_10_Products_PARTIAL.pdf` | Library ID: `libfile_745db26a30488191944fda9861c72fc5` | SHA-256: `30fdc7d0b102bc9a574cd1660311db867168db267970b7b987b808476928cdfb`. Higher-authority Italian protocol: `ABC - Protocol .pdf`, SHA-256 `ecfa09248b1a90356d8e48c1c1e93df8cfd6ea2bff700806e98663c4af28d9f4`.
 
 **Protocol reconciliation:** This 53-page corpus shows product-local 5/6-page examples and **no separate general visual cover**. The original Italian protocol §§2–4 (PDF pp. 1–3) requires one visual cover plus at least four boards per look, in a specified order, with additional pages whenever needed. The corpus's register and pattern boards may be supplementary; its partial sets do not waive a four-view or technical sheet. For a new dossier, build the protocol-compliant sequence first, then use the mappings below only as visual examples. The historical `ABC_18_SECTION_COMPLIANCE.json` reports one prior garment's state, not transferable approval.
 
 
-## Owner-approved default visual dossier — v1.2.0 (2026-12-22)
+## Owner-approved default visual dossier — v1.3.0 (2026-12-22)
 
 This is the current default for ABC PROTOCOL START. It takes precedence over older conflicting guidance for the owner's visual dossier; the original Italian protocol remains unchanged and full 18-section / factory-ready compliance is a separate release class.
 
@@ -14,6 +14,22 @@ This is the current default for ABC PROTOCOL START. It takes precedence over old
 - One separate PDF per product, six required pages in exactly this order: (1) four-view locked-model illustration; (2) Design and Materials: detailed garment-only drawn front/back, genuinely separated component illustrations, enlarged details, coded swatches, colour/trim table and source/styling inset; (3) Workmanship and Decoration: annotated detail drawings, motif, edge, straps/hardware, closure and layer/section study, TBC where unseen; (4) Pattern and Assembly: garment-specific separated concept shapes, line legend, notches/directions, layer and closure studies, illustrated sequence, POM/fit fields TBC if absent; (5) Atelier Verification Register; (6) all original photographs. Extra pages only when needed/requested. No added standalone cover by default in this owner visual format.
 - Absence of measured sizing or fit does not block the owner visual dossier. Mark unmeasured pieces NOT TO SCALE / PROPOSED TBC, and unseen construction UNKNOWN. Factory-ready claims or full Italian protocol compliance still require their distinct verification. Do not treat repeated photos, generic identical shapes, or text-only assembly as satisfactory technical illustrations.
 - Before release, inspect every rendered page side by side with corresponding layout reference and check dense technical illustration, serif header, hierarchy, panels, source fidelity, typography, print legibility and native pixels. Check all four model views against the locked anchor and current source. Block if any required visual board, source fidelity, or model continuity gate fails. No claim of 600 DPI, editability, exact pixel preservation or production readiness without actual verification.
+
+## Owner-approved page-specific HD/HR checks — v1.3.0
+
+This new quality requirement comes from the owner on 2026-12-22, not from inferred pixel quality of the master examples. The six-page layout, approved model and source hierarchy remain unchanged. Apply the canonical 600 effective native PPI or faithful vector standard in `SKILL.md`; V09 in `QC_CHECKLIST.md`; mark any required low-resolution asset blocked pending correction/owner-approved exception.
+
+| Default six-page reference | HD/HR check |
+| --- | --- |
+| p. 1 | Four-view model anchor preserved; new garment edit natively produced at required placement resolution; visible edges and garment details crisp; no resizing trick or unwanted model change. |
+| p. 2 | Separate crisp detailed front/back, components, material swatches and close-ups; text and technical paths remain vectors where possible. |
+| p. 3 | Actual garment-specific enlarged detail artwork, fine readable labels, crisp trim/stitch-study contours, texture and closure; unseen details remain TBC. |
+| p. 4 | Fine pattern cuts, notches, grain, seam/dimension annotations and assembly sequence retain vector or genuine native detail. |
+| p. 5 | Verification register text and grids remain editable/vector where possible; verify readability at print size. |
+| p. 6 | Native supplied original photos retained; record actual effective PPI for every placement; never substitute or label enlarged sources original high resolution. |
+
+All pages: compare with corresponding master page, inspect print size and 200–400% zoom, verify embedded and native dimensions and final export. Historical corpus resolution is not the new target.
+
 
 ## Reading key
 

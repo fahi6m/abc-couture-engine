@@ -1,5 +1,20 @@
 # ABC Couture reference skill changelog
 
+## 1.3.0 — 2026-12-22 — owner-approved HD / HR quality gate
+
+Owner requested that High Definition and High Resolution be preserved in the saved workflow after BO-01 Neda. Added mandatory 600 effective native PPI print target, per-placement native/embedded PPI calculation, original preservation, vector-first technical details, print-size/zoom inspection, and explicit blocked/exception procedure. The master PDF, locked model and prior output files were not edited. The page-role map remains unchanged. Version 1.2.0 accepted owner visual layout is retained; the new HD gate applies prospectively. This is a production requirement, not a promise that a particular generator can create high-resolution artwork.
+
+**Regression / validation:** exact pinned master and model manifest fields preserved. Existing accepted layout retains six A4 landscape pages. Numeric gate checks executed using the standard formula, with historical BO-01 four-view source dimension (1536 × 1024) and placement (708 × 472 pt) from the prior production run; it correctly fails the new standard rather than being relabeled. Earlier BO-01 QC reports generated technical art 1492 × 1054 and source photographs 496 × 702 / 600 × 900; original preservation remains required. These are run records, not a fresh visual or physical revalidation of the archived PDF. No new garment generated in this change.
+
+| Regression case | Native pixels | Native PPI X / Y | Expected result |
+| --- | --- | --- | --- |
+| A4 full-page | 7016 × 4961 | 600.02 / 600.04 | PASS |
+| A3 full-page | 9922 × 7016 | 600.04 / 600.02 | PASS |
+| Neda prior four-view actual placement | 1536 × 1024 | 156.20 / 156.20 | FAIL (expected) |
+| Native half-width 1200px at 2 inches | 1200 × 1200 | 600.00 / 600.00 | PASS |
+| Upscaled 600 native to 1200 embedded at 2 inches | 600 × 600 | 300.00 / 300.00 | FAIL (expected) |
+
+
 ## 1.2.0 — 2026-12-22 — owner-approved fixed layout and model
 
 Owner confirmed the same six-page structural PDF and supplied the Vitoria four-view illustration as the locked adult-model visual anchor. Verified exact six-page A4 landscape PDF hash, anchor SHA-256, 367635-byte size, and 1536 x 1024 pixels. Both originals are retained in the Library and recoverable by the pinned IDs. The PDF hash equals the existing fixed default. The owner explicitly requests separate six-page visual dossiers without measurements/fit as prerequisites. New model/visual checks reject model drift, generic patterns, repeated photos instead of drawn components, and sparse text-only assembly. Full Italian protocol/factory-ready compliance is distinct. Prior five-product reviews failed visual fidelity and are not accepted regression outputs. Reference integrity and configuration validated; future generated garment outputs still require individual visual QC. No generated output acceptance inferred from this change.
